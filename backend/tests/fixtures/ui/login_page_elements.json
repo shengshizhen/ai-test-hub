@@ -1,0 +1,11 @@
+{
+  "pageInfo": {"pageType": "login", "purpose": "脱敏登录页"},
+  "testableElements": [
+    {"name": "username_input", "text": "账号", "tag": "input", "type": "text", "action": "fill", "placeholder": "请输入账号", "recommendedLocator": {"strategy": "css", "value": "#username"}},
+    {"name": "password_input", "text": "密码", "tag": "input", "type": "password", "action": "fill", "placeholder": "请输入密码", "recommendedLocator": {"strategy": "css", "value": "#password"}},
+    {"name": "captcha_image", "text": "验证码图片", "tag": "img", "action": "screenshot", "recommendedLocator": {"strategy": "css", "value": "#captcha-image"}},
+    {"name": "captcha_input", "text": "验证码", "tag": "input", "type": "text", "action": "fill", "placeholder": "请输入验证码", "recommendedLocator": {"strategy": "css", "value": "#captcha"}},
+    {"name": "agreement_checkbox", "text": "同意协议", "tag": "input", "type": "checkbox", "role": "checkbox", "action": "check", "recommendedLocator": {"strategy": "css", "value": "#agreement"}},
+    {"name": "login_button", "text": "登录", "tag": "button", "action": "click", "recommendedLocator": {"strategy": "css", "value": "#login"}}
+  ]
+}

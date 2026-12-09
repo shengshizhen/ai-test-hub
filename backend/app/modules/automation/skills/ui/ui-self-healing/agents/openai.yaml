@@ -1,0 +1,3 @@
+name: ui-self-healing-openai
+provider: openai
+default_prompt: "Use $ui-self-healing to repair a failed Playwright pytest UI automation script and return the healing JSON contract."

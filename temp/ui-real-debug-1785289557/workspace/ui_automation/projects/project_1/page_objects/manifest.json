@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0.0",
+  "source": {
+    "url": "file:///D:/code/python/ai-test-hub/temp/ui-real-debug-1785289557/login.html",
+    "title": "Login page"
+  },
+  "pages": [
+    {
+      "page_key": "login_page",
+      "page_name": "Login page页面",
+      "class_name": "LoginPagePage",
+      "url_pattern": "file:///D:/code/python/ai-test-hub/temp/ui-real-debug-1785289557/login.html",
+      "description": "Login page",
+      "element_count": 0,
+      "method_count": 0,
+      "files": {
+        "page_object": "workspace\\ui_automation\\projects\\project_1\\page_objects\\login_page\\login_page_page.py",
+        "elements": "workspace\\ui_automation\\projects\\project_1\\page_objects\\login_page\\elements.json",
+        "db_payload": "workspace\\ui_automation\\projects\\project_1\\page_objects\\login_page\\db_payload.json"
+      },
+      "elements": []
+    }
+  ]
+}

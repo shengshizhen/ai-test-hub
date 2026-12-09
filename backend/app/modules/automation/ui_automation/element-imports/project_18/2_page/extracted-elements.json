@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "1.0.0",
+  "source": {
+    "url": "https://www.cybotstar.cn/resource?space=space&tab=knowledge",
+    "title": "知识库列表"
+  },
+  "pageInfo": {
+    "pageType": "page",
+    "purpose": "知识库列表",
+    "capabilities": []
+  },
+  "testableElements": [],
+  "summary": {
+    "elementCount": 0,
+    "testableElementCount": 0
+  },
+  "metadata": {
+    "skill": "web-page-extractor",
+    "import_id": 2
+  }
+}

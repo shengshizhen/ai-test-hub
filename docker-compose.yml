@@ -1,0 +1,78 @@
+# AI Test Hub — 单机 Docker 部署编排
+#
+# 用法：
+#   1. 在仓库根创建 .env（见文件末尾「根 .env 需要提供的键」），值不要加引号
+#   2. docker compose up -d --build
+#   3. 浏览器访问 http://localhost:8080
+#
+# 前端（nginx:80→8080）托管静态文件并反代 /api 到后端；浏览器为同源，无需 CORS。
+#
+# 注意：镜像按仓库布局放置源码（/app/backend/app），使容器内 /app 就是 REPO_ROOT。
+# settings.workspace_dir 因此解析为 /app/workspace，卷必须挂在同一路径。
+# 该布局同时保证 artifact_paths.repo_root() 能找到 backend/app/modules/automation/。
+
+services:
+  backend:
+    build:
+      context: ./backend
+      args:
+        # 验证码 OCR 依赖（ddddocr -> numpy/onnxruntime/opencv）。
+        # 老 CPU（仅 x86-64-v1）上 numpy 2.x 导入即失败，会导致容器起不来，
+        # 此时在根 .env 设 INSTALL_UI_AUTOMATION=0；默认 1 保持完整功能。
+        INSTALL_UI_AUTOMATION: ${INSTALL_UI_AUTOMATION:-1}
+    container_name: aitesthub-backend
+    ports:
+      - "8000:8000"
+    environment:
+      # --- 数据库：从宿主 .env 透传，缺任一必填项直接报错 ---
+      # config.py 要求 DATABASE_URL 或完整 MYSQL_* 之一
+      MYSQL_HOST: ${MYSQL_HOST:?MYSQL_HOST must be set in root .env}
+      MYSQL_PORT: ${MYSQL_PORT:-3306}
+      MYSQL_USER: ${MYSQL_USER:?MYSQL_USER must be set in root .env}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:?MYSQL_PASSWORD must be set in root .env}
+      MYSQL_DATABASE: ${MYSQL_DATABASE:?MYSQL_DATABASE must be set in root .env}
+
+      # --- 必填密钥：用 :? 而非 :- ---
+      # config.py 用 Field(...) 标记必填，且注释明确「缺失即启动报错，杜绝弱默认」。
+      # 给 :- 默认值会让服务带着可预测的弱密钥静默启动（JWT 可伪造），故强制提供。
+      JWT_SECRET: ${JWT_SECRET:?JWT_SECRET must be set in root .env}
+      PROJECT_SECRET_KEY: ${PROJECT_SECRET_KEY:?PROJECT_SECRET_KEY must be set in root .env}
+
+      # --- TeamCycle 服务端配置：Token 必填且不提供默认密钥 ---
+      TEAMCYCLE_TOKEN: ${TEAMCYCLE_TOKEN:?TEAMCYCLE_TOKEN must be set in root .env}
+      TEAMCYCLE_URL: ${TEAMCYCLE_URL:-https://teamcycle.100credit.cn/api/mcp/tools/run}
+
+      # --- 模型 key：api_key 实际由配置页存入 ProjectSecret 密文，这里仅兜底，可留空 ---
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+    volumes:
+      # 工作区：与 settings.workspace_dir（REPO_ROOT/"workspace" = /app/workspace）一致
+      - ./workspace:/app/workspace
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    container_name: aitesthub-frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+# ---------------------------------------------------------------------------
+# 根 .env 需要提供的键（值一律不加引号，否则会连引号一起传进容器）：
+#
+#   JWT_SECRET=<随机长字符串>
+#   PROJECT_SECRET_KEY=<Fernet 合法密钥，见 backend/app/services/crypto.py>
+#   TEAMCYCLE_TOKEN=<TeamCycle token>
+#   MYSQL_HOST=<数据库主机>
+#   MYSQL_PORT=3306
+#   MYSQL_USER=<账号>
+#   MYSQL_PASSWORD=<密码>
+#   MYSQL_DATABASE=ai_test_hub
+#
+# 生成 Fernet 密钥：python -c "from cryptography.fernet import Fernet; print(Fernet.generate_key().decode())"
+#
+# 说明：镜像未安装 Playwright 浏览器，UI 自动化（浏览器）功能在容器内不可用；
+# 接口/回归测试等其余功能不受影响。需要 UI 自动化时请在宿主机跑或另行构建镜像。
+# ---------------------------------------------------------------------------

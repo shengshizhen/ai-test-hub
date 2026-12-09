@@ -1,0 +1,15 @@
+{
+  "change": "workflow-orchestration",
+  "phase": "design",
+  "mode": "compact",
+  "canonical_spec": "openspec",
+  "generated_by": "comet-handoff.sh",
+  "context_hash": "39b3a9433dabbd0166ee6d0f585b5e0c0640f2b4faa6e487d280193d5061507c",
+  "files": [
+    { "path": "openspec/changes/workflow-orchestration/proposal.md", "sha256": "a8b655b2b14f988ee3ab5e09f0cd8f8f375fa99944cc71b9cc2fdb489417fb35" },
+    { "path": "openspec/changes/workflow-orchestration/design.md", "sha256": "5c81bb005cbdeb3394d05a56f987f6076ac2cc7e481fef4d1599dc4781a88463" },
+    { "path": "openspec/changes/workflow-orchestration/tasks.md", "sha256": "252ea23976375105820d0176b9eede2467c6800b68eb71cea0da47a9a610d004" },
+    { "path": "openspec/changes/workflow-orchestration/specs/pipeline-canvas/spec.md", "sha256": "937c2f16daa18ece5d550f5504b16dacb33f455f8bc487f7c8e2f5dc48201637" },
+    { "path": "openspec/changes/workflow-orchestration/specs/test-evaluation/spec.md", "sha256": "00be1819691985875d40efea95aed7dac76163f34d51ef4b61c23bbacfa6079e" }
+  ]
+}

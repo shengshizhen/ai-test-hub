@@ -1,0 +1,14 @@
+{
+  "page_object": {
+    "page_key": "login_page",
+    "page_name": "Login page页面",
+    "class_name": "LoginPagePage",
+    "url_pattern": "file:///D:/code/python/ai-test-hub/temp/ui-real-run-local-pass/login.html",
+    "description": "Login page",
+    "name": "Login page页面",
+    "template_code": "from app.modules.automation.framework import UIElement\n\n\nclass LoginPagePage:\n    \"\"\"PageObject for Login page页面.\"\"\"\n\n    def __init__(self, runtime):\n        self.runtime = runtime\n\n    def locator(self, element):\n        return self.runtime.locator_for(element)\n"
+  },
+  "elements": [],
+  "page_object_elements": [],
+  "public_methods": []
+}

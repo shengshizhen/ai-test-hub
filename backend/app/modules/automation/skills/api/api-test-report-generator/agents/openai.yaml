@@ -1,0 +1,6 @@
+interface:
+  display_name: "接口测试报告生成"
+  short_description: "根据接口测试计划执行结果生成结构化报告"
+  default_prompt: "Use $api-test-report-generator to generate an API automation test report from execution JSON."
+policy:
+  allow_implicit_invocation: true

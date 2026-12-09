@@ -1,0 +1,17 @@
+{
+  "change": "project-management",
+  "phase": "design",
+  "mode": "compact",
+  "canonical_spec": "openspec",
+  "generated_by": "comet-handoff.sh",
+  "context_hash": "de43f219c84b9071666777a43fdf4827e621b1733ebc8717207dcf8bed605378",
+  "files": [
+    { "path": "openspec/changes/project-management/proposal.md", "sha256": "8ffac8fba8a03efcb1209d7dc85e1f6c8a2efa7f99653d6f7e747d4f8d140e7c" },
+    { "path": "openspec/changes/project-management/design.md", "sha256": "e5add5247a552c4ee9d86e062289d6e0d8875e7babc99dd4206aa9818cfb3485" },
+    { "path": "openspec/changes/project-management/tasks.md", "sha256": "d2601da0d4cd3f824cd296c5f477468cd0d97d9b62e57061adcb179ad1d5c5b8" },
+    { "path": "openspec/changes/project-management/specs/model-configuration/spec.md", "sha256": "48f02bd4ce9d3d66534e54118f51094f6dba698b9f860b4151ee8ca11a00c62b" },
+    { "path": "openspec/changes/project-management/specs/project-management/spec.md", "sha256": "28ba291b5d312927167826127a10591946645fa2ff54b5c3cddc36dcec72b2f9" },
+    { "path": "openspec/changes/project-management/specs/project-secrets/spec.md", "sha256": "ca688e7d89118105b7b6f5ed74d44dae1107c18b68604d820a058ec9a5518ccb" },
+    { "path": "openspec/changes/project-management/specs/user-authentication/spec.md", "sha256": "dd2fe1a80a851b4c8849472bcb6f94b33dea8998fb83764658cd86bbbf4fa16b" }
+  ]
+}

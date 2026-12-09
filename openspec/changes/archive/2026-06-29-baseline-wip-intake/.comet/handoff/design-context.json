@@ -1,0 +1,15 @@
+{
+  "change": "baseline-wip-intake",
+  "phase": "design",
+  "mode": "compact",
+  "canonical_spec": "openspec",
+  "generated_by": "comet-handoff.sh",
+  "context_hash": "87939119328858ac538f9ba28e7e56e80dfc4e2e28a01631a71242174b1e48c4",
+  "files": [
+    { "path": "openspec/changes/baseline-wip-intake/proposal.md", "sha256": "611096ce19c91591b17fd20bd55f7ce0a81acf6ae400e6bef2158940d4b2a1cf" },
+    { "path": "openspec/changes/baseline-wip-intake/design.md", "sha256": "f37103f4ee88ea9418be4f4b644fe794cdc1a1242164470c3296f77ed960127b" },
+    { "path": "openspec/changes/baseline-wip-intake/tasks.md", "sha256": "23977ec17eccfdb3e4082bbd8843754c309996d0bd7e2656049b9ea1e1745cdd" },
+    { "path": "openspec/changes/baseline-wip-intake/specs/model-configuration/spec.md", "sha256": "cd6deba8a37b835d25ffc4668d037e0f8717541de85701861e8d4c7505812a22" },
+    { "path": "openspec/changes/baseline-wip-intake/specs/pipeline-canvas/spec.md", "sha256": "fa070abd9f4bb69f14cca11962de26cbcc9acb7f9882c226413b6a9794d72048" }
+  ]
+}

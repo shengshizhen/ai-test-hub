@@ -1,0 +1,17 @@
+{
+  "change": "skill-driven-test-hub",
+  "phase": "design",
+  "mode": "compact",
+  "canonical_spec": "openspec",
+  "generated_by": "comet-handoff.sh",
+  "context_hash": "71443bf00f7138497e949d70c803783adb0743b5a9c5c959e345062fd9eb6d90",
+  "files": [
+    { "path": "openspec/changes/skill-driven-test-hub/proposal.md", "sha256": "be6ee180f674b9c95040cbd682814151a5fdb78029638447b77916130d25c2ff" },
+    { "path": "openspec/changes/skill-driven-test-hub/design.md", "sha256": "016baabeb6d2548b5dbe34c57f9847d22525afc11ceb6f39feee5f20e6b81476" },
+    { "path": "openspec/changes/skill-driven-test-hub/tasks.md", "sha256": "77018b8c20d5a8958001c4f176ed98a61496267aa5d05217b7e036251c48d8e4" },
+    { "path": "openspec/changes/skill-driven-test-hub/specs/model-configuration/spec.md", "sha256": "76e289d40f08ff39acd7634271aa39e0fb42cc889ace64b6f0265605c8c7e970" },
+    { "path": "openspec/changes/skill-driven-test-hub/specs/skill-execution/spec.md", "sha256": "e2052e1b48e7ee82b3b11cd16ad374da08631827ca5794763ab3e9afa9c9af1f" },
+    { "path": "openspec/changes/skill-driven-test-hub/specs/skill-management/spec.md", "sha256": "a3083b9ebe63c96dce38ca40e98e627a098f8013e4a5a8d9f1f3511be43fd68d" },
+    { "path": "openspec/changes/skill-driven-test-hub/specs/test-case-generation/spec.md", "sha256": "4e509cb97cb781b12e451d7a764e92371f14c714d0beef7cf52e7766e25d23f5" }
+  ]
+}

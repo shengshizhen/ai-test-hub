@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "1.0.0",
+  "source": {
+    "url": "file:///D:/code/python/ai-test-hub/temp/ui-real-debug-1785289820/login.html",
+    "title": "Login page"
+  },
+  "pages": [
+    {
+      "page_key": "login_page",
+      "page_name": "Login page页面",
+      "class_name": "LoginPagePage",
+      "url_pattern": "file:///D:/code/python/ai-test-hub/temp/ui-real-debug-1785289820/login.html",
+      "description": "Login page",
+      "element_count": 1,
+      "method_count": 0,
+      "files": {
+        "page_object": "workspace\\ui_automation\\projects\\project_1\\page_objects\\login_page\\login_page_page.py",
+        "elements": "workspace\\ui_automation\\projects\\project_1\\page_objects\\login_page\\elements.json",
+        "db_payload": "workspace\\ui_automation\\projects\\project_1\\page_objects\\login_page\\db_payload.json"
+      },
+      "elements": [
+        {
+          "name": "submit_login_button",
+          "display_name": "submit login",
+          "description": "submit login",
+          "element_type": "BUTTON",
+          "page": "login_page",
+          "component_name": "login_form",
+          "locator_strategy": "css",
+          "locator_value": "#login",
+          "backup_locators": [],
+          "action_type": "click",
+          "is_unique": false,
+          "match_count": null,
+          "source": {
+            "index": 1,
+            "name": "Login button",
+            "page": "Login page",
+            "page_url": "file:///D:/code/python/ai-test-hub/temp/ui-real-debug-1785289820/login.html",
+            "tag": "",
+            "text": "submit login",
+            "action": "click",
+            "description": "submit login",
+            "recommendedLocator": {
+              "strategy": "css",
+              "value": "#login"
+            },
+            "locatorCandidates": [
+              {
+                "strategy": "css",
+                "value": "#login",
+                "score": 100,
+                "source": "automation_ui_elements"
+              }
+            ],
+            "validation": {
+              "isUnique": true,
+              "isVisible": true,
+              "isActionCompatible": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

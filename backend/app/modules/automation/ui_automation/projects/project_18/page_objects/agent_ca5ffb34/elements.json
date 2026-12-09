@@ -1,0 +1,2390 @@
+[
+  {
+    "name": "element_button",
+    "display_name": "基础配置",
+    "description": "基础配置",
+    "element_type": "BUTTON",
+    "page": "agent_ca5ffb34",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('基础配置', { exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/span[1]')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(2) > span')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 1,
+      "name": "基础配置",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "基础配置",
+      "action": "click",
+      "description": "span ELEMENT 基础配置",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('基础配置', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('基础配置', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1286,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/span[1]')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        },
+        {
+          "score": 1185,
+          "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(2) > span')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_2",
+    "display_name": "资源配置",
+    "description": "资源配置",
+    "element_type": "BUTTON",
+    "page": "agent_ca5ffb34",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('资源配置', { exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/span[1]')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(3) > span')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 2,
+      "name": "资源配置",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "资源配置",
+      "action": "click",
+      "description": "span ELEMENT 资源配置",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('资源配置', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('资源配置', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1286,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/span[1]')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        },
+        {
+          "score": 1185,
+          "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(3) > span')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_3",
+    "display_name": "高级配置",
+    "description": "高级配置",
+    "element_type": "BUTTON",
+    "page": "agent_ca5ffb34",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('高级配置', { exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[4]/span[1]')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(4) > span')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 3,
+      "name": "高级配置",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "高级配置",
+      "action": "click",
+      "description": "span ELEMENT 高级配置",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('高级配置', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('高级配置', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1286,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[4]/span[1]')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        },
+        {
+          "score": 1185,
+          "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(4) > span')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_4",
+    "display_name": "实时互动配置",
+    "description": "实时互动配置",
+    "element_type": "BUTTON",
+    "page": "agent_ca5ffb34",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('实时互动配置', { exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[5]/span[1]')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(5) > span')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 4,
+      "name": "实时互动配置",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "实时互动配置",
+      "action": "click",
+      "description": "span ELEMENT 实时互动配置",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('实时互动配置', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('实时互动配置', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1286,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[5]/span[1]')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        },
+        {
+          "score": 1185,
+          "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(5) > span')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_5",
+    "display_name": "* 欢迎语",
+    "description": "* 欢迎语",
+    "element_type": "BUTTON",
+    "page": "agent_ca5ffb34",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('* 欢迎语', { exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[1]/div[1]/div[1]/span[1]')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(1) > div > div:nth-of-type(1) > span')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 5,
+      "name": "* 欢迎语",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "* 欢迎语",
+      "action": "click",
+      "description": "span ELEMENT * 欢迎语",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('* 欢迎语', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('* 欢迎语', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1286,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[1]/div[1]/div[1]/span[1]')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        },
+        {
+          "score": 1115,
+          "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(1) > div > div:nth-of-type(1) > span')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_6",
+    "display_name": "您好，请问有什么可以帮您？",
+    "description": "您好，请问有什么可以帮您？",
+    "element_type": "BUTTON",
+    "page": "agent_ca5ffb34",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('您好，请问有什么可以帮您？', { exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(1) > div')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 6,
+      "name": "您好，请问有什么可以帮您？",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "div",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "您好，请问有什么可以帮您？",
+      "action": "click",
+      "description": "div ELEMENT 您好，请问有什么可以帮您？",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('您好，请问有什么可以帮您？', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('您好，请问有什么可以帮您？', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1286,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        },
+        {
+          "score": 1010,
+          "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(1) > div')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_7",
+    "display_name": "对话模型",
+    "description": "对话模型",
+    "element_type": "BUTTON",
+    "page": "agent_ca5ffb34",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('对话模型', { exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[2]/div[1]')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(2) > div:nth-of-type(1)')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 7,
+      "name": "对话模型",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "div",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "对话模型",
+      "action": "click",
+      "description": "div ELEMENT 对话模型",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('对话模型', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('对话模型', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1286,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[2]/div[1]')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        },
+        {
+          "score": 1115,
+          "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(2) > div:nth-of-type(1)')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_8",
+    "display_name": "大模型选择框",
+    "description": "大模型选择框",
+    "element_type": "BUTTON",
+    "page": "agent_ca5ffb34",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('LLM_Fix_Medium_ChEn_Chat', { exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[2]/div[2]/div[1]/div[1]/div[1]')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(1) > div')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 8,
+      "name": "大模型选择框",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "div",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "大模型选择框",
+      "action": "click",
+      "description": "div ELEMENT LLM_Fix_Medium_ChEn_Chat",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('LLM_Fix_Medium_ChEn_Chat', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('LLM_Fix_Medium_ChEn_Chat', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1286,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[2]/div[2]/div[1]/div[1]/div[1]')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        },
+        {
+          "score": 1080,
+          "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(1) > div')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "prompt_button",
+    "display_name": "Prompt",
+    "description": "Prompt",
+    "element_type": "BUTTON",
+    "page": "agent_ca5ffb34",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('Prompt', { exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[3]/div[1]/label[1]/span[1]')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(3) > div:nth-of-type(1) > label > span')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 9,
+      "name": "Prompt",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "Prompt",
+      "action": "click",
+      "description": "span ELEMENT Prompt",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('Prompt', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('Prompt', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1286,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[3]/div[1]/label[1]/span[1]')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        },
+        {
+          "score": 1115,
+          "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(3) > div:nth-of-type(1) > label > span')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "svg_button",
+    "display_name": "svg",
+    "description": "svg",
+    "element_type": "BUTTON",
+    "page": "agent_ca5ffb34",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[2]/div[2]/div[1]/div[2]/div[1]/div[1]/svg[1]')",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > div > div > svg')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 10,
+      "name": "svg",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "svg",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "svg",
+      "action": "click",
+      "description": "svg ELEMENT svg",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[2]/div[2]/div[1]/div[2]/div[1]/div[1]/svg[1]')"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[2]/div[2]/div[1]/div[2]/div[1]/div[1]/svg[1]')",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1108,
+          "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > div > div > svg')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "ai_button",
+    "display_name": "AI 生成",
+    "description": "AI 生成",
+    "element_type": "BUTTON",
+    "page": "agent_ca5ffb34",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('AI 生成', { exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[3]/div[2]/div[2]/div[2]/span[1]')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > span')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 11,
+      "name": "AI 生成",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "AI 生成",
+      "action": "click",
+      "description": "span ELEMENT AI 生成",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('AI 生成', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('AI 生成', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1286,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[3]/div[2]/div[2]/div[2]/span[1]')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        },
+        {
+          "score": 1045,
+          "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > span')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "div_button",
+    "display_name": "div",
+    "description": "div",
+    "element_type": "BUTTON",
+    "page": "agent_ca5ffb34",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[3]/div[2]/div[1]/div[1]')",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 12,
+      "name": "div",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "div",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "div",
+      "action": "click",
+      "description": "div ELEMENT div",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[3]/div[2]/div[1]/div[1]')"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[3]/div[2]/div[1]/div[1]')",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1073,
+          "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_9",
+    "display_name": "变量",
+    "description": "变量",
+    "element_type": "BUTTON",
+    "page": "agent_ca5ffb34",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('变量', { exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[4]/div[1]/div[1]/div[1]/div[1]/span[1]')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(1) > span')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 13,
+      "name": "变量",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "变量",
+      "action": "click",
+      "description": "span ELEMENT 变量",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('变量', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('变量', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1286,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[4]/div[1]/div[1]/div[1]/div[1]/span[1]')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        },
+        {
+          "score": 1080,
+          "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(1) > span')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_10",
+    "display_name": "新增变量",
+    "description": "新增变量",
+    "element_type": "BUTTON",
+    "page": "agent_ca5ffb34",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[4]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/svg[1]')",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div > div > svg')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 14,
+      "name": "新增变量",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "svg",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "新增变量",
+      "action": "click",
+      "description": "svg ELEMENT svg",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[4]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/svg[1]')"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[4]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/svg[1]')",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1108,
+          "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div > div > svg')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_11",
+    "display_name": "开场热门问题",
+    "description": "开场热门问题",
+    "element_type": "BUTTON",
+    "page": "agent_ca5ffb34",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('开场热门问题', { exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[5]/div[1]/div[1]/span[1]/div[1]/span[1]')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(5) > div > div > span > div:nth-of-type(1) > span')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 15,
+      "name": "开场热门问题",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "开场热门问题",
+      "action": "click",
+      "description": "span ELEMENT 开场热门问题",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('开场热门问题', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('开场热门问题', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1286,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[5]/div[1]/div[1]/span[1]/div[1]/span[1]')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        },
+        {
+          "score": 1115,
+          "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(5) > div > div > span > div:nth-of-type(1) > span')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_12",
+    "display_name": "开场热门问题开关",
+    "description": "开场热门问题开关",
+    "element_type": "BUTTON",
+    "page": "agent_ca5ffb34",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByRole('button', { name: 'button', exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[5]/div[1]/div[1]/span[1]/div[2]/button[1]')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(5) > div > div > span > div:nth-of-type(2) > button')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 16,
+      "name": "开场热门问题开关",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "button",
+      "type": "button",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "开场热门问题开关",
+      "action": "click",
+      "description": "button BUTTON button",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByRole('button', { name: 'button', exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByRole('button', { name: 'button', exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1286,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[5]/div[1]/div[1]/span[1]/div[2]/button[1]')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        },
+        {
+          "score": 1115,
+          "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(5) > div > div > span > div:nth-of-type(2) > button')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_13",
+    "display_name": "其他设置",
+    "description": "其他设置",
+    "element_type": "BUTTON",
+    "page": "agent_ca5ffb34",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('其他设置', { exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[7]/div[1]/div[1]')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(7) > div > div')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 17,
+      "name": "其他设置",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "div",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "其他设置",
+      "action": "click",
+      "description": "div ELEMENT 其他设置",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('其他设置', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('其他设置', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1286,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[7]/div[1]/div[1]')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        },
+        {
+          "score": 1150,
+          "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(7) > div > div')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_14",
+    "display_name": "短期记忆",
+    "description": "短期记忆",
+    "element_type": "BUTTON",
+    "page": "agent_ca5ffb34",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('短期记忆', { exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[8]/div[1]/label[1]/span[1]')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(8) > div:nth-of-type(1) > label > span')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 18,
+      "name": "短期记忆",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "短期记忆",
+      "action": "click",
+      "description": "span ELEMENT 短期记忆",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('短期记忆', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('短期记忆', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1286,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[8]/div[1]/label[1]/span[1]')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        },
+        {
+          "score": 1115,
+          "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(8) > div:nth-of-type(1) > label > span')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_15",
+    "display_name": "短期记忆开关",
+    "description": "短期记忆开关",
+    "element_type": "BUTTON",
+    "page": "agent_ca5ffb34",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[8]/div[2]/div[1]/button[1]')",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.getByRole('button', { name: 'button', exact: true })"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(8) > div:nth-of-type(2) > div > button')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 19,
+      "name": "短期记忆开关",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "button",
+      "type": "button",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "短期记忆开关",
+      "action": "click",
+      "description": "button BUTTON button",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[8]/div[2]/div[1]/button[1]')"
+      },
+      "locatorCandidates": [
+        {
+          "score": 1286,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[8]/div[2]/div[1]/button[1]')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        },
+        {
+          "strategy": "playwright",
+          "value": "page.getByRole('button', { name: 'button', exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1115,
+          "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(8) > div:nth-of-type(2) > div > button')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_16",
+    "display_name": "长期记忆",
+    "description": "长期记忆",
+    "element_type": "BUTTON",
+    "page": "agent_ca5ffb34",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('长期记忆', { exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[9]/div[1]/label[1]/span[1]')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(9) > div:nth-of-type(1) > label > span')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 20,
+      "name": "长期记忆",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "长期记忆",
+      "action": "click",
+      "description": "span ELEMENT 长期记忆",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('长期记忆', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('长期记忆', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1286,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[9]/div[1]/label[1]/span[1]')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        },
+        {
+          "score": 1115,
+          "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(9) > div:nth-of-type(1) > label > span')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_17",
+    "display_name": "长期记忆开关",
+    "description": "长期记忆开关",
+    "element_type": "BUTTON",
+    "page": "agent_ca5ffb34",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[9]/div[2]/div[1]/button[1]')",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.getByRole('button', { name: 'button', exact: true })"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(9) > div:nth-of-type(2) > div > button')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 21,
+      "name": "长期记忆开关",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "button",
+      "type": "button",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "长期记忆开关",
+      "action": "click",
+      "description": "button BUTTON button",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[9]/div[2]/div[1]/button[1]')"
+      },
+      "locatorCandidates": [
+        {
+          "score": 1286,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[9]/div[2]/div[1]/button[1]')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        },
+        {
+          "strategy": "playwright",
+          "value": "page.getByRole('button', { name: 'button', exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1115,
+          "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(9) > div:nth-of-type(2) > div > button')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "search_button",
+    "display_name": "联网搜索能力",
+    "description": "联网搜索能力",
+    "element_type": "BUTTON",
+    "page": "agent_ca5ffb34",
+    "component_name": "search_panel",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('联网搜索能力', { exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[10]/div[1]/label[1]/span[1]')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(10) > div:nth-of-type(1) > label > span')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 22,
+      "name": "联网搜索能力",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "联网搜索能力",
+      "action": "click",
+      "description": "span ELEMENT 联网搜索能力",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('联网搜索能力', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('联网搜索能力', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1286,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[10]/div[1]/label[1]/span[1]')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        },
+        {
+          "score": 1115,
+          "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(10) > div:nth-of-type(1) > label > span')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "search_button_2",
+    "display_name": "联网搜索能力开关",
+    "description": "联网搜索能力开关",
+    "element_type": "BUTTON",
+    "page": "agent_ca5ffb34",
+    "component_name": "search_panel",
+    "locator_strategy": "playwright",
+    "locator_value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[10]/div[2]/div[1]/button[1]')",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.getByRole('button', { name: 'button', exact: true })"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(10) > div:nth-of-type(2) > div > button')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 23,
+      "name": "联网搜索能力开关",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "button",
+      "type": "button",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "联网搜索能力开关",
+      "action": "click",
+      "description": "button BUTTON button",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[10]/div[2]/div[1]/button[1]')"
+      },
+      "locatorCandidates": [
+        {
+          "score": 1286,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[10]/div[2]/div[1]/button[1]')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        },
+        {
+          "strategy": "playwright",
+          "value": "page.getByRole('button', { name: 'button', exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1115,
+          "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(10) > div:nth-of-type(2) > div > button')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_18",
+    "display_name": "智能追问推荐",
+    "description": "智能追问推荐",
+    "element_type": "BUTTON",
+    "page": "agent_ca5ffb34",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('智能追问推荐', { exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[11]/div[1]/label[1]/span[1]')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(11) > div:nth-of-type(1) > label > span')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 24,
+      "name": "智能追问推荐",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "智能追问推荐",
+      "action": "click",
+      "description": "span ELEMENT 智能追问推荐",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('智能追问推荐', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('智能追问推荐', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1286,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[11]/div[1]/label[1]/span[1]')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        },
+        {
+          "score": 1115,
+          "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(11) > div:nth-of-type(1) > label > span')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_19",
+    "display_name": "智能追问推荐开关",
+    "description": "智能追问推荐开关",
+    "element_type": "BUTTON",
+    "page": "agent_ca5ffb34",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[11]/div[2]/div[1]/button[1]')",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.getByRole('button', { name: 'button', exact: true })"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(11) > div:nth-of-type(2) > div > button')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 25,
+      "name": "智能追问推荐开关",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "button",
+      "type": "button",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "智能追问推荐开关",
+      "action": "click",
+      "description": "button BUTTON button",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[11]/div[2]/div[1]/button[1]')"
+      },
+      "locatorCandidates": [
+        {
+          "score": 1286,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[11]/div[2]/div[1]/button[1]')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        },
+        {
+          "strategy": "playwright",
+          "value": "page.getByRole('button', { name: 'button', exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1115,
+          "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(11) > div:nth-of-type(2) > div > button')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_20",
+    "display_name": "兜底话术",
+    "description": "兜底话术",
+    "element_type": "BUTTON",
+    "page": "agent_ca5ffb34",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('兜底话术', { exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[12]/div[1]/label[1]/span[1]')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(12) > div:nth-of-type(1) > label > span')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 26,
+      "name": "兜底话术",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "兜底话术",
+      "action": "click",
+      "description": "span ELEMENT 兜底话术",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('兜底话术', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('兜底话术', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1286,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[12]/div[1]/label[1]/span[1]')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        },
+        {
+          "score": 1115,
+          "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(12) > div:nth-of-type(1) > label > span')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_21",
+    "display_name": "兜底话术开关",
+    "description": "兜底话术开关",
+    "element_type": "BUTTON",
+    "page": "agent_ca5ffb34",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[12]/div[2]/div[1]/button[1]')",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.getByRole('button', { name: 'button', exact: true })"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(12) > div:nth-of-type(2) > div > button')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 27,
+      "name": "兜底话术开关",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "button",
+      "type": "button",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "兜底话术开关",
+      "action": "click",
+      "description": "button BUTTON button",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[12]/div[2]/div[1]/button[1]')"
+      },
+      "locatorCandidates": [
+        {
+          "score": 1286,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[12]/div[2]/div[1]/button[1]')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        },
+        {
+          "strategy": "playwright",
+          "value": "page.getByRole('button', { name: 'button', exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1115,
+          "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(12) > div:nth-of-type(2) > div > button')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_22",
+    "display_name": "新建会话",
+    "description": "新建会话",
+    "element_type": "BUTTON",
+    "page": "agent_ca5ffb34",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByRole('button', { name: 'div', exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#chat-wrap > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 28,
+      "name": "新建会话",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "div",
+      "type": "",
+      "role": "button",
+      "element_type": "BUTTON",
+      "text": "新建会话",
+      "action": "click",
+      "description": "div BUTTON div",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByRole('button', { name: 'div', exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByRole('button', { name: 'div', exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1326,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        },
+        {
+          "score": 1225,
+          "value": "page.locator('div#chat-wrap > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_input",
+    "display_name": "对话输入框",
+    "description": "对话输入框",
+    "element_type": "INPUT",
+    "page": "agent_ca5ffb34",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByRole('textbox', { name: '请输入问题，按Shift+Enter换行', exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "placeholder",
+        "value": "page.getByPlaceholder('请输入问题，按Shift+Enter换行')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/textarea[1]')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#chat-wrap > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(1) > div > textarea')"
+      }
+    ],
+    "action_type": "fill",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 29,
+      "name": "对话输入框",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "textarea",
+      "type": "text",
+      "role": "",
+      "element_type": "INPUT",
+      "text": "对话输入框",
+      "action": "fill",
+      "description": "textarea INPUT 请输入问题，按Shift+Enter换行",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByRole('textbox', { name: '请输入问题，按Shift+Enter换行', exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByRole('textbox', { name: '请输入问题，按Shift+Enter换行', exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1388,
+          "value": "page.getByPlaceholder('请输入问题，按Shift+Enter换行')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "placeholder",
+          "runtime_verified": true
+        },
+        {
+          "score": 1286,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/textarea[1]')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        },
+        {
+          "score": 1150,
+          "value": "page.locator('div#chat-wrap > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(1) > div > textarea')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_23",
+    "display_name": "发送按钮",
+    "description": "发送按钮",
+    "element_type": "BUTTON",
+    "page": "agent_ca5ffb34",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[2]/div[2]/div[1]/div[2]/div[2]/div[3]/div[1]/div[1]')",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#chat-wrap > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > div > div')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 30,
+      "name": "发送按钮",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "div",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "发送按钮",
+      "action": "click",
+      "description": "div ELEMENT div",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[2]/div[2]/div[1]/div[2]/div[2]/div[3]/div[1]/div[1]')"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/div[2]/div[2]/div[1]/div[2]/div[2]/div[3]/div[1]/div[1]')",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1108,
+          "value": "page.locator('div#chat-wrap > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > div > div')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_24",
+    "display_name": "历史版本",
+    "description": "历史版本",
+    "element_type": "BUTTON",
+    "page": "agent_ca5ffb34",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByRole('button', { name: '历史版本', exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "text",
+        "value": "page.getByText('历史版本', { exact: true })"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/button[1]')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#agent-page > div:nth-of-type(1) > div > div > div:nth-of-type(2) > button:nth-of-type(1)')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 31,
+      "name": "历史版本",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "button",
+      "type": "button",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "历史版本",
+      "action": "click",
+      "description": "button BUTTON 历史版本",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByRole('button', { name: '历史版本', exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByRole('button', { name: '历史版本', exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1362,
+          "value": "page.getByText('历史版本', { exact: true })",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "text",
+          "runtime_verified": true
+        },
+        {
+          "score": 1326,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/button[1]')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        },
+        {
+          "score": 1225,
+          "value": "page.locator('div#agent-page > div:nth-of-type(1) > div > div > div:nth-of-type(2) > button:nth-of-type(1)')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_25",
+    "display_name": "发布",
+    "description": "发布",
+    "element_type": "BUTTON",
+    "page": "agent_ca5ffb34",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByRole('button', { name: '发布', exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "text",
+        "value": "page.getByText('发布', { exact: true })"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/button[2]')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#agent-page > div:nth-of-type(1) > div > div > div:nth-of-type(2) > button:nth-of-type(2)')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 32,
+      "name": "发布",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "button",
+      "type": "button",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "发布",
+      "action": "click",
+      "description": "button BUTTON 发布",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByRole('button', { name: '发布', exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByRole('button', { name: '发布', exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1362,
+          "value": "page.getByText('发布', { exact: true })",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "text",
+          "runtime_verified": true
+        },
+        {
+          "score": 1326,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/button[2]')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        },
+        {
+          "score": 1225,
+          "value": "page.locator('div#agent-page > div:nth-of-type(1) > div > div > div:nth-of-type(2) > button:nth-of-type(2)')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_26",
+    "display_name": "历史记录按钮",
+    "description": "历史记录按钮",
+    "element_type": "BUTTON",
+    "page": "agent_ca5ffb34",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[3]/div[1]/div[2]/div[3]/div[2]/div[1]/div[1]/div[1]')",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#chat-wrap > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > div > div > div')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 33,
+      "name": "历史记录按钮",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "div",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "历史记录按钮",
+      "action": "click",
+      "description": "div ELEMENT div",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[3]/div[1]/div[2]/div[3]/div[2]/div[1]/div[1]/div[1]')"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[3]/div[1]/div[2]/div[3]/div[2]/div[1]/div[1]/div[1]')",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1253,
+          "value": "page.locator('div#chat-wrap > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > div > div > div')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "prompt_input",
+    "display_name": "prompt输入框",
+    "description": "prompt输入框",
+    "element_type": "INPUT",
+    "page": "agent_ca5ffb34",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.locator(\"[data-placeholder='请您最少输入6个字，比如“你是一个律师”']\")",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[3]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > div > p')"
+      }
+    ],
+    "action_type": "fill",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 34,
+      "name": "prompt输入框",
+      "page": "自主规划agent",
+      "page_url": "自主规划agent",
+      "tag": "p",
+      "type": "text",
+      "role": "",
+      "element_type": "INPUT",
+      "text": "prompt输入框",
+      "action": "fill",
+      "description": "p ELEMENT",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.locator(\"[data-placeholder='请您最少输入6个字，比如“你是一个律师”']\")"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.locator(\"[data-placeholder='请您最少输入6个字，比如“你是一个律师”']\")",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 1286,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/form[1]/div[3]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        },
+        {
+          "score": 1038,
+          "value": "page.locator('div#BOT_SET_FORM_CONTENT > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > form > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > div > p')",
+          "source": "local_picker",
+          "unique": null,
+          "visible": null,
+          "strategy": "playwright",
+          "runtime_verified": true
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  }
+]

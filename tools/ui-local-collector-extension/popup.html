@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Test Hub UI 采集器</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <header><div><h1>UI 本地采集器</h1><p>采集当前已登录标签页，不读取 Cookie 和密码。</p></div><span id="onlineBadge" class="badge offline">未连接</span></header>
+    <section class="panel">
+      <label>平台地址<input id="serverUrl" placeholder="http://localhost:5173"></label>
+      <div class="grid"><label>项目 ID<input id="projectId" inputmode="numeric" placeholder="18"></label><label>采集器 ID<input id="collectorId" inputmode="numeric" placeholder="1"></label></div>
+      <label>采集器令牌<input id="collectorToken" type="password" placeholder="粘贴平台生成的一次性令牌"></label>
+      <button id="saveConfig" class="secondary" type="button">保存并测试连接</button>
+    </section>
+    <section class="panel">
+      <label>页面名称<input id="pageName" placeholder="默认使用当前页面标题"></label>
+      <div id="currentPage" class="current-page">尚未读取当前标签页</div>
+      <button id="capturePage" class="primary" type="button">采集当前页面</button>
+    </section>
+    <section class="panel picker-panel">
+      <div>
+        <strong>点选元素</strong>
+        <p>开启后在页面中悬浮高亮元素，点击目标元素后保存到平台待审核。</p>
+      </div>
+      <div class="picker-actions">
+        <button id="startPicker" class="primary" type="button">开始点选元素</button>
+        <button id="stopPicker" class="secondary" type="button">停止点选</button>
+      </div>
+      <div id="pickerStatus" class="current-page">未开启点选模式</div>
+    </section>
+    <div id="message" class="message" aria-live="polite"></div>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

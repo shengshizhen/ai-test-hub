@@ -1,0 +1,727 @@
+[
+  {
+    "name": "element_button",
+    "display_name": "创建智能体",
+    "description": "创建智能体",
+    "element_type": "BUTTON",
+    "page": "ui_page_7ba1b75c",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByRole('button', { name: '创建智能体', exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.getByText('创建智能体', { exact: true })"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#app > div > aside > div > div > div:nth-of-type(2) > button')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/aside[1]/div[1]/div[1]/div[2]/button[1]')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 1,
+      "name": "创建智能体",
+      "page": "首页",
+      "page_url": "首页",
+      "tag": "button",
+      "type": "button",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "创建智能体",
+      "action": "click",
+      "description": "button BUTTON 创建智能体",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByRole('button', { name: '创建智能体', exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByRole('button', { name: '创建智能体', exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 82,
+          "value": "page.getByText('创建智能体', { exact: true })",
+          "source": "text",
+          "strategy": "playwright"
+        },
+        {
+          "score": 72,
+          "value": "page.locator('div#app > div > aside > div > div > div:nth-of-type(2) > button')",
+          "source": "css-path",
+          "strategy": "playwright"
+        },
+        {
+          "score": 68,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/aside[1]/div[1]/div[1]/div[2]/button[1]')",
+          "source": "xpath",
+          "strategy": "playwright"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_2",
+    "display_name": "探索广场",
+    "description": "探索广场",
+    "element_type": "BUTTON",
+    "page": "ui_page_7ba1b75c",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('探索广场', { exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#app > div > aside > div > div > div:nth-of-type(4) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(2) > span')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/aside[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[2]/span[1]')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 2,
+      "name": "探索广场",
+      "page": "首页",
+      "page_url": "首页",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "探索广场",
+      "action": "click",
+      "description": "span ELEMENT 探索广场",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('探索广场', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('探索广场', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 72,
+          "value": "page.locator('div#app > div > aside > div > div > div:nth-of-type(4) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(2) > span')",
+          "source": "css-path",
+          "strategy": "playwright"
+        },
+        {
+          "score": 68,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/aside[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/div[2]/span[1]')",
+          "source": "xpath",
+          "strategy": "playwright"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_3",
+    "display_name": "批量任务",
+    "description": "批量任务",
+    "element_type": "BUTTON",
+    "page": "ui_page_7ba1b75c",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('批量任务', { exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#app > div > aside > div > div > div:nth-of-type(4) > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > span')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/aside[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[2]/div[2]/span[1]')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 3,
+      "name": "批量任务",
+      "page": "首页",
+      "page_url": "首页",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "批量任务",
+      "action": "click",
+      "description": "span ELEMENT 批量任务",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('批量任务', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('批量任务', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 72,
+          "value": "page.locator('div#app > div > aside > div > div > div:nth-of-type(4) > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > span')",
+          "source": "css-path",
+          "strategy": "playwright"
+        },
+        {
+          "score": 68,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/aside[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[2]/div[2]/span[1]')",
+          "source": "xpath",
+          "strategy": "playwright"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_4",
+    "display_name": "工作台",
+    "description": "工作台",
+    "element_type": "BUTTON",
+    "page": "ui_page_7ba1b75c",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('工作台', { exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#app > div > aside > div > div > div:nth-of-type(4) > div:nth-of-type(1) > div > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > span')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/aside[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[3]/div[1]/div[4]/div[1]/span[1]')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 4,
+      "name": "工作台",
+      "page": "首页",
+      "page_url": "首页",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "工作台",
+      "action": "click",
+      "description": "span ELEMENT 工作台",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('工作台', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('工作台', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 72,
+          "value": "page.locator('div#app > div > aside > div > div > div:nth-of-type(4) > div:nth-of-type(1) > div > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > span')",
+          "source": "css-path",
+          "strategy": "playwright"
+        },
+        {
+          "score": 68,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/aside[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[3]/div[1]/div[4]/div[1]/span[1]')",
+          "source": "xpath",
+          "strategy": "playwright"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_5",
+    "display_name": "资源库",
+    "description": "资源库",
+    "element_type": "BUTTON",
+    "page": "ui_page_7ba1b75c",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('资源库', { exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#app > div > aside > div > div > div:nth-of-type(4) > div:nth-of-type(1) > div > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2) > span')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/aside[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[3]/div[1]/div[4]/div[2]/span[1]')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 5,
+      "name": "资源库",
+      "page": "首页",
+      "page_url": "首页",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "资源库",
+      "action": "click",
+      "description": "span ELEMENT 资源库",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('资源库', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('资源库', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 72,
+          "value": "page.locator('div#app > div > aside > div > div > div:nth-of-type(4) > div:nth-of-type(1) > div > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2) > span')",
+          "source": "css-path",
+          "strategy": "playwright"
+        },
+        {
+          "score": 68,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/aside[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[3]/div[1]/div[4]/div[2]/span[1]')",
+          "source": "xpath",
+          "strategy": "playwright"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_6",
+    "display_name": "效果评测",
+    "description": "效果评测",
+    "element_type": "BUTTON",
+    "page": "ui_page_7ba1b75c",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('效果评测', { exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#app > div > aside > div > div > div:nth-of-type(4) > div:nth-of-type(1) > div > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(3) > span')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/aside[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[3]/div[1]/div[4]/div[3]/span[1]')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 6,
+      "name": "效果评测",
+      "page": "首页",
+      "page_url": "首页",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "效果评测",
+      "action": "click",
+      "description": "span ELEMENT 效果评测",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('效果评测', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('效果评测', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 72,
+          "value": "page.locator('div#app > div > aside > div > div > div:nth-of-type(4) > div:nth-of-type(1) > div > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(3) > span')",
+          "source": "css-path",
+          "strategy": "playwright"
+        },
+        {
+          "score": 68,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/aside[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[3]/div[1]/div[4]/div[3]/span[1]')",
+          "source": "xpath",
+          "strategy": "playwright"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_7",
+    "display_name": "发布管理",
+    "description": "发布管理",
+    "element_type": "BUTTON",
+    "page": "ui_page_7ba1b75c",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('发布管理', { exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#app > div > aside > div > div > div:nth-of-type(4) > div:nth-of-type(1) > div > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > span')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/aside[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[3]/div[2]/div[2]/div[1]/span[1]')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 7,
+      "name": "发布管理",
+      "page": "首页",
+      "page_url": "首页",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "发布管理",
+      "action": "click",
+      "description": "span ELEMENT 发布管理",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('发布管理', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('发布管理', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 72,
+          "value": "page.locator('div#app > div > aside > div > div > div:nth-of-type(4) > div:nth-of-type(1) > div > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > span')",
+          "source": "css-path",
+          "strategy": "playwright"
+        },
+        {
+          "score": 68,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/aside[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[3]/div[2]/div[2]/div[1]/span[1]')",
+          "source": "xpath",
+          "strategy": "playwright"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_8",
+    "display_name": "线上观测",
+    "description": "线上观测",
+    "element_type": "BUTTON",
+    "page": "ui_page_7ba1b75c",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('线上观测', { exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#app > div > aside > div > div > div:nth-of-type(4) > div:nth-of-type(1) > div > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > span')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/aside[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[3]/div[2]/div[2]/div[2]/span[1]')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 8,
+      "name": "线上观测",
+      "page": "首页",
+      "page_url": "首页",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "线上观测",
+      "action": "click",
+      "description": "span ELEMENT 线上观测",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('线上观测', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('线上观测', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 72,
+          "value": "page.locator('div#app > div > aside > div > div > div:nth-of-type(4) > div:nth-of-type(1) > div > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > span')",
+          "source": "css-path",
+          "strategy": "playwright"
+        },
+        {
+          "score": 68,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/aside[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[3]/div[2]/div[2]/div[2]/span[1]')",
+          "source": "xpath",
+          "strategy": "playwright"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_9",
+    "display_name": "自动优化",
+    "description": "自动优化",
+    "element_type": "BUTTON",
+    "page": "ui_page_7ba1b75c",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('自动优化', { exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#app > div > aside > div > div > div:nth-of-type(4) > div:nth-of-type(1) > div > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > span')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/aside[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[3]/div[2]/div[2]/div[3]/span[1]')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 9,
+      "name": "自动优化",
+      "page": "首页",
+      "page_url": "首页",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "自动优化",
+      "action": "click",
+      "description": "span ELEMENT 自动优化",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('自动优化', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('自动优化', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 72,
+          "value": "page.locator('div#app > div > aside > div > div > div:nth-of-type(4) > div:nth-of-type(1) > div > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > span')",
+          "source": "css-path",
+          "strategy": "playwright"
+        },
+        {
+          "score": 68,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/aside[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[3]/div[2]/div[2]/div[3]/span[1]')",
+          "source": "xpath",
+          "strategy": "playwright"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_10",
+    "display_name": "空间管理",
+    "description": "空间管理",
+    "element_type": "BUTTON",
+    "page": "ui_page_7ba1b75c",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('空间管理', { exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#app > div > aside > div > div > div:nth-of-type(4) > div:nth-of-type(1) > div > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/aside[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[3]/div[3]/div[2]/div[1]/span[1]')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 10,
+      "name": "空间管理",
+      "page": "首页",
+      "page_url": "首页",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "空间管理",
+      "action": "click",
+      "description": "span ELEMENT 空间管理",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('空间管理', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('空间管理', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 72,
+          "value": "page.locator('div#app > div > aside > div > div > div:nth-of-type(4) > div:nth-of-type(1) > div > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span')",
+          "source": "css-path",
+          "strategy": "playwright"
+        },
+        {
+          "score": 68,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/aside[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[3]/div[3]/div[2]/div[1]/span[1]')",
+          "source": "xpath",
+          "strategy": "playwright"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_11",
+    "display_name": "文档中心",
+    "description": "文档中心",
+    "element_type": "BUTTON",
+    "page": "ui_page_7ba1b75c",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('文档中心', { exact: true })",
+    "backup_locators": [
+      {
+        "strategy": "playwright",
+        "value": "page.locator('div#app > div > aside > div > div > div:nth-of-type(4) > div:nth-of-type(1) > div > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2) > span')"
+      },
+      {
+        "strategy": "playwright",
+        "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/aside[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[3]/div[3]/div[2]/div[2]/span[1]')"
+      }
+    ],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 11,
+      "name": "文档中心",
+      "page": "首页",
+      "page_url": "首页",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "文档中心",
+      "action": "click",
+      "description": "span ELEMENT 文档中心",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('文档中心', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('文档中心', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        },
+        {
+          "score": 72,
+          "value": "page.locator('div#app > div > aside > div > div > div:nth-of-type(4) > div:nth-of-type(1) > div > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2) > span')",
+          "source": "css-path",
+          "strategy": "playwright"
+        },
+        {
+          "score": 68,
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/aside[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[3]/div[3]/div[2]/div[2]/span[1]')",
+          "source": "xpath",
+          "strategy": "playwright"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  }
+]

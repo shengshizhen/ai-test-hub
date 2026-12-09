@@ -1,0 +1,17 @@
+{
+  "change": "canvas-pipeline",
+  "phase": "design",
+  "mode": "compact",
+  "canonical_spec": "openspec",
+  "generated_by": "comet-handoff.sh",
+  "context_hash": "9cb9eb5b16d17b60dd74d406101deb1b6828cc49ce539fcaf63f19f56a6abd45",
+  "files": [
+    { "path": "openspec/changes/canvas-pipeline/proposal.md", "sha256": "9121fe91f202139fa6cd93c1adcc0eeb7f44997b41693ca8948aa31720aaf393" },
+    { "path": "openspec/changes/canvas-pipeline/design.md", "sha256": "2622eda91581c399cd52969c13fc29e5691fbd41f843a74db2329f0568b57bbf" },
+    { "path": "openspec/changes/canvas-pipeline/tasks.md", "sha256": "4db451f6d91c6fc593f0461fdfacf7a3d5915b48b37859b41ba82317d9f49a2b" },
+    { "path": "openspec/changes/canvas-pipeline/specs/pipeline-canvas/spec.md", "sha256": "a727bfe1677ddb7399ae09d741716116710f1e26a221fc86cadf650f1d4f49a7" },
+    { "path": "openspec/changes/canvas-pipeline/specs/project-management/spec.md", "sha256": "bfe5541710304db2915f4724d1ecb4f0294b6a8e69aa613b70705a6a321eb972" },
+    { "path": "openspec/changes/canvas-pipeline/specs/requirement-pipeline/spec.md", "sha256": "b23eaf2def79adc328a2d1bac934f0a015ef9bb10d2508195e81f86c6a83c140" },
+    { "path": "openspec/changes/canvas-pipeline/specs/test-evaluation/spec.md", "sha256": "3e275f8f4bfa9966247892eb2bd24f8f5c9dcbb9e9f17b28e706597399c39581" }
+  ]
+}

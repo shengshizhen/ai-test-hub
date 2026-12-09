@@ -1,0 +1,4 @@
+# Comet 项目级配置（被 comet-guard / comet-state 读取）。
+# 本仓库的构建/验证闸门统一为 scripts/build.sh（后端 pytest + 前端 npm run build）。
+build_command: bash scripts/build.sh
+verify_command: bash scripts/build.sh

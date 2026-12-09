@@ -1,0 +1,121 @@
+{
+  "generatedFrom": "static",
+  "elements": [
+    {
+      "role": "button",
+      "name": "div element"
+    },
+    {
+      "role": "button",
+      "name": "创建智能体"
+    },
+    {
+      "role": "button",
+      "name": "探索广场"
+    },
+    {
+      "role": "button",
+      "name": "批量任务"
+    },
+    {
+      "role": "button",
+      "name": "工作台"
+    },
+    {
+      "role": "button",
+      "name": "资源库"
+    },
+    {
+      "role": "button",
+      "name": "效果评测"
+    },
+    {
+      "role": "button",
+      "name": "发布管理"
+    },
+    {
+      "role": "button",
+      "name": "线上观测"
+    },
+    {
+      "role": "button",
+      "name": "自动优化"
+    },
+    {
+      "role": "button",
+      "name": "空间管理"
+    },
+    {
+      "role": "button",
+      "name": "文档中心"
+    },
+    {
+      "role": "button",
+      "name": "div element"
+    },
+    {
+      "role": "button",
+      "name": "div element"
+    },
+    {
+      "role": "button",
+      "name": "bg.br"
+    },
+    {
+      "role": "button",
+      "name": "div element"
+    },
+    {
+      "role": "radio",
+      "name": "uuiRadioGroup_1786178399385_0"
+    },
+    {
+      "role": "radio",
+      "name": "uuiRadioGroup_1786178399385_0"
+    },
+    {
+      "role": "textbox",
+      "name": "请输入关键词搜索"
+    },
+    {
+      "role": "button",
+      "name": "知识库"
+    },
+    {
+      "role": "button",
+      "name": "数据库"
+    },
+    {
+      "role": "button",
+      "name": "插件库"
+    },
+    {
+      "role": "button",
+      "name": "卡片"
+    },
+    {
+      "role": "combobox",
+      "name": "全部"
+    },
+    {
+      "role": "button",
+      "name": "添加资源"
+    },
+    {
+      "role": "button",
+      "name": "列表视图"
+    },
+    {
+      "role": "button",
+      "name": "宫格视图"
+    },
+    {
+      "role": "button",
+      "name": "button element"
+    },
+    {
+      "role": "button",
+      "name": "button element"
+    }
+  ]
+}

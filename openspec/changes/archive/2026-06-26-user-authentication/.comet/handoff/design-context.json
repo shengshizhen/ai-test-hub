@@ -1,0 +1,15 @@
+{
+  "change": "user-authentication",
+  "phase": "design",
+  "mode": "compact",
+  "canonical_spec": "openspec",
+  "generated_by": "comet-handoff.sh",
+  "context_hash": "130c7d0788ad8b54735eac6d8b4c426314c7e324de938c59dff08bda13509385",
+  "files": [
+    { "path": "openspec/changes/user-authentication/proposal.md", "sha256": "53a14bcf22f0c470ef102ab7a21c23c0e438d70948fd984e5bc5bfcad75b88b5" },
+    { "path": "openspec/changes/user-authentication/design.md", "sha256": "ed144dd64fab73c148c18d66090fe408579dc16f79c969f639edc2bb518db083" },
+    { "path": "openspec/changes/user-authentication/tasks.md", "sha256": "20f8e12dae5a7177fd1a2b1dce395b992b5fec4e3c99592bffb40b9980b7760d" },
+    { "path": "openspec/changes/user-authentication/specs/model-configuration/spec.md", "sha256": "782a0c73ddbf2c8d7e97241e9b3f9e4030f4b61f6f7424704d684b811b3310e1" },
+    { "path": "openspec/changes/user-authentication/specs/user-authentication/spec.md", "sha256": "3178a42646968f681fe59521dec39438f4fe9f87e7b8eb01e64ef8effc220496" }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "test_plan": {
+    "id": null,
+    "name": "Local login smoke",
+    "project_id": 1,
+    "project_name": "Local UI Execution Project"
+  },
+  "report": {
+    "id": 1,
+    "name": "Local login smoke 调试报告",
+    "started_at": "2026-07-29T01:29:36",
+    "ended_at": "2026-07-29T01:29:48.052771+00:00",
+    "executed_by": ""
+  },
+  "selected_case_ids": [
+    1
+  ],
+  "cases": [
+    {
+      "case_id": 1,
+      "case_name": "Local login smoke",
+      "task_description": "Open Login page and click Login button",
+      "assertion_description": "",
+      "execution": {
+        "id": 1,
+        "case_name": "Local login smoke",
+        "task_description": "Open Login page and click Login button",
+        "status": "failed",
+        "logs": "[{\"script\": \"workspace\\\\ui_automation\\\\projects\\\\project_1\\\\cases\\\\case_1\\\\generated_scripts\\\\test_local_login_smoke.py\", \"status\": \"failed\", \"pytest\": {\"returncode\": 1, \"command\": [\"D:\\\\code\\\\python\\\\ai-test-hub\\\\backend\\\\venv\\\\Scripts\\\\python.exe\", \"-m\", \"pytest\", \"workspace\\\\ui_automation\\\\projects\\\\project_1\\\\cases\\\\case_1\\\\generated_scripts\\\\test_local_login_smoke.py\", \"-q\", \"-s\", \"--tb=short\"], \"duration_ms\": 10323, \"stdout_tail\": \"F\\n================================== FAILURES ===================================\\n___________________________ test_local_login_smoke ____________________________\\nworkspace\\\\ui_automation\\\\projects\\\\project_1\\\\cases\\\\case_1\\\\generated_scripts\\\\test_local_login_smoke.py:77: in test_local_login_smoke\\n    assert False, 'No executable steps generated for this PageObject plan'\\nE   AssertionError: No executable steps generated for this PageObject plan\\nE   assert False\\n============================== warnings summary ===============================\\nworkspace\\\\ui_automation\\\\projects\\\\project_1\\\\cases\\\\case_1\\\\generated_scripts\\\\test_local_login_smoke.py:71\\n  D:\\\\code\\\\python\\\\ai-test-hub\\\\temp\\\\ui-real-run-local-pass\\\\workspace\\\\ui_automation\\\\projects\\\\project_1\\\\cases\\\\case_1\\\\generated_scripts\\\\test_local_login_smoke.py:71: PytestUnknownMarkWarning: Unknown pytest.mark.ui - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html\\n    @pytest.mark.ui\\n\\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\\n=========================== short test summary info ===========================\\nFAILED workspace/ui_automation/projects/project_1/cases/case_1/generated_scripts/test_local_login_smoke.py::test_local_login_smoke\\n1 failed, 1 warning in 9.30s\\n\", \"stderr_tail\": \"\"}, \"reports\": [{\"case_name\": \"Local login smoke\", \"run_id\": \"20260729_092938\", \"status\": \"failed\", \"started_at\": 1785288579.0647833, \"finished_at\": 1785288586.539314, \"duration_ms\": 7474, \"summary\": {\"total_steps\": 0, \"passed_steps\": 0, \"failed_steps\": 0}, \"artifacts\": {\"root\": \"D:\\\\code\\\\python\\\\ai-test-hub\\\\temp\\\\ui-real-run-local-pass\\\\workspace\\\\ui_automation\\\\projects\\\\project_1\\\\runs\\\\run_1\\\\cases\\\\case_1\\\\artifacts\\\\Local_login_smoke\\\\20260729_092938\", \"screenshots\": \"D:\\\\code\\\\python\\\\ai-test-hub\\\\temp\\\\ui-real-run-local-pass\\\\workspace\\\\ui_automation\\\\projects\\\\project_1\\\\runs\\\\run_1\\\\cases\\\\case_1\\\\artifacts\\\\Local_login_smoke\\\\20260729_092938\\\\screenshots\", \"videos\": \"D:\\\\code\\\\python\\\\ai-test-hub\\\\temp\\\\ui-real-run-local-pass\\\\workspace\\\\ui_automation\\\\projects\\\\project_1\\\\runs\\\\run_1\\\\cases\\\\case_1\\\\artifacts\\\\Local_login_smoke\\\\20260729_092938\\\\videos\", \"traces\": \"D:\\\\code\\\\python\\\\ai-test-hub\\\\temp\\\\ui-real-run-local-pass\\\\workspace\\\\ui_automation\\\\projects\\\\project_1\\\\runs\\\\run_1\\\\cases\\\\case_1\\\\artifacts\\\\Local_login_smoke\\\\20260729_092938\\\\traces\"}, \"steps\": [], \"final_url\": \"file:///D:/code/python/ai-test-hub/temp/ui-real-run-local-pass/login.html\", \"final_title\": \"Login page\", \"final_page_text\": \"Login\\nHome page\", \"final_page_html\": \"<!DOCTYPE html><html><head><title>Login page</title></head><body><button id=\\\"login\\\">Login</button><div id=\\\"home\\\">Home page</div></body></html>\", \"report_file\": \"D:\\\\code\\\\python\\\\ai-test-hub\\\\temp\\\\ui-real-run-local-pass\\\\workspace\\\\ui_automation\\\\projects\\\\project_1\\\\runs\\\\run_1\\\\cases\\\\case_1\\\\runtime_reports\\\\Local login smoke_20260729_092938.json\"}], \"artifacts\": {\"screenshots\": [\"D:\\\\code\\\\python\\\\ai-test-hub\\\\temp\\\\ui-real-run-local-pass\\\\workspace\\\\ui_automation\\\\projects\\\\project_1\\\\runs\\\\run_1\\\\cases\\\\case_1\\\\artifacts\\\\Local_login_smoke\\\\20260729_092938\\\\screenshots\\\\001_failure.png\"], \"videos\": [\"D:\\\\code\\\\python\\\\ai-test-hub\\\\temp\\\\ui-real-run-local-pass\\\\workspace\\\\ui_automation\\\\projects\\\\project_1\\\\runs\\\\run_1\\\\cases\\\\case_1\\\\artifacts\\\\Local_login_smoke\\\\20260729_092938\\\\videos\\\\page@06ca21f8f67c9938250e64bf9b2b4595.webm\"], \"traces\": []}}]"
+      },
+      "runner_result": {
+        "schemaVersion": "1.0.0",
+        "runner": "ui-test-script-runner",
+        "script": "workspace\\ui_automation\\projects\\project_1\\cases\\case_1\\generated_scripts\\test_local_login_smoke.py",
+        "scripts": [
+          "workspace\\ui_automation\\projects\\project_1\\cases\\case_1\\generated_scripts\\test_local_login_smoke.py"
+        ],
+        "plan": "workspace\\ui_automation\\projects\\project_1\\cases\\case_1\\test_plans\\local_login_smoke\\test_plan.json",
+        "status": "failed",
+        "pytest": {
+          "returncode": 1,
+          "command": [
+            "D:\\code\\python\\ai-test-hub\\backend\\venv\\Scripts\\python.exe",
+            "-m",
+            "pytest",
+            "workspace\\ui_automation\\projects\\project_1\\cases\\case_1\\generated_scripts\\test_local_login_smoke.py",
+            "-q",
+            "-s",
+            "--tb=short"
+          ],
+          "duration_ms": 10323,
+          "stdout_tail": "F\n================================== FAILURES ===================================\n___________________________ test_local_login_smoke ____________________________\nworkspace\\ui_automation\\projects\\project_1\\cases\\case_1\\generated_scripts\\test_local_login_smoke.py:77: in test_local_login_smoke\n    assert False, 'No executable steps generated for this PageObject plan'\nE   AssertionError: No executable steps generated for this PageObject plan\nE   assert False\n============================== warnings summary ===============================\nworkspace\\ui_automation\\projects\\project_1\\cases\\case_1\\generated_scripts\\test_local_login_smoke.py:71\n  D:\\code\\python\\ai-test-hub\\temp\\ui-real-run-local-pass\\workspace\\ui_automation\\projects\\project_1\\cases\\case_1\\generated_scripts\\test_local_login_smoke.py:71: PytestUnknownMarkWarning: Unknown pytest.mark.ui - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html\n    @pytest.mark.ui\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED workspace/ui_automation/projects/project_1/cases/case_1/generated_scripts/test_local_login_smoke.py::test_local_login_smoke\n1 failed, 1 warning in 9.30s\n",
+          "stderr_tail": "",
+          "runner_returncode": 1
+        },
+        "executions": [
+          {
+            "script": "workspace\\ui_automation\\projects\\project_1\\cases\\case_1\\generated_scripts\\test_local_login_smoke.py",
+            "status": "failed",
+            "pytest": {
+              "returncode": 1,
+              "command": [
+                "D:\\code\\python\\ai-test-hub\\backend\\venv\\Scripts\\python.exe",
+                "-m",
+                "pytest",
+                "workspace\\ui_automation\\projects\\project_1\\cases\\case_1\\generated_scripts\\test_local_login_smoke.py",
+                "-q",
+                "-s",
+                "--tb=short"
+              ],
+              "duration_ms": 10323,
+              "stdout_tail": "F\n================================== FAILURES ===================================\n___________________________ test_local_login_smoke ____________________________\nworkspace\\ui_automation\\projects\\project_1\\cases\\case_1\\generated_scripts\\test_local_login_smoke.py:77: in test_local_login_smoke\n    assert False, 'No executable steps generated for this PageObject plan'\nE   AssertionError: No executable steps generated for this PageObject plan\nE   assert False\n============================== warnings summary ===============================\nworkspace\\ui_automation\\projects\\project_1\\cases\\case_1\\generated_scripts\\test_local_login_smoke.py:71\n  D:\\code\\python\\ai-test-hub\\temp\\ui-real-run-local-pass\\workspace\\ui_automation\\projects\\project_1\\cases\\case_1\\generated_scripts\\test_local_login_smoke.py:71: PytestUnknownMarkWarning: Unknown pytest.mark.ui - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html\n    @pytest.mark.ui\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED workspace/ui_automation/projects/project_1/cases/case_1/generated_scripts/test_local_login_smoke.py::test_local_login_smoke\n1 failed, 1 warning in 9.30s\n",
+              "stderr_tail": ""
+            },
+            "reports": [
+              {
+                "case_name": "Local login smoke",
+                "run_id": "20260729_092938",
+                "status": "failed",
+                "started_at": 1785288579.0647833,
+                "finished_at": 1785288586.539314,
+                "duration_ms": 7474,
+                "summary": {
+                  "total_steps": 0,
+                  "passed_steps": 0,
+                  "failed_steps": 0
+                },
+                "artifacts": {
+                  "root": "D:\\code\\python\\ai-test-hub\\temp\\ui-real-run-local-pass\\workspace\\ui_automation\\projects\\project_1\\runs\\run_1\\cases\\case_1\\artifacts\\Local_login_smoke\\20260729_092938",
+                  "screenshots": "D:\\code\\python\\ai-test-hub\\temp\\ui-real-run-local-pass\\workspace\\ui_automation\\projects\\project_1\\runs\\run_1\\cases\\case_1\\artifacts\\Local_login_smoke\\20260729_092938\\screenshots",
+                  "videos": "D:\\code\\python\\ai-test-hub\\temp\\ui-real-run-local-pass\\workspace\\ui_automation\\projects\\project_1\\runs\\run_1\\cases\\case_1\\artifacts\\Local_login_smoke\\20260729_092938\\videos",
+                  "traces": "D:\\code\\python\\ai-test-hub\\temp\\ui-real-run-local-pass\\workspace\\ui_automation\\projects\\project_1\\runs\\run_1\\cases\\case_1\\artifacts\\Local_login_smoke\\20260729_092938\\traces"
+                },
+                "steps": [],
+                "final_url": "file:///D:/code/python/ai-test-hub/temp/ui-real-run-local-pass/login.html",
+                "final_title": "Login page",
+                "final_page_text": "Login\nHome page",
+                "final_page_html": "<!DOCTYPE html><html><head><title>Login page</title></head><body><button id=\"login\">Login</button><div id=\"home\">Home page</div></body></html>",
+                "report_file": "D:\\code\\python\\ai-test-hub\\temp\\ui-real-run-local-pass\\workspace\\ui_automation\\projects\\project_1\\runs\\run_1\\cases\\case_1\\runtime_reports\\Local login smoke_20260729_092938.json"
+              }
+            ],
+            "artifacts": {
+              "screenshots": [
+                "D:\\code\\python\\ai-test-hub\\temp\\ui-real-run-local-pass\\workspace\\ui_automation\\projects\\project_1\\runs\\run_1\\cases\\case_1\\artifacts\\Local_login_smoke\\20260729_092938\\screenshots\\001_failure.png"
+              ],
+              "videos": [
+                "D:\\code\\python\\ai-test-hub\\temp\\ui-real-run-local-pass\\workspace\\ui_automation\\projects\\project_1\\runs\\run_1\\cases\\case_1\\artifacts\\Local_login_smoke\\20260729_092938\\videos\\page@06ca21f8f67c9938250e64bf9b2b4595.webm"
+              ],
+              "traces": []
+            }
+          }
+        ],
+        "environment_overrides": {
+          "artifact_root": "D:\\code\\python\\ai-test-hub\\temp\\ui-real-run-local-pass\\workspace\\ui_automation\\projects\\project_1\\runs\\run_1\\cases\\case_1\\artifacts",
+          "report_root": "D:\\code\\python\\ai-test-hub\\temp\\ui-real-run-local-pass\\workspace\\ui_automation\\projects\\project_1\\runs\\run_1\\cases\\case_1\\runtime_reports",
+          "enable_video": true,
+          "enable_trace": true,
+          "screenshot_on_step": true,
+          "screenshot_on_failure": true,
+          "base_url": "file:///D:/code/python/ai-test-hub/temp/ui-real-run-local-pass/login.html"
+        },
+        "reports": [
+          {
+            "case_name": "Local login smoke",
+            "run_id": "20260729_092938",
+            "status": "failed",
+            "started_at": 1785288579.0647833,
+            "finished_at": 1785288586.539314,
+            "duration_ms": 7474,
+            "summary": {
+              "total_steps": 0,
+              "passed_steps": 0,
+              "failed_steps": 0
+            },
+            "artifacts": {
+              "root": "D:\\code\\python\\ai-test-hub\\temp\\ui-real-run-local-pass\\workspace\\ui_automation\\projects\\project_1\\runs\\run_1\\cases\\case_1\\artifacts\\Local_login_smoke\\20260729_092938",
+              "screenshots": "D:\\code\\python\\ai-test-hub\\temp\\ui-real-run-local-pass\\workspace\\ui_automation\\projects\\project_1\\runs\\run_1\\cases\\case_1\\artifacts\\Local_login_smoke\\20260729_092938\\screenshots",
+              "videos": "D:\\code\\python\\ai-test-hub\\temp\\ui-real-run-local-pass\\workspace\\ui_automation\\projects\\project_1\\runs\\run_1\\cases\\case_1\\artifacts\\Local_login_smoke\\20260729_092938\\videos",
+              "traces": "D:\\code\\python\\ai-test-hub\\temp\\ui-real-run-local-pass\\workspace\\ui_automation\\projects\\project_1\\runs\\run_1\\cases\\case_1\\artifacts\\Local_login_smoke\\20260729_092938\\traces"
+            },
+            "steps": [],
+            "final_url": "file:///D:/code/python/ai-test-hub/temp/ui-real-run-local-pass/login.html",
+            "final_title": "Login page",
+            "final_page_text": "Login\nHome page",
+            "final_page_html": "<!DOCTYPE html><html><head><title>Login page</title></head><body><button id=\"login\">Login</button><div id=\"home\">Home page</div></body></html>",
+            "report_file": "D:\\code\\python\\ai-test-hub\\temp\\ui-real-run-local-pass\\workspace\\ui_automation\\projects\\project_1\\runs\\run_1\\cases\\case_1\\runtime_reports\\Local login smoke_20260729_092938.json"
+          }
+        ],
+        "artifacts": {
+          "screenshots": [
+            "D:\\code\\python\\ai-test-hub\\temp\\ui-real-run-local-pass\\workspace\\ui_automation\\projects\\project_1\\runs\\run_1\\cases\\case_1\\artifacts\\Local_login_smoke\\20260729_092938\\screenshots\\001_failure.png"
+          ],
+          "videos": [
+            "D:\\code\\python\\ai-test-hub\\temp\\ui-real-run-local-pass\\workspace\\ui_automation\\projects\\project_1\\runs\\run_1\\cases\\case_1\\artifacts\\Local_login_smoke\\20260729_092938\\videos\\page@06ca21f8f67c9938250e64bf9b2b4595.webm"
+          ],
+          "traces": []
+        },
+        "post_assertion": {
+          "enabled": false,
+          "status": "skipped",
+          "assertion": "",
+          "reason": "post assertion disabled",
+          "evidence": []
+        },
+        "database": {
+          "enabled": false,
+          "target": "",
+          "record_id": null,
+          "status": "skipped",
+          "error": ""
+        },
+        "output_file": "workspace\\ui_automation\\script_runs\\test_local_login_smoke\\20260729_092937\\run_result.json",
+        "runner_stderr": ""
+      },
+      "runner_result_file": "workspace\\ui_automation\\script_runs\\test_local_login_smoke\\20260729_092937\\run_result.json",
+      "script_file": "D:\\code\\python\\ai-test-hub\\temp\\ui-real-run-local-pass\\workspace\\ui_automation\\projects\\project_1\\cases\\case_1\\generated_scripts\\test_local_login_smoke.py",
+      "script_snapshot": "\"\"\"\n由 PageObjectPlanCompiler 根据 AI 规划结果自动生成。\n来源计划文件：D:/code/python/ai-test-hub/temp/ui-real-run-local-pass/workspace/ui_automation/projects/project_1/cases/case_1/test_plans/local_login_smoke/test_plan.json\n\n这个脚本使用 pytest + Playwright Runtime 执行 UI 自动化。\n业务流程和参数可以在本文件中调整；页面元素定位和通用 UI 行为应维护在 PageObject 中。\nMANUAL EDITS 标记之间的代码会在重新生成脚本时保留，适合放人工补充的调试步骤或临时断言。\n\"\"\"\n\nimport json\nimport os\n\nimport pytest\n\nfrom app.modules.automation.framework import AutomationRuntime, RuntimeEnvironment\nfrom workspace.ui_automation.projects.project_1.page_objects.login_page.login_page_page import LoginPagePage\n\n\n# 是否检测到人工维护区已经被修改。True 表示重新生成脚本时保留了人工补充内容。\nMANUAL_MODIFIED = False\n\n# 默认执行环境。runner 会通过 UI_AUTOMATION_ENVIRONMENT_OVERRIDES 注入环境、变量和 Mock 数据。\nENVIRONMENT = {'name': 'local',\n 'base_url': '',\n 'browser': 'chromium',\n 'headless': False,\n 'viewport': {'width': 1920, 'height': 1080},\n 'timeout_ms': 10000,\n 'slow_mo_ms': 0,\n 'ignore_https_errors': True,\n 'enable_video': True,\n 'enable_trace': True,\n 'enable_self_healing': True,\n 'screenshot_on_step': True,\n 'screenshot_on_failure': True,\n 'artifact_root': 'workspace\\\\ui_automation\\\\artifacts',\n 'report_root': 'workspace\\\\ui_automation\\\\reports',\n 'variables': {},\n 'mock_data': {},\n 'headers': {},\n 'cookies': {}}\n\n# 自然语言断言配置。Playwright 步骤执行完成后，runner 会基于最终页面内容触发 AI 后置断言。\nPOST_ASSERTION = {'enabled': False,\n 'type': 'ai_assertion',\n 'assertion_description': '',\n 'trigger': 'after_playwright_execution'}\n\n# AI 规划时无法匹配到 PageObject 方法或元素的需求，保留在这里方便人工补齐。\nUNRESOLVED_REQUIREMENTS = []\n\n\ndef _deep_update(target, updates):\n    # 递归合并运行时覆盖配置，保证不同环境可以复用同一份脚本。\n    for key, value in (updates or {}).items():\n        if isinstance(value, dict) and isinstance(target.get(key), dict):\n            _deep_update(target[key], value)\n        else:\n            target[key] = value\n    return target\n\n\ndef _runtime_environment():\n    # 从默认配置开始，再叠加 runner 传入的环境变量、测试数据和 Mock 参数。\n    payload = dict(ENVIRONMENT)\n    overrides = json.loads(os.getenv(\"UI_AUTOMATION_ENVIRONMENT_OVERRIDES\") or \"{}\")\n    _deep_update(payload, overrides)\n    return RuntimeEnvironment.from_mapping(payload)\n\n\n@pytest.mark.ui\ndef test_local_login_smoke():\n    # 创建自动化运行时：负责启动浏览器、记录步骤、截图、视频、trace 和最终页面快照。\n    environment = _runtime_environment()\n    with AutomationRuntime(environment, case_name='Local login smoke') as runtime:\n        login_page_page = LoginPagePage(runtime)\n        assert False, 'No executable steps generated for this PageObject plan'\n        # >>> MANUAL EDITS START\n        # 可以在这里补充人工维护的步骤，例如 runtime.run_step(...) 或 PageObject 方法调用。\n        # <<< MANUAL EDITS END\n",
+      "screenshots": [
+        "D:\\code\\python\\ai-test-hub\\temp\\ui-real-run-local-pass\\workspace\\ui_automation\\projects\\project_1\\runs\\run_1\\cases\\case_1\\artifacts\\Local_login_smoke\\20260729_092938\\screenshots\\001_failure.png"
+      ],
+      "videos": [
+        "D:\\code\\python\\ai-test-hub\\temp\\ui-real-run-local-pass\\workspace\\ui_automation\\projects\\project_1\\runs\\run_1\\cases\\case_1\\artifacts\\Local_login_smoke\\20260729_092938\\videos\\page@06ca21f8f67c9938250e64bf9b2b4595.webm"
+      ],
+      "traces": [],
+      "artifacts": {
+        "screenshots": [
+          "D:\\code\\python\\ai-test-hub\\temp\\ui-real-run-local-pass\\workspace\\ui_automation\\projects\\project_1\\runs\\run_1\\cases\\case_1\\artifacts\\Local_login_smoke\\20260729_092938\\screenshots\\001_failure.png"
+        ],
+        "videos": [
+          "D:\\code\\python\\ai-test-hub\\temp\\ui-real-run-local-pass\\workspace\\ui_automation\\projects\\project_1\\runs\\run_1\\cases\\case_1\\artifacts\\Local_login_smoke\\20260729_092938\\videos\\page@06ca21f8f67c9938250e64bf9b2b4595.webm"
+        ],
+        "traces": []
+      },
+      "ai_assertion": {
+        "enabled": false,
+        "status": "skipped",
+        "assertion": "",
+        "reason": "post assertion disabled",
+        "evidence": []
+      },
+      "failure_analysis": {
+        "root_cause": "F\n================================== FAILURES ===================================\n___________________________ test_local_login_smoke ____________________________\nworkspace\\ui_automation\\projects\\project_1\\cases\\case_1\\generated_scripts\\test_local_login_smoke.py:77: in test_local_login_smoke\n    assert False, 'No executable steps generated for this PageObject plan'\nE   AssertionError: No executable steps generated for this PageObject plan\nE   assert False\n============================== warnings summary ===============================\nworkspace\\ui_automation\\projects\\project_1\\cases\\case_1\\generated_scripts\\test_local_login_smoke.py:71\n  D:\\code\\python\\ai-test-hub\\temp\\ui-real-run-local-pass\\workspace\\ui_automation\\projects\\project_1\\cases\\case_1\\generated_scripts\\test_local_login_smoke.py:71: PytestUnknownMarkWarning: Unknown pytest.mark.ui - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html\n    @pytest.mark.ui\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED workspace/ui_automation/projects/project_1/cases/case_1/generated_scripts/test_local_login_smoke.py::test_local_login_smoke\n1 failed, 1 warning in 9.30s\n",
+        "evidence": [
+          {
+            "script": "workspace\\ui_automation\\projects\\project_1\\cases\\case_1\\generated_scripts\\test_local_login_smoke.py",
+            "status": "failed",
+            "pytest": {
+              "returncode": 1,
+              "command": [
+                "D:\\code\\python\\ai-test-hub\\backend\\venv\\Scripts\\python.exe",
+                "-m",
+                "pytest",
+                "workspace\\ui_automation\\projects\\project_1\\cases\\case_1\\generated_scripts\\test_local_login_smoke.py",
+                "-q",
+                "-s",
+                "--tb=short"
+              ],
+              "duration_ms": 10323,
+              "stdout_tail": "F\n================================== FAILURES ===================================\n___________________________ test_local_login_smoke ____________________________\nworkspace\\ui_automation\\projects\\project_1\\cases\\case_1\\generated_scripts\\test_local_login_smoke.py:77: in test_local_login_smoke\n    assert False, 'No executable steps generated for this PageObject plan'\nE   AssertionError: No executable steps generated for this PageObject plan\nE   assert False\n============================== warnings summary ===============================\nworkspace\\ui_automation\\projects\\project_1\\cases\\case_1\\generated_scripts\\test_local_login_smoke.py:71\n  D:\\code\\python\\ai-test-hub\\temp\\ui-real-run-local-pass\\workspace\\ui_automation\\projects\\project_1\\cases\\case_1\\generated_scripts\\test_local_login_smoke.py:71: PytestUnknownMarkWarning: Unknown pytest.mark.ui - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html\n    @pytest.mark.ui\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED workspace/ui_automation/projects/project_1/cases/case_1/generated_scripts/test_local_login_smoke.py::test_local_login_smoke\n1 failed, 1 warning in 9.30s\n",
+              "stderr_tail": ""
+            },
+            "reports": [
+              {
+                "case_name": "Local login smoke",
+                "run_id": "20260729_092938",
+                "status": "failed",
+                "started_at": 1785288579.0647833,
+                "finished_at": 1785288586.539314,
+                "duration_ms": 7474,
+                "summary": {
+                  "total_steps": 0,
+                  "passed_steps": 0,
+                  "failed_steps": 0
+                },
+                "artifacts": {
+                  "root": "D:\\code\\python\\ai-test-hub\\temp\\ui-real-run-local-pass\\workspace\\ui_automation\\projects\\project_1\\runs\\run_1\\cases\\case_1\\artifacts\\Local_login_smoke\\20260729_092938",
+                  "screenshots": "D:\\code\\python\\ai-test-hub\\temp\\ui-real-run-local-pass\\workspace\\ui_automation\\projects\\project_1\\runs\\run_1\\cases\\case_1\\artifacts\\Local_login_smoke\\20260729_092938\\screenshots",
+                  "videos": "D:\\code\\python\\ai-test-hub\\temp\\ui-real-run-local-pass\\workspace\\ui_automation\\projects\\project_1\\runs\\run_1\\cases\\case_1\\artifacts\\Local_login_smoke\\20260729_092938\\videos",
+                  "traces": "D:\\code\\python\\ai-test-hub\\temp\\ui-real-run-local-pass\\workspace\\ui_automation\\projects\\project_1\\runs\\run_1\\cases\\case_1\\artifacts\\Local_login_smoke\\20260729_092938\\traces"
+                },
+                "steps": [],
+                "final_url": "file:///D:/code/python/ai-test-hub/temp/ui-real-run-local-pass/login.html",
+                "final_title": "Login page",
+                "final_page_text": "Login\nHome page",
+                "final_page_html": "<!DOCTYPE html><html><head><title>Login page</title></head><body><button id=\"login\">Login</button><div id=\"home\">Home page</div></body></html>",
+                "report_file": "D:\\code\\python\\ai-test-hub\\temp\\ui-real-run-local-pass\\workspace\\ui_automation\\projects\\project_1\\runs\\run_1\\cases\\case_1\\runtime_reports\\Local login smoke_20260729_092938.json"
+              }
+            ],
+            "artifacts": {
+              "screenshots": [
+                "D:\\code\\python\\ai-test-hub\\temp\\ui-real-run-local-pass\\workspace\\ui_automation\\projects\\project_1\\runs\\run_1\\cases\\case_1\\artifacts\\Local_login_smoke\\20260729_092938\\screenshots\\001_failure.png"
+              ],
+              "videos": [
+                "D:\\code\\python\\ai-test-hub\\temp\\ui-real-run-local-pass\\workspace\\ui_automation\\projects\\project_1\\runs\\run_1\\cases\\case_1\\artifacts\\Local_login_smoke\\20260729_092938\\videos\\page@06ca21f8f67c9938250e64bf9b2b4595.webm"
+              ],
+              "traces": []
+            }
+          }
+        ],
+        "recommendation": "Review the generated script, locator evidence, screenshots, videos, and trace artifacts for the failing step."
+      }
+    }
+  ]
+}

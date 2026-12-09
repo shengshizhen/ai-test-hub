@@ -1,0 +1,258 @@
+{
+  "schemaVersion": "1.0.0",
+  "source": {
+    "skill": "ui-test-case-planner",
+    "page_object_root": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects",
+    "planner": "rule_based_page_object_method_planner",
+    "output_file": "backend/app/modules/automation/ui_automation/projects/project_18/cases/case_1/test_plans/ui_case/test_plan.json"
+  },
+  "compiler_target": "playwright_pytest_page_object",
+  "engine": "playwright",
+  "framework": "pytest",
+  "case": {
+    "case_name": "登陆百工",
+    "case_key": "ui_case",
+    "natural_language": "1.访问https://www.cybotstar.cn/login\n2.输入账号bg.br@brgroup.com\n3.输入密码@Brgroup0\n4.识别验证码图片，输入验证码，勾选协议\n5.点击登录\n6.等待页面加载完成\n7.点击【线上观测】菜单"
+  },
+  "runtime": {
+    "base_url": "{{base_url}}",
+    "browser": "chromium",
+    "headless": true,
+    "video": true,
+    "screenshots": true,
+    "trace": true,
+    "captcha": {
+      "mode": "ddddocr",
+      "max_attempts": 2
+    }
+  },
+  "page_objects": [
+    {
+      "page_key": "ui_page_e15d135c",
+      "page_name": "百融百工页面",
+      "class_name": "UiPageE15d135cPage",
+      "import_path": "app.modules.automation.ui_automation.projects.project_18.page_objects.ui_page_e15d135c.ui_page_e15d135c_page",
+      "file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_e15d135c/ui_page_e15d135c_page.py",
+      "db_payload": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_e15d135c/db_payload.json",
+      "public_methods": [
+        {
+          "name": "login",
+          "parameters": [
+            "username",
+            "password"
+          ],
+          "description": "输入登录信息并点击登录"
+        },
+        {
+          "name": "assert_login_ready",
+          "parameters": [],
+          "description": "断言登录按钮可见"
+        }
+      ]
+    },
+    {
+      "page_key": "ui_page_49a4c09f",
+      "page_name": "百融百工页面",
+      "class_name": "UiPage49a4c09fPage",
+      "import_path": "app.modules.automation.ui_automation.projects.project_18.page_objects.ui_page_49a4c09f.ui_page_49a4c09f_page",
+      "file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_49a4c09f/ui_page_49a4c09f_page.py",
+      "db_payload": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_49a4c09f/db_payload.json",
+      "public_methods": []
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "type": "runtime",
+      "action": "navigate",
+      "target": "https://www.cybotstar.cn/login",
+      "description": "访问 https://www.cybotstar.cn/login"
+    },
+    {
+      "step": 2,
+      "type": "element",
+      "page": "UiPageE15d135cPage",
+      "page_key": "ui_page_e15d135c",
+      "action": "fill",
+      "element": "username_input",
+      "value": "{{username}}",
+      "description": "输入登录账号",
+      "source": {
+        "page_object_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_e15d135c/ui_page_e15d135c_page.py",
+        "db_payload_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_e15d135c/db_payload.json"
+      }
+    },
+    {
+      "step": 3,
+      "type": "element",
+      "page": "UiPageE15d135cPage",
+      "page_key": "ui_page_e15d135c",
+      "action": "fill",
+      "element": "password_input",
+      "value": "{{password}}",
+      "description": "输入登录密码",
+      "source": {
+        "page_object_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_e15d135c/ui_page_e15d135c_page.py",
+        "db_payload_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_e15d135c/db_payload.json"
+      }
+    },
+    {
+      "step": 4,
+      "type": "captcha",
+      "page": "UiPageE15d135cPage",
+      "page_key": "ui_page_e15d135c",
+      "image_element": "captcha_element",
+      "input_element": "captcha_input",
+      "mode": "ddddocr",
+      "max_attempts": 2,
+      "description": "识别并填写图形验证码"
+    },
+    {
+      "step": 5,
+      "type": "element",
+      "page": "UiPageE15d135cPage",
+      "page_key": "ui_page_e15d135c",
+      "action": "check",
+      "element": "agreement_checkbox",
+      "description": "勾选并同意用户协议",
+      "source": {
+        "page_object_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_e15d135c/ui_page_e15d135c_page.py",
+        "db_payload_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_e15d135c/db_payload.json"
+      }
+    },
+    {
+      "step": 6,
+      "type": "element",
+      "page": "UiPageE15d135cPage",
+      "page_key": "ui_page_e15d135c",
+      "action": "captchaLogin",
+      "element": "login_button",
+      "description": "点击登录按钮",
+      "source": {
+        "page_object_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_e15d135c/ui_page_e15d135c_page.py",
+        "db_payload_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_e15d135c/db_payload.json"
+      },
+      "value": "**/agentStore**"
+    },
+    {
+      "step": 7,
+      "type": "element",
+      "page": "UiPage49a4c09fPage",
+      "page_key": "ui_page_49a4c09f",
+      "action": "click",
+      "element": "element_button_8",
+      "element_type": "BUTTON",
+      "description": "点击【线上观测】菜单",
+      "fallback": true,
+      "source": {
+        "page_object_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_49a4c09f/ui_page_49a4c09f_page.py",
+        "db_payload_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_49a4c09f/db_payload.json"
+      }
+    }
+  ],
+  "requirements": [
+    {
+      "id": "requirement_1",
+      "text": "访问https://www.cybotstar.cn/login",
+      "critical": true,
+      "mapped_steps": [
+        1,
+        6
+      ],
+      "status": "covered"
+    },
+    {
+      "id": "requirement_2",
+      "text": "输入账号bg.br@brgroup.com",
+      "critical": true,
+      "mapped_steps": [
+        2
+      ],
+      "status": "covered"
+    },
+    {
+      "id": "requirement_3",
+      "text": "输入密码@Brgroup0",
+      "critical": true,
+      "mapped_steps": [
+        3
+      ],
+      "status": "covered"
+    },
+    {
+      "id": "requirement_4",
+      "text": "识别验证码图片，输入验证码，勾选协议",
+      "critical": true,
+      "mapped_steps": [
+        4,
+        5
+      ],
+      "status": "covered"
+    },
+    {
+      "id": "requirement_5",
+      "text": "点击登录",
+      "critical": true,
+      "mapped_steps": [
+        6
+      ],
+      "status": "covered"
+    },
+    {
+      "id": "requirement_6",
+      "text": "等待页面加载完成",
+      "critical": true,
+      "mapped_steps": [
+        6
+      ],
+      "status": "covered"
+    },
+    {
+      "id": "requirement_7",
+      "text": "点击【线上观测】菜单",
+      "critical": true,
+      "mapped_steps": [
+        7
+      ],
+      "status": "covered"
+    }
+  ],
+  "variables": {
+    "username": {
+      "value": "bg.br@brgroup.com",
+      "source": "natural_language",
+      "sensitive": false
+    },
+    "password": {
+      "value": "@Brgroup0",
+      "source": "natural_language",
+      "sensitive": true
+    },
+    "captcha": {
+      "value": "{{captcha}}",
+      "source": "runtime_ocr",
+      "dynamic": true
+    }
+  },
+  "post_assertion": {
+    "enabled": true,
+    "type": "ai_assertion",
+    "assertion_description": "存在线上观测菜单",
+    "trigger": "after_playwright_execution"
+  },
+  "unresolved_requirements": [],
+  "metadata": {
+    "matched_page_count": 2,
+    "step_count": 7,
+    "fallback_used": false,
+    "can_compile_without_review": true,
+    "quality_gate": {
+      "status": "passed",
+      "coverage_rate": 1.0,
+      "critical_step_coverage": 1.0,
+      "blocking_codes": [],
+      "blocking_issues": [],
+      "warnings": []
+    }
+  }
+}

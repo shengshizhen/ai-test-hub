@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI Test Script Runner"
+  short_description: "Run generated Playwright pytest scripts and collect results"
+  default_prompt: "执行已生成的 UI 自动化 pytest 脚本，传入环境变量和 Mock 参数，收集截图、视频、trace、报告，并回写执行结果"

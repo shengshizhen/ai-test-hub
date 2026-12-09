@@ -1,0 +1,13 @@
+{
+  "change": "obstacle-avoiding-edge-routing",
+  "phase": "design",
+  "mode": "compact",
+  "canonical_spec": "openspec",
+  "generated_by": "comet-handoff.sh",
+  "context_hash": "f9039d3422ffdaab6058b25c9e5dda0e82bb671171e3e8b452d2d97210387854",
+  "files": [
+    { "path": "openspec/changes/obstacle-avoiding-edge-routing/proposal.md", "sha256": "2dbf567ec9616bdf8f9cafbad8b67fc1d6520ddee207f4e9caea080d9d55b96c" },
+    { "path": "openspec/changes/obstacle-avoiding-edge-routing/design.md", "sha256": "008c62d3d0437c57e768fdf0b178bf94025557fe15b04664351c521a72b6cd37" },
+    { "path": "openspec/changes/obstacle-avoiding-edge-routing/tasks.md", "sha256": "d9dc5762b649e74dc63267be3925ac3f645b220c39a13f1a2f764881e57e42c9" }
+  ]
+}

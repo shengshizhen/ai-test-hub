@@ -1,0 +1,113 @@
+{
+  "generatedFrom": "static",
+  "elements": [
+    {
+      "role": "button",
+      "name": "div element"
+    },
+    {
+      "role": "button",
+      "name": "创建智能体"
+    },
+    {
+      "role": "button",
+      "name": "探索广场"
+    },
+    {
+      "role": "button",
+      "name": "批量任务"
+    },
+    {
+      "role": "button",
+      "name": "工作台"
+    },
+    {
+      "role": "button",
+      "name": "资源库"
+    },
+    {
+      "role": "button",
+      "name": "效果评测"
+    },
+    {
+      "role": "button",
+      "name": "发布管理"
+    },
+    {
+      "role": "button",
+      "name": "线上观测"
+    },
+    {
+      "role": "button",
+      "name": "自动优化"
+    },
+    {
+      "role": "button",
+      "name": "空间管理"
+    },
+    {
+      "role": "button",
+      "name": "文档中心"
+    },
+    {
+      "role": "button",
+      "name": "div element"
+    },
+    {
+      "role": "button",
+      "name": "div element"
+    },
+    {
+      "role": "button",
+      "name": "bg.br"
+    },
+    {
+      "role": "button",
+      "name": "div element"
+    },
+    {
+      "role": "textbox",
+      "name": "搜索智能体"
+    },
+    {
+      "role": "combobox",
+      "name": "全部"
+    },
+    {
+      "role": "combobox",
+      "name": "全部"
+    },
+    {
+      "role": "combobox",
+      "name": "全部"
+    },
+    {
+      "role": "combobox",
+      "name": "按创建时间排序"
+    },
+    {
+      "role": "button",
+      "name": "列表视图"
+    },
+    {
+      "role": "button",
+      "name": "宫格视图"
+    },
+    {
+      "role": "button",
+      "name": "导入"
+    },
+    {
+      "role": "button",
+      "name": "创建"
+    },
+    {
+      "role": "button",
+      "name": "button element"
+    },
+    {
+      "role": "button",
+      "name": "button element"
+    }
+  ]
+}

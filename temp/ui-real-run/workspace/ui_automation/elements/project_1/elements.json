@@ -1,0 +1,15 @@
+[
+  {
+    "id": 1,
+    "project_id": 1,
+    "import_id": null,
+    "name": "Login button",
+    "page_name": "Login page",
+    "page_url": "https://example.test/login",
+    "selector": "#login",
+    "selector_type": "css",
+    "description": "primary login button",
+    "source_kind": "manual",
+    "artifact_path": ""
+  }
+]

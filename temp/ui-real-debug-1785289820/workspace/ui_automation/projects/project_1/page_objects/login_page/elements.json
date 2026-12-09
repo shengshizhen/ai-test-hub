@@ -1,0 +1,43 @@
+[
+  {
+    "name": "submit_login_button",
+    "display_name": "submit login",
+    "description": "submit login",
+    "element_type": "BUTTON",
+    "page": "login_page",
+    "component_name": "login_form",
+    "locator_strategy": "css",
+    "locator_value": "#login",
+    "backup_locators": [],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 1,
+      "name": "Login button",
+      "page": "Login page",
+      "page_url": "file:///D:/code/python/ai-test-hub/temp/ui-real-debug-1785289820/login.html",
+      "tag": "",
+      "text": "submit login",
+      "action": "click",
+      "description": "submit login",
+      "recommendedLocator": {
+        "strategy": "css",
+        "value": "#login"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "css",
+          "value": "#login",
+          "score": 100,
+          "source": "automation_ui_elements"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  }
+]

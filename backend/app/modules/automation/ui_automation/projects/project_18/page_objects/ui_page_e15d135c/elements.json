@@ -1,0 +1,354 @@
+[
+  {
+    "name": "username_input",
+    "display_name": "请输入邮箱/手机号",
+    "description": "请输入邮箱/手机号",
+    "element_type": "INPUT",
+    "page": "ui_page_e15d135c",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByRole('textbox', { name: '请输入邮箱/手机号', exact: true })",
+    "backup_locators": [],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 1,
+      "name": "请输入邮箱/手机号",
+      "page": "百融百工",
+      "page_url": "https://saibotan-pre.100credit.cn/login",
+      "tag": "input",
+      "type": "text",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "请输入邮箱/手机号",
+      "action": "click",
+      "description": "input INPUT 请输入邮箱/手机号",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByRole('textbox', { name: '请输入邮箱/手机号', exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByRole('textbox', { name: '请输入邮箱/手机号', exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "password_input",
+    "display_name": "请输入密码",
+    "description": "请输入密码",
+    "element_type": "INPUT",
+    "page": "ui_page_e15d135c",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByRole('textbox', { name: '请输入密码', exact: true })",
+    "backup_locators": [],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 2,
+      "name": "请输入密码",
+      "page": "百融百工",
+      "page_url": "https://saibotan-pre.100credit.cn/login",
+      "tag": "input",
+      "type": "password",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "请输入密码",
+      "action": "click",
+      "description": "input INPUT 请输入密码",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByRole('textbox', { name: '请输入密码', exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByRole('textbox', { name: '请输入密码', exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "captcha_input",
+    "display_name": "请输入图形验证码",
+    "description": "请输入图形验证码",
+    "element_type": "INPUT",
+    "page": "ui_page_e15d135c",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByRole('textbox', { name: '请输入图形验证码', exact: true })",
+    "backup_locators": [],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 3,
+      "name": "请输入图形验证码",
+      "page": "百融百工",
+      "page_url": "https://saibotan-pre.100credit.cn/login",
+      "tag": "input",
+      "type": "text",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "请输入图形验证码",
+      "action": "click",
+      "description": "input INPUT 请输入图形验证码",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByRole('textbox', { name: '请输入图形验证码', exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByRole('textbox', { name: '请输入图形验证码', exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "captcha_element",
+    "display_name": "验证码",
+    "description": "验证码",
+    "element_type": "IMAGE",
+    "page": "ui_page_e15d135c",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.locator('div#app > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(2) > form > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div > img')",
+    "backup_locators": [],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 4,
+      "name": "验证码",
+      "page": "百融百工",
+      "page_url": "https://saibotan-pre.100credit.cn/login",
+      "tag": "img",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "验证码",
+      "action": "click",
+      "description": "img IMAGE img",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.locator('div#app > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(2) > form > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div > img')"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.locator('div#app > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(2) > form > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div > img')",
+          "score": 100,
+          "source": "automation_ui_elements"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "login_button",
+    "display_name": "登录",
+    "description": "登录",
+    "element_type": "BUTTON",
+    "page": "ui_page_e15d135c",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByRole('button', { name: '登录', exact: true })",
+    "backup_locators": [],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 5,
+      "name": "登录",
+      "page": "百融百工",
+      "page_url": "https://saibotan-pre.100credit.cn/login",
+      "tag": "button",
+      "type": "button",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "登录",
+      "action": "click",
+      "description": "button BUTTON 登录",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByRole('button', { name: '登录', exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByRole('button', { name: '登录', exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "agreement_checkbox",
+    "display_name": "勾选用户协议",
+    "description": "勾选用户协议",
+    "element_type": "CHECKBOX",
+    "page": "ui_page_e15d135c",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.locator('div#app > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > p > span')",
+    "backup_locators": [],
+    "action_type": "check",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 6,
+      "name": "勾选用户协议",
+      "page": "百融百工",
+      "page_url": "https://saibotan-pre.100credit.cn/login",
+      "tag": "span",
+      "type": "checkbox",
+      "role": "",
+      "element_type": "CHECKBOX",
+      "text": "勾选用户协议",
+      "action": "check",
+      "description": "span ELEMENT span",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.locator('div#app > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > p > span')"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.locator('div#app > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > p > span')",
+          "score": 100,
+          "source": "automation_ui_elements"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button",
+    "display_name": "同意并继续",
+    "description": "同意并继续",
+    "element_type": "BUTTON",
+    "page": "ui_page_e15d135c",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByRole('button', { name: '同意并继续', exact: true })",
+    "backup_locators": [],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 7,
+      "name": "同意并继续",
+      "page": "百融百工",
+      "page_url": "https://saibotan-pre.100credit.cn/login",
+      "tag": "button",
+      "type": "button",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "同意并继续",
+      "action": "click",
+      "description": "button BUTTON 同意并继续",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByRole('button', { name: '同意并继续', exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByRole('button', { name: '同意并继续', exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "cancel_button",
+    "display_name": "取消",
+    "description": "取消",
+    "element_type": "BUTTON",
+    "page": "ui_page_e15d135c",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByRole('button', { name: '取消', exact: true })",
+    "backup_locators": [],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 8,
+      "name": "取消",
+      "page": "百融百工",
+      "page_url": "https://saibotan-pre.100credit.cn/login",
+      "tag": "button",
+      "type": "button",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "取消",
+      "action": "click",
+      "description": "button BUTTON 取消",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByRole('button', { name: '取消', exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByRole('button', { name: '取消', exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  }
+]

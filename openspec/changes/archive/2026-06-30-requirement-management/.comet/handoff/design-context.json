@@ -1,0 +1,13 @@
+{
+  "change": "requirement-management",
+  "phase": "design",
+  "mode": "compact",
+  "canonical_spec": "openspec",
+  "generated_by": "comet-handoff.sh",
+  "context_hash": "f5de38d4992cd69fa9194f95846835da526b23adcd7f212fdf66c6986a882e13",
+  "files": [
+    { "path": "openspec/changes/requirement-management/proposal.md", "sha256": "be3222c05cbd109c422ac781babd9f88e8280dc7856a886aa5eba9d8902d07cd" },
+    { "path": "openspec/changes/requirement-management/design.md", "sha256": "d001b9921c913211c45de58fb7c7b66d9004b59f848424fb62bcfa688b327ff3" },
+    { "path": "openspec/changes/requirement-management/tasks.md", "sha256": "2b10af3b52bd6b76deb941c01d3ba5dc0516f36616056a3ef404384a856a0819" }
+  ]
+}

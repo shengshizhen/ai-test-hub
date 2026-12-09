@@ -1,0 +1,13 @@
+{
+  "change": "skill-toggle-delete",
+  "phase": "design",
+  "mode": "compact",
+  "canonical_spec": "openspec",
+  "generated_by": "comet-handoff.sh",
+  "context_hash": "90323f2441aafd798d2ec191953f2ab36a7d69837b45a30dcabc911d02c85640",
+  "files": [
+    { "path": "openspec/changes/skill-toggle-delete/proposal.md", "sha256": "aac400c4a9edf6a5b061abfdfcb0c3faddc679b732f2fefa5910d07e76216fb5" },
+    { "path": "openspec/changes/skill-toggle-delete/design.md", "sha256": "1c79b30ab0fcbe8c814adde3ef5194ceaf8aede41eb7994170efbde1cd76e03d" },
+    { "path": "openspec/changes/skill-toggle-delete/tasks.md", "sha256": "848f6cc73909a6344406899ec7389dc33a0ab0d852e1a3eae03b6d2f4ee1ba0d" }
+  ]
+}

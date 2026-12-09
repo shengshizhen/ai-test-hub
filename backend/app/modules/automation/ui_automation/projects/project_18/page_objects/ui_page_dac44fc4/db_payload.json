@@ -1,0 +1,683 @@
+{
+  "page_object": {
+    "page_key": "ui_page_dac44fc4",
+    "page_name": "登录页页面",
+    "class_name": "UiPageDac44fc4Page",
+    "url_pattern": "登录页",
+    "ready_locators": [],
+    "ready_timeout_ms": 15000,
+    "description": "登录页",
+    "name": "登录页页面",
+    "template_code": "from app.modules.automation.framework import UIElement\n\n\nclass UiPageDac44fc4Page:\n    \"\"\"PageObject for 登录页页面.\"\"\"\n\n    def __init__(self, runtime):\n        self.runtime = runtime\n        runtime.register_page_state('ui_page_dac44fc4', page_name='登录页页面', url_pattern='登录页', ready_locators=[], ready_timeout_ms=15000)\n        self.username_input = UIElement.from_mapping({'name': '请输入邮箱/手机号', 'key': 'username_input', 'description': '请输入邮箱/手机号', 'element_type': 'INPUT', 'page': 'ui_page_dac44fc4', 'force_action': False, 'locators': [{'strategy': 'playwright', 'value': \"page.getByRole('textbox', { name: '请输入邮箱/手机号', exact: true })\", 'is_primary': True}, {'strategy': 'playwright', 'value': \"page.getByPlaceholder('请输入邮箱/手机号')\", 'is_primary': False}, {'strategy': 'playwright', 'value': \"page.locator('div#app > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(2) > form > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div > input')\", 'is_primary': False}, {'strategy': 'playwright', 'value': \"page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/form[1]/div[1]/div[2]/div[1]/div[1]/input[1]')\", 'is_primary': False}], 'metadata': {'component_name': 'main', 'action_type': 'click'}})\n        self.password_input = UIElement.from_mapping({'name': '请输入密码', 'key': 'password_input', 'description': '请输入密码', 'element_type': 'INPUT', 'page': 'ui_page_dac44fc4', 'force_action': False, 'locators': [{'strategy': 'playwright', 'value': \"page.getByRole('textbox', { name: '请输入密码', exact: true })\", 'is_primary': True}, {'strategy': 'playwright', 'value': \"page.getByPlaceholder('请输入密码')\", 'is_primary': False}, {'strategy': 'playwright', 'value': \"page.locator('div#app > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(2) > form > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div > div > input')\", 'is_primary': False}, {'strategy': 'playwright', 'value': \"page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/form[1]/div[2]/div[2]/div[1]/div[1]/div[1]/input[1]')\", 'is_primary': False}], 'metadata': {'component_name': 'main', 'action_type': 'click'}})\n        self.captcha_input = UIElement.from_mapping({'name': '请输入图形验证码', 'key': 'captcha_input', 'description': '请输入图形验证码', 'element_type': 'INPUT', 'page': 'ui_page_dac44fc4', 'force_action': False, 'locators': [{'strategy': 'playwright', 'value': \"page.getByRole('textbox', { name: '请输入图形验证码', exact: true })\", 'is_primary': True}, {'strategy': 'playwright', 'value': \"page.getByPlaceholder('请输入图形验证码')\", 'is_primary': False}, {'strategy': 'playwright', 'value': \"page.locator('div#app > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(2) > form > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div > div > input')\", 'is_primary': False}, {'strategy': 'playwright', 'value': \"page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/form[1]/div[3]/div[2]/div[1]/div[1]/div[1]/input[1]')\", 'is_primary': False}], 'metadata': {'component_name': 'main', 'action_type': 'click'}})\n        self.captcha_element = UIElement.from_mapping({'name': '验证码', 'key': 'captcha_element', 'description': '验证码', 'element_type': 'IMAGE', 'page': 'ui_page_dac44fc4', 'force_action': False, 'locators': [{'strategy': 'playwright', 'value': \"page.locator('div#app > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(2) > form > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div > img')\", 'is_primary': True}, {'strategy': 'playwright', 'value': \"page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/form[1]/div[3]/div[2]/div[1]/div[1]/img[1]')\", 'is_primary': False}], 'metadata': {'component_name': 'main', 'action_type': 'click'}})\n        self.login_button = UIElement.from_mapping({'name': '登录', 'key': 'login_button', 'description': '登录', 'element_type': 'BUTTON', 'page': 'ui_page_dac44fc4', 'force_action': False, 'locators': [{'strategy': 'playwright', 'value': \"page.getByRole('button', { name: '登录', exact: true })\", 'is_primary': True}, {'strategy': 'playwright', 'value': \"page.getByText('登录', { exact: true })\", 'is_primary': False}, {'strategy': 'playwright', 'value': \"page.locator('div#app > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(2) > form > div:nth-of-type(5) > div > button')\", 'is_primary': False}, {'strategy': 'playwright', 'value': \"page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/form[1]/div[5]/div[1]/button[1]')\", 'is_primary': False}], 'metadata': {'component_name': 'main', 'action_type': 'click'}})\n        self.agreement_checkbox = UIElement.from_mapping({'name': '勾选用户协议', 'key': 'agreement_checkbox', 'description': '勾选用户协议', 'element_type': 'CHECKBOX', 'page': 'ui_page_dac44fc4', 'force_action': False, 'locators': [{'strategy': 'playwright', 'value': \"page.locator('div#app > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > p > span')\", 'is_primary': True}, {'strategy': 'playwright', 'value': \"page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[2]/p[1]/span[1]')\", 'is_primary': False}], 'metadata': {'component_name': 'main', 'action_type': 'check'}})\n        self.element_button = UIElement.from_mapping({'name': '同意并继续', 'key': 'element_button', 'description': '同意并继续', 'element_type': 'BUTTON', 'page': 'ui_page_dac44fc4', 'force_action': False, 'locators': [{'strategy': 'playwright', 'value': \"page.getByRole('button', { name: '同意并继续', exact: true })\", 'is_primary': True}, {'strategy': 'playwright', 'value': \"page.getByText('同意并继续', { exact: true })\", 'is_primary': False}, {'strategy': 'playwright', 'value': \"page.locator('body > div:nth-of-type(2) > div:nth-of-type(2) > div > div > div:nth-of-type(3) > div > button:nth-of-type(2)')\", 'is_primary': False}, {'strategy': 'playwright', 'value': \"page.locator('xpath=/html[1]/body[1]/div[2]/div[2]/div[1]/div[1]/div[3]/div[1]/button[2]')\", 'is_primary': False}], 'metadata': {'component_name': 'main', 'action_type': 'click'}})\n        self.cancel_button = UIElement.from_mapping({'name': '取消', 'key': 'cancel_button', 'description': '取消', 'element_type': 'BUTTON', 'page': 'ui_page_dac44fc4', 'force_action': False, 'locators': [{'strategy': 'playwright', 'value': \"page.getByRole('button', { name: '取消', exact: true })\", 'is_primary': True}, {'strategy': 'playwright', 'value': \"page.getByText('取消', { exact: true })\", 'is_primary': False}, {'strategy': 'playwright', 'value': \"page.locator('body > div:nth-of-type(2) > div:nth-of-type(2) > div > div > div:nth-of-type(3) > div > button:nth-of-type(1)')\", 'is_primary': False}, {'strategy': 'playwright', 'value': \"page.locator('xpath=/html[1]/body[1]/div[2]/div[2]/div[1]/div[1]/div[3]/div[1]/button[1]')\", 'is_primary': False}], 'metadata': {'component_name': 'main', 'action_type': 'click'}})\n\n    def locator(self, element):\n        return self.runtime.locator_for(element)\n\n    def username_input_locator(self):\n        return self.locator(self.username_input)\n\n    def password_input_locator(self):\n        return self.locator(self.password_input)\n\n    def captcha_input_locator(self):\n        return self.locator(self.captcha_input)\n\n    def captcha_element_locator(self):\n        return self.locator(self.captcha_element)\n\n    def login_button_locator(self):\n        return self.locator(self.login_button)\n\n    def agreement_checkbox_locator(self):\n        return self.locator(self.agreement_checkbox)\n\n    def element_button_locator(self):\n        return self.locator(self.element_button)\n\n    def cancel_button_locator(self):\n        return self.locator(self.cancel_button)\n\n    def login(self, username, password):\n        self.runtime.run_step(1, 'fill', 'fill', element=self.username_input, value=f'{username}', assertion={'type': 'isVisible', 'value': ''})\n        self.runtime.run_step(2, 'fill', 'fill', element=self.password_input, value=f'{password}', assertion={'type': 'isVisible', 'value': ''})\n        self.runtime.run_step(3, 'click', 'click', element=self.login_button, value=None, assertion={'type': 'isVisible', 'value': ''})\n\n    def assert_login_ready(self):\n        self.runtime.run_step(1, 'assert', 'assert', element=self.login_button, value=None, assertion={'type': 'isVisible', 'value': ''})\n"
+  },
+  "elements": [
+    {
+      "name": "username_input",
+      "display_name": "请输入邮箱/手机号",
+      "description": "请输入邮箱/手机号",
+      "element_type": "INPUT",
+      "page": "ui_page_dac44fc4",
+      "component_name": "main",
+      "locator_strategy": "playwright",
+      "locator_value": "page.getByRole('textbox', { name: '请输入邮箱/手机号', exact: true })",
+      "backup_locators": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByPlaceholder('请输入邮箱/手机号')"
+        },
+        {
+          "strategy": "playwright",
+          "value": "page.locator('div#app > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(2) > form > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div > input')"
+        },
+        {
+          "strategy": "playwright",
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/form[1]/div[1]/div[2]/div[1]/div[1]/input[1]')"
+        }
+      ],
+      "action_type": "click",
+      "is_unique": false,
+      "match_count": null,
+      "source": {
+        "index": 1,
+        "name": "请输入邮箱/手机号",
+        "page": "登录页",
+        "page_url": "登录页",
+        "tag": "input",
+        "type": "text",
+        "role": "",
+        "element_type": "BUTTON",
+        "text": "请输入邮箱/手机号",
+        "action": "click",
+        "description": "input INPUT 请输入邮箱/手机号",
+        "recommendedLocator": {
+          "strategy": "playwright",
+          "value": "page.getByRole('textbox', { name: '请输入邮箱/手机号', exact: true })"
+        },
+        "locatorCandidates": [
+          {
+            "strategy": "playwright",
+            "value": "page.getByRole('textbox', { name: '请输入邮箱/手机号', exact: true })",
+            "score": 100,
+            "source": "automation_ui_elements"
+          },
+          {
+            "score": 94,
+            "value": "page.getByPlaceholder('请输入邮箱/手机号')",
+            "source": "placeholder",
+            "strategy": "playwright"
+          },
+          {
+            "score": 72,
+            "value": "page.locator('div#app > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(2) > form > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div > input')",
+            "source": "css-path",
+            "strategy": "playwright"
+          },
+          {
+            "score": 68,
+            "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/form[1]/div[1]/div[2]/div[1]/div[1]/input[1]')",
+            "source": "xpath",
+            "strategy": "playwright"
+          }
+        ],
+        "validation": {
+          "isUnique": true,
+          "isVisible": true,
+          "isActionCompatible": true
+        }
+      }
+    },
+    {
+      "name": "password_input",
+      "display_name": "请输入密码",
+      "description": "请输入密码",
+      "element_type": "INPUT",
+      "page": "ui_page_dac44fc4",
+      "component_name": "main",
+      "locator_strategy": "playwright",
+      "locator_value": "page.getByRole('textbox', { name: '请输入密码', exact: true })",
+      "backup_locators": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByPlaceholder('请输入密码')"
+        },
+        {
+          "strategy": "playwright",
+          "value": "page.locator('div#app > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(2) > form > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div > div > input')"
+        },
+        {
+          "strategy": "playwright",
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/form[1]/div[2]/div[2]/div[1]/div[1]/div[1]/input[1]')"
+        }
+      ],
+      "action_type": "click",
+      "is_unique": false,
+      "match_count": null,
+      "source": {
+        "index": 2,
+        "name": "请输入密码",
+        "page": "登录页",
+        "page_url": "登录页",
+        "tag": "input",
+        "type": "password",
+        "role": "",
+        "element_type": "BUTTON",
+        "text": "请输入密码",
+        "action": "click",
+        "description": "input INPUT 请输入密码",
+        "recommendedLocator": {
+          "strategy": "playwright",
+          "value": "page.getByRole('textbox', { name: '请输入密码', exact: true })"
+        },
+        "locatorCandidates": [
+          {
+            "strategy": "playwright",
+            "value": "page.getByRole('textbox', { name: '请输入密码', exact: true })",
+            "score": 100,
+            "source": "automation_ui_elements"
+          },
+          {
+            "score": 94,
+            "value": "page.getByPlaceholder('请输入密码')",
+            "source": "placeholder",
+            "strategy": "playwright"
+          },
+          {
+            "score": 72,
+            "value": "page.locator('div#app > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(2) > form > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div > div > input')",
+            "source": "css-path",
+            "strategy": "playwright"
+          },
+          {
+            "score": 68,
+            "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/form[1]/div[2]/div[2]/div[1]/div[1]/div[1]/input[1]')",
+            "source": "xpath",
+            "strategy": "playwright"
+          }
+        ],
+        "validation": {
+          "isUnique": true,
+          "isVisible": true,
+          "isActionCompatible": true
+        }
+      }
+    },
+    {
+      "name": "captcha_input",
+      "display_name": "请输入图形验证码",
+      "description": "请输入图形验证码",
+      "element_type": "INPUT",
+      "page": "ui_page_dac44fc4",
+      "component_name": "main",
+      "locator_strategy": "playwright",
+      "locator_value": "page.getByRole('textbox', { name: '请输入图形验证码', exact: true })",
+      "backup_locators": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByPlaceholder('请输入图形验证码')"
+        },
+        {
+          "strategy": "playwright",
+          "value": "page.locator('div#app > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(2) > form > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div > div > input')"
+        },
+        {
+          "strategy": "playwright",
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/form[1]/div[3]/div[2]/div[1]/div[1]/div[1]/input[1]')"
+        }
+      ],
+      "action_type": "click",
+      "is_unique": false,
+      "match_count": null,
+      "source": {
+        "index": 3,
+        "name": "请输入图形验证码",
+        "page": "登录页",
+        "page_url": "登录页",
+        "tag": "input",
+        "type": "text",
+        "role": "",
+        "element_type": "BUTTON",
+        "text": "请输入图形验证码",
+        "action": "click",
+        "description": "input INPUT 请输入图形验证码",
+        "recommendedLocator": {
+          "strategy": "playwright",
+          "value": "page.getByRole('textbox', { name: '请输入图形验证码', exact: true })"
+        },
+        "locatorCandidates": [
+          {
+            "strategy": "playwright",
+            "value": "page.getByRole('textbox', { name: '请输入图形验证码', exact: true })",
+            "score": 100,
+            "source": "automation_ui_elements"
+          },
+          {
+            "score": 94,
+            "value": "page.getByPlaceholder('请输入图形验证码')",
+            "source": "placeholder",
+            "strategy": "playwright"
+          },
+          {
+            "score": 72,
+            "value": "page.locator('div#app > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(2) > form > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div > div > input')",
+            "source": "css-path",
+            "strategy": "playwright"
+          },
+          {
+            "score": 68,
+            "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/form[1]/div[3]/div[2]/div[1]/div[1]/div[1]/input[1]')",
+            "source": "xpath",
+            "strategy": "playwright"
+          }
+        ],
+        "validation": {
+          "isUnique": true,
+          "isVisible": true,
+          "isActionCompatible": true
+        }
+      }
+    },
+    {
+      "name": "captcha_element",
+      "display_name": "验证码",
+      "description": "验证码",
+      "element_type": "IMAGE",
+      "page": "ui_page_dac44fc4",
+      "component_name": "main",
+      "locator_strategy": "playwright",
+      "locator_value": "page.locator('div#app > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(2) > form > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div > img')",
+      "backup_locators": [
+        {
+          "strategy": "playwright",
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/form[1]/div[3]/div[2]/div[1]/div[1]/img[1]')"
+        }
+      ],
+      "action_type": "click",
+      "is_unique": false,
+      "match_count": null,
+      "source": {
+        "index": 4,
+        "name": "验证码",
+        "page": "登录页",
+        "page_url": "登录页",
+        "tag": "img",
+        "type": "",
+        "role": "",
+        "element_type": "BUTTON",
+        "text": "验证码",
+        "action": "click",
+        "description": "img IMAGE img",
+        "recommendedLocator": {
+          "strategy": "playwright",
+          "value": "page.locator('div#app > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(2) > form > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div > img')"
+        },
+        "locatorCandidates": [
+          {
+            "strategy": "playwright",
+            "value": "page.locator('div#app > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(2) > form > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div > img')",
+            "score": 100,
+            "source": "automation_ui_elements"
+          },
+          {
+            "score": 68,
+            "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/form[1]/div[3]/div[2]/div[1]/div[1]/img[1]')",
+            "source": "xpath",
+            "strategy": "playwright"
+          }
+        ],
+        "validation": {
+          "isUnique": true,
+          "isVisible": true,
+          "isActionCompatible": true
+        }
+      }
+    },
+    {
+      "name": "login_button",
+      "display_name": "登录",
+      "description": "登录",
+      "element_type": "BUTTON",
+      "page": "ui_page_dac44fc4",
+      "component_name": "main",
+      "locator_strategy": "playwright",
+      "locator_value": "page.getByRole('button', { name: '登录', exact: true })",
+      "backup_locators": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('登录', { exact: true })"
+        },
+        {
+          "strategy": "playwright",
+          "value": "page.locator('div#app > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(2) > form > div:nth-of-type(5) > div > button')"
+        },
+        {
+          "strategy": "playwright",
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/form[1]/div[5]/div[1]/button[1]')"
+        }
+      ],
+      "action_type": "click",
+      "is_unique": false,
+      "match_count": null,
+      "source": {
+        "index": 5,
+        "name": "登录",
+        "page": "登录页",
+        "page_url": "登录页",
+        "tag": "button",
+        "type": "button",
+        "role": "",
+        "element_type": "BUTTON",
+        "text": "登录",
+        "action": "click",
+        "description": "button BUTTON 登录",
+        "recommendedLocator": {
+          "strategy": "playwright",
+          "value": "page.getByRole('button', { name: '登录', exact: true })"
+        },
+        "locatorCandidates": [
+          {
+            "strategy": "playwright",
+            "value": "page.getByRole('button', { name: '登录', exact: true })",
+            "score": 100,
+            "source": "automation_ui_elements"
+          },
+          {
+            "score": 82,
+            "value": "page.getByText('登录', { exact: true })",
+            "source": "text",
+            "strategy": "playwright"
+          },
+          {
+            "score": 72,
+            "value": "page.locator('div#app > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(2) > form > div:nth-of-type(5) > div > button')",
+            "source": "css-path",
+            "strategy": "playwright"
+          },
+          {
+            "score": 68,
+            "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/form[1]/div[5]/div[1]/button[1]')",
+            "source": "xpath",
+            "strategy": "playwright"
+          }
+        ],
+        "validation": {
+          "isUnique": true,
+          "isVisible": true,
+          "isActionCompatible": true
+        }
+      }
+    },
+    {
+      "name": "agreement_checkbox",
+      "display_name": "勾选用户协议",
+      "description": "勾选用户协议",
+      "element_type": "CHECKBOX",
+      "page": "ui_page_dac44fc4",
+      "component_name": "main",
+      "locator_strategy": "playwright",
+      "locator_value": "page.locator('div#app > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > p > span')",
+      "backup_locators": [
+        {
+          "strategy": "playwright",
+          "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[2]/p[1]/span[1]')"
+        }
+      ],
+      "action_type": "check",
+      "is_unique": false,
+      "match_count": null,
+      "source": {
+        "index": 6,
+        "name": "勾选用户协议",
+        "page": "登录页",
+        "page_url": "登录页",
+        "tag": "span",
+        "type": "checkbox",
+        "role": "",
+        "element_type": "CHECKBOX",
+        "text": "勾选用户协议",
+        "action": "check",
+        "description": "span ELEMENT span",
+        "recommendedLocator": {
+          "strategy": "playwright",
+          "value": "page.locator('div#app > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > p > span')"
+        },
+        "locatorCandidates": [
+          {
+            "strategy": "playwright",
+            "value": "page.locator('div#app > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > p > span')",
+            "score": 100,
+            "source": "automation_ui_elements"
+          },
+          {
+            "score": 68,
+            "value": "page.locator('xpath=/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[2]/p[1]/span[1]')",
+            "source": "xpath",
+            "strategy": "playwright"
+          }
+        ],
+        "validation": {
+          "isUnique": true,
+          "isVisible": true,
+          "isActionCompatible": true
+        }
+      }
+    },
+    {
+      "name": "element_button",
+      "display_name": "同意并继续",
+      "description": "同意并继续",
+      "element_type": "BUTTON",
+      "page": "ui_page_dac44fc4",
+      "component_name": "main",
+      "locator_strategy": "playwright",
+      "locator_value": "page.getByRole('button', { name: '同意并继续', exact: true })",
+      "backup_locators": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('同意并继续', { exact: true })"
+        },
+        {
+          "strategy": "playwright",
+          "value": "page.locator('body > div:nth-of-type(2) > div:nth-of-type(2) > div > div > div:nth-of-type(3) > div > button:nth-of-type(2)')"
+        },
+        {
+          "strategy": "playwright",
+          "value": "page.locator('xpath=/html[1]/body[1]/div[2]/div[2]/div[1]/div[1]/div[3]/div[1]/button[2]')"
+        }
+      ],
+      "action_type": "click",
+      "is_unique": false,
+      "match_count": null,
+      "source": {
+        "index": 7,
+        "name": "同意并继续",
+        "page": "登录页",
+        "page_url": "登录页",
+        "tag": "button",
+        "type": "button",
+        "role": "",
+        "element_type": "BUTTON",
+        "text": "同意并继续",
+        "action": "click",
+        "description": "button BUTTON 同意并继续",
+        "recommendedLocator": {
+          "strategy": "playwright",
+          "value": "page.getByRole('button', { name: '同意并继续', exact: true })"
+        },
+        "locatorCandidates": [
+          {
+            "strategy": "playwright",
+            "value": "page.getByRole('button', { name: '同意并继续', exact: true })",
+            "score": 100,
+            "source": "automation_ui_elements"
+          },
+          {
+            "score": 82,
+            "value": "page.getByText('同意并继续', { exact: true })",
+            "source": "text",
+            "strategy": "playwright"
+          },
+          {
+            "score": 72,
+            "value": "page.locator('body > div:nth-of-type(2) > div:nth-of-type(2) > div > div > div:nth-of-type(3) > div > button:nth-of-type(2)')",
+            "source": "css-path",
+            "strategy": "playwright"
+          },
+          {
+            "score": 68,
+            "value": "page.locator('xpath=/html[1]/body[1]/div[2]/div[2]/div[1]/div[1]/div[3]/div[1]/button[2]')",
+            "source": "xpath",
+            "strategy": "playwright"
+          }
+        ],
+        "validation": {
+          "isUnique": true,
+          "isVisible": true,
+          "isActionCompatible": true
+        }
+      }
+    },
+    {
+      "name": "cancel_button",
+      "display_name": "取消",
+      "description": "取消",
+      "element_type": "BUTTON",
+      "page": "ui_page_dac44fc4",
+      "component_name": "main",
+      "locator_strategy": "playwright",
+      "locator_value": "page.getByRole('button', { name: '取消', exact: true })",
+      "backup_locators": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('取消', { exact: true })"
+        },
+        {
+          "strategy": "playwright",
+          "value": "page.locator('body > div:nth-of-type(2) > div:nth-of-type(2) > div > div > div:nth-of-type(3) > div > button:nth-of-type(1)')"
+        },
+        {
+          "strategy": "playwright",
+          "value": "page.locator('xpath=/html[1]/body[1]/div[2]/div[2]/div[1]/div[1]/div[3]/div[1]/button[1]')"
+        }
+      ],
+      "action_type": "click",
+      "is_unique": false,
+      "match_count": null,
+      "source": {
+        "index": 8,
+        "name": "取消",
+        "page": "登录页",
+        "page_url": "登录页",
+        "tag": "button",
+        "type": "button",
+        "role": "",
+        "element_type": "BUTTON",
+        "text": "取消",
+        "action": "click",
+        "description": "button BUTTON 取消",
+        "recommendedLocator": {
+          "strategy": "playwright",
+          "value": "page.getByRole('button', { name: '取消', exact: true })"
+        },
+        "locatorCandidates": [
+          {
+            "strategy": "playwright",
+            "value": "page.getByRole('button', { name: '取消', exact: true })",
+            "score": 100,
+            "source": "automation_ui_elements"
+          },
+          {
+            "score": 82,
+            "value": "page.getByText('取消', { exact: true })",
+            "source": "text",
+            "strategy": "playwright"
+          },
+          {
+            "score": 72,
+            "value": "page.locator('body > div:nth-of-type(2) > div:nth-of-type(2) > div > div > div:nth-of-type(3) > div > button:nth-of-type(1)')",
+            "source": "css-path",
+            "strategy": "playwright"
+          },
+          {
+            "score": 68,
+            "value": "page.locator('xpath=/html[1]/body[1]/div[2]/div[2]/div[1]/div[1]/div[3]/div[1]/button[1]')",
+            "source": "xpath",
+            "strategy": "playwright"
+          }
+        ],
+        "validation": {
+          "isUnique": true,
+          "isVisible": true,
+          "isActionCompatible": true
+        }
+      }
+    }
+  ],
+  "capabilities": {
+    "login": {
+      "status": "ready",
+      "required_elements": [
+        "username_input",
+        "password_input",
+        "login_button"
+      ],
+      "optional_elements": [
+        "captcha_image",
+        "captcha_input",
+        "agreement_checkbox"
+      ],
+      "missing_elements": [],
+      "parameters": [
+        "username",
+        "password"
+      ]
+    }
+  },
+  "page_object_elements": [
+    {
+      "element_name": "username_input",
+      "method_name": "username_input",
+      "is_property": true,
+      "order": 1
+    },
+    {
+      "element_name": "password_input",
+      "method_name": "password_input",
+      "is_property": true,
+      "order": 2
+    },
+    {
+      "element_name": "captcha_input",
+      "method_name": "captcha_input",
+      "is_property": true,
+      "order": 3
+    },
+    {
+      "element_name": "captcha_element",
+      "method_name": "captcha_element",
+      "is_property": true,
+      "order": 4
+    },
+    {
+      "element_name": "login_button",
+      "method_name": "login_button",
+      "is_property": true,
+      "order": 5
+    },
+    {
+      "element_name": "agreement_checkbox",
+      "method_name": "agreement_checkbox",
+      "is_property": true,
+      "order": 6
+    },
+    {
+      "element_name": "element_button",
+      "method_name": "element_button",
+      "is_property": true,
+      "order": 7
+    },
+    {
+      "element_name": "cancel_button",
+      "method_name": "cancel_button",
+      "is_property": true,
+      "order": 8
+    }
+  ],
+  "public_methods": [
+    {
+      "name": "login",
+      "description": "输入登录信息并点击登录",
+      "parameters": [
+        "username",
+        "password"
+      ],
+      "steps": [
+        {
+          "action": "fill",
+          "element": "username_input",
+          "value": "{{username}}"
+        },
+        {
+          "action": "fill",
+          "element": "password_input",
+          "value": "{{password}}"
+        },
+        {
+          "action": "click",
+          "element": "login_button"
+        }
+      ]
+    },
+    {
+      "name": "assert_login_ready",
+      "description": "断言登录按钮可见",
+      "parameters": [],
+      "steps": [
+        {
+          "action": "assert",
+          "element": "login_button",
+          "assert_type": "isVisible"
+        }
+      ]
+    }
+  ]
+}

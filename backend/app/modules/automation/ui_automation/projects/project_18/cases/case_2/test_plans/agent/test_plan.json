@@ -1,0 +1,717 @@
+{
+  "schemaVersion": "1.0.0",
+  "source": {
+    "skill": "ui-test-case-planner",
+    "page_object_root": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects",
+    "planner": "rule_based_page_object_method_planner",
+    "output_file": "backend/app/modules/automation/ui_automation/projects/project_18/cases/case_2/test_plans/agent/test_plan.json"
+  },
+  "compiler_target": "playwright_pytest_page_object",
+  "engine": "playwright",
+  "framework": "pytest",
+  "case": {
+    "case_name": "创建自主规划agent",
+    "case_key": "agent",
+    "natural_language": "1.访问https://www.cybotstar.cn/login\n2.输入账号bg.br@brgroup.com\n3.输入密码@Brgroup0\n4.识别验证码图片，输入验证码，\n5.勾选协议\n6.点击登录\n7. 等待页面完成跳转。\n8. 点击页面左侧的“工作台”按钮，等待页面加载完成。\n9. 点击右上角的“创建按钮”，\n10. 点击\"自助规划Agent\"，等待弹框加载完成\n11. 弹框中\"头像 & 名称\"输入框输入\"自动化创建003\",'智能体功能介绍'文本框输入\"test\"\n12. 点击弹框中的创建按钮\n13. 等待页面加载完成。\n14. 在角色设定的文本框中输入\"我是旅游小助手\"\n15. 点击右上角的\"发布\"按钮\n16. 在发布日志输入框输入\"测试\"\n17.点击右上角的发布按钮\n18. 点击页面弹框中的确定按钮\n19.等待页面加载完成，点击右上角的\"完成\"按钮\n20. 等待页面加载完成，等待工作台列表刷新"
+  },
+  "runtime": {
+    "base_url": "{{base_url}}",
+    "browser": "chromium",
+    "headless": true,
+    "video": true,
+    "screenshots": true,
+    "trace": true,
+    "captcha": {
+      "mode": "ddddocr",
+      "max_attempts": 4
+    }
+  },
+  "page_objects": [
+    {
+      "page_key": "ui_page_dac44fc4",
+      "page_name": "登录页页面",
+      "class_name": "UiPageDac44fc4Page",
+      "url_pattern": "",
+      "ready_locators": [],
+      "ready_timeout_ms": 15000,
+      "import_path": "app.modules.automation.ui_automation.projects.project_18.page_objects.ui_page_dac44fc4.ui_page_dac44fc4_page",
+      "file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_dac44fc4/ui_page_dac44fc4_page.py",
+      "db_payload": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_dac44fc4/db_payload.json",
+      "public_methods": [
+        {
+          "name": "login",
+          "parameters": [
+            "username",
+            "password"
+          ],
+          "description": "输入登录信息并点击登录"
+        },
+        {
+          "name": "assert_login_ready",
+          "parameters": [],
+          "description": "断言登录按钮可见"
+        }
+      ]
+    },
+    {
+      "page_key": "agent_8c246acc",
+      "page_name": "自主规划agent发布页面页面",
+      "class_name": "Agent8c246accPage",
+      "url_pattern": "",
+      "ready_locators": [],
+      "ready_timeout_ms": 15000,
+      "import_path": "app.modules.automation.ui_automation.projects.project_18.page_objects.agent_8c246acc.agent_8c246acc_page",
+      "file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/agent_8c246acc/agent_8c246acc_page.py",
+      "db_payload": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/agent_8c246acc/db_payload.json",
+      "public_methods": []
+    },
+    {
+      "page_key": "ui_page_e7fd9440",
+      "page_name": "工作台页面",
+      "class_name": "UiPageE7fd9440Page",
+      "url_pattern": "",
+      "ready_locators": [],
+      "ready_timeout_ms": 15000,
+      "import_path": "app.modules.automation.ui_automation.projects.project_18.page_objects.ui_page_e7fd9440.ui_page_e7fd9440_page",
+      "file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_e7fd9440/ui_page_e7fd9440_page.py",
+      "db_payload": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_e7fd9440/db_payload.json",
+      "public_methods": []
+    },
+    {
+      "page_key": "ui_page_7ba1b75c",
+      "page_name": "首页页面",
+      "class_name": "UiPage7ba1b75cPage",
+      "url_pattern": "",
+      "ready_locators": [],
+      "ready_timeout_ms": 15000,
+      "import_path": "app.modules.automation.ui_automation.projects.project_18.page_objects.ui_page_7ba1b75c.ui_page_7ba1b75c_page",
+      "file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_7ba1b75c/ui_page_7ba1b75c_page.py",
+      "db_payload": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_7ba1b75c/db_payload.json",
+      "public_methods": []
+    },
+    {
+      "page_key": "agent_ca5ffb34",
+      "page_name": "自主规划agent页面",
+      "class_name": "AgentCa5ffb34Page",
+      "url_pattern": "",
+      "ready_locators": [],
+      "ready_timeout_ms": 15000,
+      "import_path": "app.modules.automation.ui_automation.projects.project_18.page_objects.agent_ca5ffb34.agent_ca5ffb34_page",
+      "file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/agent_ca5ffb34/agent_ca5ffb34_page.py",
+      "db_payload": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/agent_ca5ffb34/db_payload.json",
+      "public_methods": []
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "type": "runtime",
+      "action": "navigate",
+      "target": "https://www.cybotstar.cn/login",
+      "description": "访问 https://www.cybotstar.cn/login"
+    },
+    {
+      "step": 2,
+      "type": "element",
+      "page": "UiPageDac44fc4Page",
+      "page_key": "ui_page_dac44fc4",
+      "action": "fill",
+      "element": "username_input",
+      "value": "{{username}}",
+      "description": "输入登录账号",
+      "source": {
+        "page_object_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_dac44fc4/ui_page_dac44fc4_page.py",
+        "db_payload_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_dac44fc4/db_payload.json"
+      }
+    },
+    {
+      "step": 3,
+      "type": "element",
+      "page": "UiPageDac44fc4Page",
+      "page_key": "ui_page_dac44fc4",
+      "action": "fill",
+      "element": "password_input",
+      "value": "{{password}}",
+      "description": "输入登录密码",
+      "source": {
+        "page_object_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_dac44fc4/ui_page_dac44fc4_page.py",
+        "db_payload_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_dac44fc4/db_payload.json"
+      }
+    },
+    {
+      "step": 4,
+      "type": "captcha",
+      "page": "UiPageDac44fc4Page",
+      "page_key": "ui_page_dac44fc4",
+      "image_element": "captcha_element",
+      "input_element": "captcha_input",
+      "mode": "ddddocr",
+      "max_attempts": 4,
+      "description": "识别并填写图形验证码"
+    },
+    {
+      "step": 5,
+      "type": "element",
+      "page": "UiPageDac44fc4Page",
+      "page_key": "ui_page_dac44fc4",
+      "action": "check",
+      "element": "agreement_checkbox",
+      "description": "勾选并同意用户协议",
+      "source": {
+        "page_object_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_dac44fc4/ui_page_dac44fc4_page.py",
+        "db_payload_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_dac44fc4/db_payload.json"
+      }
+    },
+    {
+      "step": 6,
+      "type": "element",
+      "page": "UiPageDac44fc4Page",
+      "page_key": "ui_page_dac44fc4",
+      "action": "captchaLogin",
+      "element": "login_button",
+      "value": "**",
+      "description": "点击登录按钮",
+      "source": {
+        "page_object_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_dac44fc4/ui_page_dac44fc4_page.py",
+        "db_payload_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_dac44fc4/db_payload.json"
+      }
+    },
+    {
+      "step": 7,
+      "type": "runtime",
+      "action": "wait",
+      "value": 1000,
+      "description": "等待页面完成跳转。"
+    },
+    {
+      "step": 8,
+      "type": "element",
+      "page": "UiPage7ba1b75cPage",
+      "page_key": "ui_page_7ba1b75c",
+      "action": "click",
+      "element": "element_button_4",
+      "element_type": "BUTTON",
+      "description": "点击页面左侧的“工作台”按钮，等待页面加载完成。",
+      "fallback": true,
+      "source": {
+        "page_object_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_7ba1b75c/ui_page_7ba1b75c_page.py",
+        "db_payload_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_7ba1b75c/db_payload.json"
+      }
+    },
+    {
+      "step": 9,
+      "type": "runtime",
+      "action": "wait",
+      "value": 1000,
+      "description": "点击页面左侧的“工作台”按钮，等待页面加载完成。"
+    },
+    {
+      "step": 10,
+      "type": "element",
+      "page": "UiPageE7fd9440Page",
+      "page_key": "ui_page_e7fd9440",
+      "action": "click",
+      "element": "element_button",
+      "element_type": "BUTTON",
+      "description": "点击右上角的“创建按钮”，",
+      "fallback": true,
+      "source": {
+        "page_object_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_e7fd9440/ui_page_e7fd9440_page.py",
+        "db_payload_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_e7fd9440/db_payload.json"
+      }
+    },
+    {
+      "step": 11,
+      "type": "element",
+      "page": "UiPageE7fd9440Page",
+      "page_key": "ui_page_e7fd9440",
+      "action": "click",
+      "element": "agent_button",
+      "element_type": "BUTTON",
+      "description": "点击\"自助规划Agent\"，等待弹框加载完成",
+      "fallback": true,
+      "source": {
+        "page_object_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_e7fd9440/ui_page_e7fd9440_page.py",
+        "db_payload_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_e7fd9440/db_payload.json"
+      }
+    },
+    {
+      "step": 12,
+      "type": "runtime",
+      "action": "wait",
+      "value": 1000,
+      "description": "点击\"自助规划Agent\"，等待弹框加载完成"
+    },
+    {
+      "step": 13,
+      "type": "element",
+      "page": "UiPageE7fd9440Page",
+      "page_key": "ui_page_e7fd9440",
+      "action": "fill",
+      "element": "element_input",
+      "element_type": "INPUT",
+      "description": "弹框中\"头像 & 名称\"输入框输入\"自动化创建003\",'智能体功能介绍'文本框输入\"test\"",
+      "fallback": true,
+      "source": {
+        "page_object_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_e7fd9440/ui_page_e7fd9440_page.py",
+        "db_payload_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_e7fd9440/db_payload.json"
+      },
+      "value": "自动化创建003_${run.unique}"
+    },
+    {
+      "step": 14,
+      "type": "element",
+      "page": "UiPageE7fd9440Page",
+      "page_key": "ui_page_e7fd9440",
+      "action": "fill",
+      "element": "element_input_2",
+      "element_type": "INPUT",
+      "description": "弹框中\"头像 & 名称\"输入框输入\"自动化创建003\",'智能体功能介绍'文本框输入\"test\"",
+      "fallback": true,
+      "source": {
+        "page_object_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_e7fd9440/ui_page_e7fd9440_page.py",
+        "db_payload_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_e7fd9440/db_payload.json"
+      },
+      "value": "test"
+    },
+    {
+      "step": 15,
+      "type": "element",
+      "page": "UiPageE7fd9440Page",
+      "page_key": "ui_page_e7fd9440",
+      "action": "click",
+      "element": "element_button_11",
+      "element_type": "BUTTON",
+      "description": "点击弹框中的创建按钮",
+      "fallback": true,
+      "source": {
+        "page_object_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_e7fd9440/ui_page_e7fd9440_page.py",
+        "db_payload_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/ui_page_e7fd9440/db_payload.json"
+      }
+    },
+    {
+      "step": 16,
+      "type": "runtime",
+      "action": "wait",
+      "value": 1000,
+      "description": "等待页面加载完成。"
+    },
+    {
+      "type": "element",
+      "page": "UiPage7ba1b75cPage",
+      "page_key": "ui_page_7ba1b75c",
+      "action": "click",
+      "element": "element_button_4",
+      "description": "返回工作台查看刚创建的智能体",
+      "fallback": true,
+      "step": 17
+    },
+    {
+      "type": "runtime",
+      "action": "reload",
+      "description": "刷新工作台列表",
+      "fallback": true,
+      "step": 18
+    },
+    {
+      "type": "runtime",
+      "action": "wait",
+      "value": 2000,
+      "description": "等待新建智能体出现在工作台",
+      "fallback": true,
+      "step": 19
+    },
+    {
+      "type": "runtime",
+      "action": "openCard",
+      "value": "自动化创建003_${run.unique}",
+      "description": "打开刚创建的智能体自动化创建003_${run.unique}",
+      "fallback": true,
+      "step": 20
+    },
+    {
+      "type": "runtime",
+      "action": "wait",
+      "value": 1000,
+      "description": "等待新建智能体编辑页加载完成",
+      "fallback": true,
+      "step": 21
+    },
+    {
+      "step": 22,
+      "type": "element",
+      "page": "AgentCa5ffb34Page",
+      "page_key": "agent_ca5ffb34",
+      "action": "fill",
+      "element": "prompt_input",
+      "element_type": "INPUT",
+      "description": "在角色设定的文本框中输入\"我是旅游小助手\"",
+      "fallback": true,
+      "source": {
+        "page_object_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/agent_ca5ffb34/agent_ca5ffb34_page.py",
+        "db_payload_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/agent_ca5ffb34/db_payload.json"
+      },
+      "value": "我是旅游小助手"
+    },
+    {
+      "step": 23,
+      "type": "element",
+      "page": "Agent8c246accPage",
+      "page_key": "agent_8c246acc",
+      "action": "click",
+      "element": "element_button",
+      "element_type": "BUTTON",
+      "description": "点击右上角的\"发布\"按钮",
+      "fallback": true,
+      "source": {
+        "page_object_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/agent_8c246acc/agent_8c246acc_page.py",
+        "db_payload_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/agent_8c246acc/db_payload.json"
+      }
+    },
+    {
+      "step": 24,
+      "type": "element",
+      "page": "Agent8c246accPage",
+      "page_key": "agent_8c246acc",
+      "action": "fill",
+      "element": "element_input_2",
+      "element_type": "INPUT",
+      "description": "在发布日志输入框输入\"测试\"",
+      "fallback": true,
+      "source": {
+        "page_object_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/agent_8c246acc/agent_8c246acc_page.py",
+        "db_payload_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/agent_8c246acc/db_payload.json"
+      },
+      "value": "测试"
+    },
+    {
+      "step": 25,
+      "type": "element",
+      "page": "Agent8c246accPage",
+      "page_key": "agent_8c246acc",
+      "action": "click",
+      "element": "element_button",
+      "element_type": "BUTTON",
+      "description": "点击右上角的发布按钮",
+      "fallback": true,
+      "source": {
+        "page_object_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/agent_8c246acc/agent_8c246acc_page.py",
+        "db_payload_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/agent_8c246acc/db_payload.json"
+      }
+    },
+    {
+      "step": 26,
+      "type": "element",
+      "page": "Agent8c246accPage",
+      "page_key": "agent_8c246acc",
+      "action": "click",
+      "element": "element_button_2",
+      "element_type": "BUTTON",
+      "description": "点击页面弹框中的确定按钮",
+      "fallback": true,
+      "source": {
+        "page_object_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/agent_8c246acc/agent_8c246acc_page.py",
+        "db_payload_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/agent_8c246acc/db_payload.json"
+      }
+    },
+    {
+      "step": 27,
+      "type": "runtime",
+      "action": "wait",
+      "value": 1000,
+      "description": "等待页面加载完成，点击右上角的\"完成\"按钮"
+    },
+    {
+      "step": 28,
+      "type": "element",
+      "page": "Agent8c246accPage",
+      "page_key": "agent_8c246acc",
+      "action": "click",
+      "element": "element_button_3",
+      "element_type": "BUTTON",
+      "description": "等待页面加载完成，点击右上角的\"完成\"按钮",
+      "fallback": true,
+      "source": {
+        "page_object_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/agent_8c246acc/agent_8c246acc_page.py",
+        "db_payload_file": "backend/app/modules/automation/ui_automation/projects/project_18/page_objects/agent_8c246acc/db_payload.json"
+      }
+    },
+    {
+      "step": 29,
+      "type": "runtime",
+      "action": "wait",
+      "value": 1000,
+      "description": "等待页面加载完成，等待工作台列表刷新"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "requirement_1",
+      "text": "访问https://www.cybotstar.cn/login",
+      "critical": true,
+      "mapped_steps": [
+        1,
+        6
+      ],
+      "status": "covered"
+    },
+    {
+      "id": "requirement_2",
+      "text": "输入账号bg.br@brgroup.com",
+      "critical": true,
+      "mapped_steps": [
+        2
+      ],
+      "status": "covered"
+    },
+    {
+      "id": "requirement_3",
+      "text": "输入密码@Brgroup0",
+      "critical": true,
+      "mapped_steps": [
+        3
+      ],
+      "status": "covered"
+    },
+    {
+      "id": "requirement_4",
+      "text": "识别验证码图片，输入验证码，",
+      "critical": true,
+      "mapped_steps": [
+        4
+      ],
+      "status": "covered"
+    },
+    {
+      "id": "requirement_5",
+      "text": "勾选协议",
+      "critical": true,
+      "mapped_steps": [
+        5
+      ],
+      "status": "covered"
+    },
+    {
+      "id": "requirement_6",
+      "text": "点击登录",
+      "critical": true,
+      "mapped_steps": [
+        6
+      ],
+      "status": "covered"
+    },
+    {
+      "id": "requirement_7",
+      "text": "等待页面完成跳转。",
+      "critical": true,
+      "mapped_steps": [
+        7,
+        9,
+        12,
+        16,
+        19,
+        21,
+        27,
+        29
+      ],
+      "status": "covered"
+    },
+    {
+      "id": "requirement_8",
+      "text": "点击页面左侧的“工作台”按钮，等待页面加载完成。",
+      "critical": true,
+      "mapped_steps": [
+        7,
+        8,
+        9,
+        12,
+        16,
+        19,
+        21,
+        27,
+        29
+      ],
+      "status": "covered"
+    },
+    {
+      "id": "requirement_9",
+      "text": "点击右上角的“创建按钮”，",
+      "critical": true,
+      "mapped_steps": [
+        10
+      ],
+      "status": "covered"
+    },
+    {
+      "id": "requirement_10",
+      "text": "点击\"自助规划Agent\"，等待弹框加载完成",
+      "critical": true,
+      "mapped_steps": [
+        7,
+        9,
+        11,
+        12,
+        16,
+        19,
+        21,
+        27,
+        29
+      ],
+      "status": "covered"
+    },
+    {
+      "id": "requirement_11",
+      "text": "弹框中\"头像 & 名称\"输入框输入\"自动化创建003\",'智能体功能介绍'文本框输入\"test\"",
+      "critical": true,
+      "mapped_steps": [
+        13,
+        14,
+        20
+      ],
+      "status": "covered"
+    },
+    {
+      "id": "requirement_12",
+      "text": "点击弹框中的创建按钮",
+      "critical": true,
+      "mapped_steps": [
+        15
+      ],
+      "status": "covered"
+    },
+    {
+      "id": "requirement_13",
+      "text": "等待页面加载完成。",
+      "critical": true,
+      "mapped_steps": [
+        7,
+        9,
+        12,
+        16,
+        19,
+        21,
+        27,
+        29
+      ],
+      "status": "covered"
+    },
+    {
+      "id": "requirement_14",
+      "text": "在角色设定的文本框中输入\"我是旅游小助手\"",
+      "critical": true,
+      "mapped_steps": [
+        22
+      ],
+      "status": "covered"
+    },
+    {
+      "id": "requirement_15",
+      "text": "点击右上角的\"发布\"按钮",
+      "critical": true,
+      "mapped_steps": [
+        23,
+        25
+      ],
+      "status": "covered"
+    },
+    {
+      "id": "requirement_16",
+      "text": "在发布日志输入框输入\"测试\"",
+      "critical": true,
+      "mapped_steps": [
+        24
+      ],
+      "status": "covered"
+    },
+    {
+      "id": "requirement_17",
+      "text": "点击右上角的发布按钮",
+      "critical": true,
+      "mapped_steps": [
+        23,
+        25
+      ],
+      "status": "covered"
+    },
+    {
+      "id": "requirement_18",
+      "text": "点击页面弹框中的确定按钮",
+      "critical": true,
+      "mapped_steps": [
+        26
+      ],
+      "status": "covered"
+    },
+    {
+      "id": "requirement_19",
+      "text": "等待页面加载完成，点击右上角的\"完成\"按钮",
+      "critical": true,
+      "mapped_steps": [
+        7,
+        9,
+        12,
+        16,
+        19,
+        21,
+        27,
+        28,
+        29
+      ],
+      "status": "covered"
+    },
+    {
+      "id": "requirement_20",
+      "text": "等待页面加载完成，等待工作台列表刷新",
+      "critical": true,
+      "mapped_steps": [
+        7,
+        9,
+        12,
+        16,
+        19,
+        21,
+        27,
+        29
+      ],
+      "status": "covered"
+    }
+  ],
+  "variables": {
+    "username": {
+      "value": "bg.br@brgroup.com",
+      "source": "natural_language",
+      "sensitive": false
+    },
+    "password": {
+      "value": "@Brgroup0",
+      "source": "natural_language",
+      "sensitive": true
+    },
+    "captcha": {
+      "value": "{{captcha}}",
+      "source": "runtime_ocr",
+      "dynamic": true
+    }
+  },
+  "post_assertion": {
+    "enabled": true,
+    "type": "ai_assertion",
+    "assertion_description": "页面中存在包含”自动化创建003“的智能体",
+    "trigger": "after_playwright_execution"
+  },
+  "unresolved_requirements": [],
+  "metadata": {
+    "matched_page_count": 5,
+    "step_count": 29,
+    "fallback_used": false,
+    "can_compile_without_review": true,
+    "quality_gate": {
+      "status": "passed",
+      "coverage_rate": 1.0,
+      "critical_step_coverage": 1.0,
+      "blocking_codes": [],
+      "blocking_issues": [],
+      "warnings": []
+    }
+  }
+}

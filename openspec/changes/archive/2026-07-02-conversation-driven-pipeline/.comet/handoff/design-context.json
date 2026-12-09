@@ -1,0 +1,18 @@
+{
+  "change": "conversation-driven-pipeline",
+  "phase": "design",
+  "mode": "compact",
+  "canonical_spec": "openspec",
+  "generated_by": "comet-handoff.sh",
+  "context_hash": "4fee152ea54fb7eeba497618879429e0c5cd1c514483fbd7776d4b052b4db98b",
+  "files": [
+    { "path": "openspec/changes/conversation-driven-pipeline/proposal.md", "sha256": "4d93b7fa4994c7d60fa9a8cb7eb49b12f7be112298b8e16c352c0df74c87defe" },
+    { "path": "openspec/changes/conversation-driven-pipeline/design.md", "sha256": "102fa7fe9a3105df185799cbdeef44ce0bc065d5c109bff624ea5b300990df4b" },
+    { "path": "openspec/changes/conversation-driven-pipeline/tasks.md", "sha256": "74d70dc6ae23c9d4ba253d3284185fc470241325a930764b4029115f68742d44" },
+    { "path": "openspec/changes/conversation-driven-pipeline/specs/pipeline-canvas/spec.md", "sha256": "0990b89ba179932b31eddd946b1cb0519b2b2bcbebee5b12f658ac8998e0d95b" },
+    { "path": "openspec/changes/conversation-driven-pipeline/specs/pipeline-execution-view/spec.md", "sha256": "d440b7735cfc9f0eeaad2ca6d5f3dc3d208e0d53ffcda63d6ab3041fd4975d7f" },
+    { "path": "openspec/changes/conversation-driven-pipeline/specs/pipeline-stage-conversation/spec.md", "sha256": "e76f2030e51e46d1bb0ae3aac6cab7fa8acda417e05109111c49e13357fcd0f3" },
+    { "path": "openspec/changes/conversation-driven-pipeline/specs/skill-execution/spec.md", "sha256": "2cc60e1a4d14c39c1908486a16e0187a3779ebcf89060326d8cfd2b15edf8552" },
+    { "path": "openspec/changes/conversation-driven-pipeline/specs/stage-artifact-review/spec.md", "sha256": "4c1fafad7e331d1e26d5a8c273083b4644fbc70964ee7b82e43190477f930d36" }
+  ]
+}

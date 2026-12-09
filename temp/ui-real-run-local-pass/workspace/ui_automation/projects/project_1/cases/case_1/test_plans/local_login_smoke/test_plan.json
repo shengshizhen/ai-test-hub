@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0.0",
+  "source": {
+    "skill": "ui-test-case-planner",
+    "page_object_root": "workspace/ui_automation/projects/project_1/page_objects",
+    "planner": "rule_based_page_object_method_planner",
+    "output_file": "workspace/ui_automation/projects/project_1/cases/case_1/test_plans/local_login_smoke/test_plan.json"
+  },
+  "compiler_target": "playwright_pytest_page_object",
+  "engine": "playwright",
+  "framework": "pytest",
+  "case": {
+    "case_name": "Local login smoke",
+    "case_key": "local_login_smoke",
+    "natural_language": "Open Login page and click Login button"
+  },
+  "runtime": {
+    "base_url": "{{base_url}}",
+    "browser": "chromium",
+    "headless": false,
+    "video": true,
+    "screenshots": true,
+    "trace": true
+  },
+  "page_objects": [
+    {
+      "page_key": "login_page",
+      "page_name": "Login page页面",
+      "class_name": "LoginPagePage",
+      "import_path": "workspace.ui_automation.projects.project_1.page_objects.login_page.login_page_page",
+      "file": "workspace/ui_automation/projects/project_1/page_objects/login_page/login_page_page.py",
+      "db_payload": "workspace/ui_automation/projects/project_1/page_objects/login_page/db_payload.json",
+      "public_methods": []
+    }
+  ],
+  "steps": [],
+  "variables": {},
+  "post_assertion": {
+    "enabled": false,
+    "type": "ai_assertion",
+    "assertion_description": "",
+    "trigger": "after_playwright_execution"
+  },
+  "unresolved_requirements": [],
+  "metadata": {
+    "matched_page_count": 1,
+    "step_count": 0,
+    "can_compile_without_review": false
+  }
+}

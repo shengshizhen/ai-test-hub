@@ -1,0 +1,13 @@
+{
+  "change": "skill-db-storage",
+  "phase": "design",
+  "mode": "compact",
+  "canonical_spec": "openspec",
+  "generated_by": "comet-handoff.sh",
+  "context_hash": "35d875fe608bf049ebb47332e51823501c167427c6df413b2388e69a750a1c6a",
+  "files": [
+    { "path": "openspec/changes/skill-db-storage/proposal.md", "sha256": "c23178340608860045a1f8ceca199ee10d7044b37dc58160de8eb640a5fbe442" },
+    { "path": "openspec/changes/skill-db-storage/design.md", "sha256": "d572cecc95fffbb27ff1a03e74db91170f8c5fe6ea2e3aad97315857a2bbdc53" },
+    { "path": "openspec/changes/skill-db-storage/tasks.md", "sha256": "6ef03fec4a4fd47d615f9c17deecc468660c2747c0026bf40beb7f9986362b02" }
+  ]
+}

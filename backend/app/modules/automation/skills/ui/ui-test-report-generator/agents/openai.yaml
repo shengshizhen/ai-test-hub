@@ -1,0 +1,3 @@
+display_name: "UI测试报告生成"
+short_description: "根据UI测试计划执行结果生成结构化报告"
+default_prompt: "Use $ui-test-report-generator to summarize UI automation test plan execution data into JSON and Markdown reports."

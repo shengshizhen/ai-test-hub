@@ -1,0 +1,13 @@
+{
+  "change": "hide-suites-module",
+  "phase": "design",
+  "mode": "compact",
+  "canonical_spec": "openspec",
+  "generated_by": "comet-handoff.sh",
+  "context_hash": "23d3cc54aea7b1419e8c866f269ff2ae3c48d2fcad4f3d086821edc51c360225",
+  "files": [
+    { "path": "openspec/changes/hide-suites-module/proposal.md", "sha256": "810f7c488db96c49f564970ff9b0833d48b0d735464624b5d96a7e7aa5104bdd" },
+    { "path": "openspec/changes/hide-suites-module/design.md", "sha256": "50a80b8e62ac5cdde9b78b2d5a1aab6cce2286bae276cb8da7bc81a3338c4563" },
+    { "path": "openspec/changes/hide-suites-module/tasks.md", "sha256": "7a134f139a8584c73a328f4e5581d93ede0b7f8d0c06a2db11c4c3b89a350b6d" }
+  ]
+}

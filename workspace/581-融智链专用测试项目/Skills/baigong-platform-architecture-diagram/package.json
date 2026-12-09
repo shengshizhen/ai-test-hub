@@ -1,0 +1,28 @@
+{
+  "name": "baigong-platform-architecture-diagram",
+  "version": "1.0.0",
+  "description": "百工平台专属架构图生成skill，基于通用 architecture-diagram 封装。内置百工平台特定架构模板（智能体平台/工作流节点/知识库RAG/插件市场/赛博坦后台/批量任务/多Agent协作等7种场景），自动注入百工特征（3种Agent/对话流/工作流/写作Agent），强制颜色规范，自动上传飞书。",
+  "keywords": [
+    "baigong",
+    "百工平台",
+    "architecture",
+    "diagram",
+    "mermaid",
+    "kroki",
+    "arch",
+    "智能体",
+    "工作流",
+    "知识库",
+    "RAG",
+    "插件",
+    "赛博坦"
+  ],
+  "dependencies": {
+    "architecture-diagram": ">=1.0.0"
+  },
+  "scripts": {
+    "baigong-arch": "python scripts/generate_baigong_diagram.py"
+  },
+  "readme": "README.md",
+  "license": "MIT"
+}

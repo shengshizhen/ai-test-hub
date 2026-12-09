@@ -1,0 +1,4 @@
+interface:
+  display_name: "快速生成功能测试用例"
+  short_description: "严格复刻现有快速生成模块的用例规则、页面展示、历史记录与下载处理逻辑"
+  default_prompt: "使用 $generate-functional-test-cases 根据这份需求生成可下载的功能测试用例。"

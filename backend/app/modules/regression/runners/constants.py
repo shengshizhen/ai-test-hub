@@ -1,0 +1,82 @@
+"""百工回归任务执行常量（自源项目移植）。"""
+
+DEFAULT_USERNAME = 'shizhen.sheng@brgroup.com'
+DEFAULT_TENANT_NAME = 'AiopsTest'
+MESSAGE_SOURCE = 'openapi-ws'
+SUCCESS_CODE = '000000'
+# 亦庄 OpenAPI：环境名称包含该关键字时启用差异化参数与校验
+YIZHUANG_ENV_NAME_KEYWORD = '亦庄'
+OPENAPI_YIZHUANG_FLOW_TRIGGER = 'direct'
+OPENAPI_YIZHUANG_FLOW_DEBUG = 1
+OPENAPI_YIZHUANG_FIRST_QUESTION_ANSWER_KEYWORD = 'complete'
+# 内网 API WS 流式中间态（首帧常为 400000，后续才有 000000）
+INTERNAL_API_STREAM_CODE = '400000'
+# WS 上传终态 answer 为 flow_exit 时，回退用上一条 WS 响应的 data.answer 判断
+INTERNAL_API_FLOW_EXIT_ANSWER = 'flow_exit'
+
+# 对话流（chatflow）阶段标记：data.flow_stage。
+# 只有 flow_exit 才算整轮走完；flow_enter / flow_running 只是进节点或节点推进。
+# 注意每帧都带 data.node_answer_finish=y，它只表示"本节点回答完了"，
+# 不能当作整轮终态，否则会在第一个节点（flow_enter）就误判结束。
+FLOW_STAGE_ENTER = 'flow_enter'
+FLOW_STAGE_RUNNING = 'flow_running'
+FLOW_STAGE_EXIT = 'flow_exit'
+# 帧内业务码 data.code
+FLOW_CODE_NODE_ENTER = '002000'       # 进入起始节点
+FLOW_CODE_NODE_STEP = '002002'        # 进入中间节点
+FLOW_CODE_NODE_EXIT = '002001'        # 流程结束
+FLOW_CODE_CONVERSATION_CLOSED = '002005'  # 会话结束
+FLOW_ANSWER_CONVERSATION_CLOSED = 'current_communication_complete'
+NON_TERMINAL_FLOW_STAGES = frozenset({FLOW_STAGE_ENTER, FLOW_STAGE_RUNNING})
+
+# 单条回归数据并发与超时
+MAX_CONCURRENT_ITEMS = 3
+ITEM_EXECUTION_TIMEOUT = 240
+
+WS_CONNECT_TIMEOUT = 10
+WS_RECV_TIMEOUT = 60
+WS_TOTAL_TIMEOUT = 60
+WS_STREAM_IDLE_TIMEOUT = 60
+# 内网 API 第四步 WS 上传：单独加长等待时间（流式响应可能较慢）
+INTERNAL_API_WS_UPLOAD_TOTAL_TIMEOUT = 120
+INTERNAL_API_WS_UPLOAD_STREAM_IDLE_TIMEOUT = 90
+
+# 环境 WS 地址仅配置域名时，自动补全的对话流路径
+DEFAULT_WS_DIALOG_PATH = '/openapi/ws/agent-dialog/lightweight-beta/dialog/'
+DEFAULT_WS_V2_DIALOG_PATH = '/openapi/v2/ws/dialog/'
+DEFAULT_INTERNAL_DIALOG_PATH = '/api/ws/dialog_v1/'
+
+# 内网 API 对话流调试
+INTERNAL_API_MESSAGE_SOURCE = 'chatflow_debug'
+INTERNAL_API_CHATFLOW_UPLOAD_PATH = '/openapi/v1/chatflow/upload_file/'
+INTERNAL_API_CHATFLOW_GET_FILE_CONTENT_PATH = '/openapi/v1/chatflow/get_file_content/'
+INTERNAL_API_UPLOAD_IMAGE_CATEGORY = '发票/收据'
+INTERNAL_API_UPLOAD_IMAGE_CATEGORY_ID = '10'
+INTERNAL_API_UPLOAD_AUDIO_CATEGORY = '音频文件'
+INTERNAL_API_UPLOAD_AUDIO_CATEGORY_ID = '12'
+
+# HTTP 上传文件 / 离线任务
+FILE_UPLOAD_PATH = '/openapi/v1/file/upload'
+OFFLINE_TASK_START_PATH = '/openapi/v1/chatflow/offline_task/start/'
+OFFLINE_TASK_STATUS_PATH = '/openapi/v1/chatflow/offline_task/status/'
+
+HTTP_REQUEST_TIMEOUT = 60
+# 内网 API：HTTP 上传后轮询文件解析状态（get_file_content）
+INTERNAL_API_FILE_PARSE_FINISH_STATUS = 5
+INTERNAL_API_FILE_UPLOAD_FINISH_STATUS = 2
+INTERNAL_API_FILE_UPLOAD_FAILED_STATUS = 3
+INTERNAL_API_FILE_PARSE_FAILED_STATUS = 6
+INTERNAL_API_FILE_PARSE_FIRST_WAIT_SECONDS = 10
+INTERNAL_API_FILE_PARSE_POLL_INTERVAL_SECONDS = 5
+INTERNAL_API_FILE_PARSE_MAX_WAIT_SECONDS = 60
+OFFLINE_TASK_SUCCESS_STATUS = 7
+OFFLINE_TASK_STATUS_FIRST_WAIT_SECONDS = 10
+OFFLINE_TASK_STATUS_POLL_INTERVAL_SECONDS = 5
+OFFLINE_TASK_STATUS_MAX_WAIT_SECONDS = 120
+# 离线任务单条执行超时：状态轮询最长 5 分钟 + 上传/启动缓冲
+OFFLINE_TASK_ITEM_EXECUTION_TIMEOUT = 200
+
+# 内容断言配置
+ASSERTION_SIMILARITY_THRESHOLD = 0.5
+ASSERTION_AI_MAX_TOKENS = 256
+ASSERTION_AI_TIMEOUT = 30

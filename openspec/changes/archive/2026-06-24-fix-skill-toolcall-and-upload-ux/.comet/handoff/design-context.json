@@ -1,0 +1,15 @@
+{
+  "change": "fix-skill-toolcall-and-upload-ux",
+  "phase": "design",
+  "mode": "compact",
+  "canonical_spec": "openspec",
+  "generated_by": "comet-handoff.sh",
+  "context_hash": "4c8ff591f64058c5d74b876c4e0ac53ae5411211893e31d0c7d75e128b496dd4",
+  "files": [
+    { "path": "openspec/changes/fix-skill-toolcall-and-upload-ux/proposal.md", "sha256": "edc342e9639f7e251028f609f4545bad4568aad3684f3f92455d3c50f06e565d" },
+    { "path": "openspec/changes/fix-skill-toolcall-and-upload-ux/design.md", "sha256": "0dbb6973e9549650acf1c6d292642c392bb1cb6ec66a40552cbbf806b8e7edb4" },
+    { "path": "openspec/changes/fix-skill-toolcall-and-upload-ux/tasks.md", "sha256": "f0f9395837c1d715ad4a7b005c6973205d2444564ed8a1f4ddf653ed98ce4446" },
+    { "path": "openspec/changes/fix-skill-toolcall-and-upload-ux/specs/skill-execution/spec.md", "sha256": "a58289c72274f7232d4c81761394ea531b690786743f49837e5c4d0241b469a7" },
+    { "path": "openspec/changes/fix-skill-toolcall-and-upload-ux/specs/test-case-generation/spec.md", "sha256": "870051b6d61da460ea92b628e96b223067e113b6bd13acbb54b62cb121de391e" }
+  ]
+}

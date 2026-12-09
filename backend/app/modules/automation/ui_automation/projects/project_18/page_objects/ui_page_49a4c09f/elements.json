@@ -1,0 +1,1014 @@
+[
+  {
+    "name": "element_button",
+    "display_name": "创建智能体",
+    "description": "创建智能体",
+    "element_type": "BUTTON",
+    "page": "ui_page_49a4c09f",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByRole('button', { name: '创建智能体', exact: true })",
+    "backup_locators": [],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 1,
+      "name": "创建智能体",
+      "page": "百融百工",
+      "page_url": "https://saibotan-pre.100credit.cn/agentStore",
+      "tag": "button",
+      "type": "button",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "创建智能体",
+      "action": "click",
+      "description": "button BUTTON 创建智能体",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByRole('button', { name: '创建智能体', exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByRole('button', { name: '创建智能体', exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_2",
+    "display_name": "探索广场",
+    "description": "探索广场",
+    "element_type": "BUTTON",
+    "page": "ui_page_49a4c09f",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('探索广场', { exact: true })",
+    "backup_locators": [],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 2,
+      "name": "探索广场",
+      "page": "百融百工",
+      "page_url": "https://saibotan-pre.100credit.cn/agentStore",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "探索广场",
+      "action": "click",
+      "description": "span ELEMENT 探索广场",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('探索广场', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('探索广场', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_3",
+    "display_name": "批量任务",
+    "description": "批量任务",
+    "element_type": "BUTTON",
+    "page": "ui_page_49a4c09f",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('批量任务', { exact: true })",
+    "backup_locators": [],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 3,
+      "name": "批量任务",
+      "page": "百融百工",
+      "page_url": "https://saibotan-pre.100credit.cn/agentStore",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "批量任务",
+      "action": "click",
+      "description": "span ELEMENT 批量任务",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('批量任务', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('批量任务', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_4",
+    "display_name": "工作台",
+    "description": "工作台",
+    "element_type": "BUTTON",
+    "page": "ui_page_49a4c09f",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('工作台', { exact: true })",
+    "backup_locators": [],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 4,
+      "name": "工作台",
+      "page": "百融百工",
+      "page_url": "https://saibotan-pre.100credit.cn/agentStore",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "工作台",
+      "action": "click",
+      "description": "span ELEMENT 工作台",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('工作台', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('工作台', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_5",
+    "display_name": "资源库",
+    "description": "资源库",
+    "element_type": "BUTTON",
+    "page": "ui_page_49a4c09f",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('资源库', { exact: true })",
+    "backup_locators": [],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 5,
+      "name": "资源库",
+      "page": "百融百工",
+      "page_url": "https://saibotan-pre.100credit.cn/agentStore",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "资源库",
+      "action": "click",
+      "description": "span ELEMENT 资源库",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('资源库', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('资源库', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_6",
+    "display_name": "效果评测",
+    "description": "效果评测",
+    "element_type": "BUTTON",
+    "page": "ui_page_49a4c09f",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('效果评测', { exact: true })",
+    "backup_locators": [],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 6,
+      "name": "效果评测",
+      "page": "百融百工",
+      "page_url": "https://saibotan-pre.100credit.cn/agentStore",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "效果评测",
+      "action": "click",
+      "description": "span ELEMENT 效果评测",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('效果评测', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('效果评测', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_7",
+    "display_name": "发布管理",
+    "description": "发布管理",
+    "element_type": "BUTTON",
+    "page": "ui_page_49a4c09f",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('发布管理', { exact: true })",
+    "backup_locators": [],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 7,
+      "name": "发布管理",
+      "page": "百融百工",
+      "page_url": "https://saibotan-pre.100credit.cn/agentStore",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "发布管理",
+      "action": "click",
+      "description": "span ELEMENT 发布管理",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('发布管理', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('发布管理', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_8",
+    "display_name": "线上观测",
+    "description": "线上观测",
+    "element_type": "BUTTON",
+    "page": "ui_page_49a4c09f",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('线上观测', { exact: true })",
+    "backup_locators": [],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 8,
+      "name": "线上观测",
+      "page": "百融百工",
+      "page_url": "https://saibotan-pre.100credit.cn/agentStore",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "线上观测",
+      "action": "click",
+      "description": "span ELEMENT 线上观测",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('线上观测', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('线上观测', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_9",
+    "display_name": "自动优化",
+    "description": "自动优化",
+    "element_type": "BUTTON",
+    "page": "ui_page_49a4c09f",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('自动优化', { exact: true })",
+    "backup_locators": [],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 9,
+      "name": "自动优化",
+      "page": "百融百工",
+      "page_url": "https://saibotan-pre.100credit.cn/agentStore",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "自动优化",
+      "action": "click",
+      "description": "span ELEMENT 自动优化",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('自动优化', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('自动优化', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_10",
+    "display_name": "空间管理",
+    "description": "空间管理",
+    "element_type": "BUTTON",
+    "page": "ui_page_49a4c09f",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('空间管理', { exact: true })",
+    "backup_locators": [],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 10,
+      "name": "空间管理",
+      "page": "百融百工",
+      "page_url": "https://saibotan-pre.100credit.cn/agentStore",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "空间管理",
+      "action": "click",
+      "description": "span ELEMENT 空间管理",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('空间管理', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('空间管理', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_11",
+    "display_name": "文档中心",
+    "description": "文档中心",
+    "element_type": "BUTTON",
+    "page": "ui_page_49a4c09f",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('文档中心', { exact: true })",
+    "backup_locators": [],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 11,
+      "name": "文档中心",
+      "page": "百融百工",
+      "page_url": "https://saibotan-pre.100credit.cn/agentStore",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "文档中心",
+      "action": "click",
+      "description": "span ELEMENT 文档中心",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('文档中心', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('文档中心', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_12",
+    "display_name": "选择语言",
+    "description": "选择语言",
+    "element_type": "BUTTON",
+    "page": "ui_page_49a4c09f",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('选择语言', { exact: true })",
+    "backup_locators": [],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 12,
+      "name": "选择语言",
+      "page": "百融百工",
+      "page_url": "https://saibotan-pre.100credit.cn/agentStore",
+      "tag": "div",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "选择语言",
+      "action": "click",
+      "description": "div ELEMENT 选择语言",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('选择语言', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('选择语言', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_13",
+    "display_name": "全部",
+    "description": "全部",
+    "element_type": "BUTTON",
+    "page": "ui_page_49a4c09f",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('全部', { exact: true })",
+    "backup_locators": [],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 13,
+      "name": "全部",
+      "page": "百融百工",
+      "page_url": "https://saibotan-pre.100credit.cn/agentStore",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "全部",
+      "action": "click",
+      "description": "span ELEMENT 全部",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('全部', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('全部', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_14",
+    "display_name": "按发布时间排序",
+    "description": "按发布时间排序",
+    "element_type": "BUTTON",
+    "page": "ui_page_49a4c09f",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('按发布时间排序', { exact: true })",
+    "backup_locators": [],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 14,
+      "name": "按发布时间排序",
+      "page": "百融百工",
+      "page_url": "https://saibotan-pre.100credit.cn/agentStore",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "按发布时间排序",
+      "action": "click",
+      "description": "span ELEMENT 按发布时间排序",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('按发布时间排序', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('按发布时间排序', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_15",
+    "display_name": "按更新时间排序",
+    "description": "按更新时间排序",
+    "element_type": "BUTTON",
+    "page": "ui_page_49a4c09f",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('按更新时间排序', { exact: true })",
+    "backup_locators": [],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 15,
+      "name": "按更新时间排序",
+      "page": "百融百工",
+      "page_url": "https://saibotan-pre.100credit.cn/agentStore",
+      "tag": "div",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "按更新时间排序",
+      "action": "click",
+      "description": "div ELEMENT 按更新时间排序",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('按更新时间排序', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('按更新时间排序', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_16",
+    "display_name": "按使用热度排序",
+    "description": "按使用热度排序",
+    "element_type": "BUTTON",
+    "page": "ui_page_49a4c09f",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('按使用热度排序', { exact: true })",
+    "backup_locators": [],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 16,
+      "name": "按使用热度排序",
+      "page": "百融百工",
+      "page_url": "https://saibotan-pre.100credit.cn/agentStore",
+      "tag": "div",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "按使用热度排序",
+      "action": "click",
+      "description": "div ELEMENT 按使用热度排序",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('按使用热度排序', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('按使用热度排序', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_17",
+    "display_name": "仅使用",
+    "description": "仅使用",
+    "element_type": "BUTTON",
+    "page": "ui_page_49a4c09f",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('仅使用', { exact: true })",
+    "backup_locators": [],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 17,
+      "name": "仅使用",
+      "page": "百融百工",
+      "page_url": "https://saibotan-pre.100credit.cn/agentStore",
+      "tag": "div",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "仅使用",
+      "action": "click",
+      "description": "div ELEMENT 仅使用",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('仅使用', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('仅使用', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_18",
+    "display_name": "可复制",
+    "description": "可复制",
+    "element_type": "BUTTON",
+    "page": "ui_page_49a4c09f",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('可复制', { exact: true })",
+    "backup_locators": [],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 18,
+      "name": "可复制",
+      "page": "百融百工",
+      "page_url": "https://saibotan-pre.100credit.cn/agentStore",
+      "tag": "div",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "可复制",
+      "action": "click",
+      "description": "div ELEMENT 可复制",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('可复制', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('可复制', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_19",
+    "display_name": "中文",
+    "description": "中文",
+    "element_type": "BUTTON",
+    "page": "ui_page_49a4c09f",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('中文', { exact: true })",
+    "backup_locators": [],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 19,
+      "name": "中文",
+      "page": "百融百工",
+      "page_url": "https://saibotan-pre.100credit.cn/agentStore",
+      "tag": "div",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "中文",
+      "action": "click",
+      "description": "div ELEMENT 中文",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('中文', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('中文', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_20",
+    "display_name": "英文",
+    "description": "英文",
+    "element_type": "BUTTON",
+    "page": "ui_page_49a4c09f",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('英文', { exact: true })",
+    "backup_locators": [],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 20,
+      "name": "英文",
+      "page": "百融百工",
+      "page_url": "https://saibotan-pre.100credit.cn/agentStore",
+      "tag": "div",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "英文",
+      "action": "click",
+      "description": "div ELEMENT 英文",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('英文', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('英文', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_21",
+    "display_name": "已订阅",
+    "description": "已订阅",
+    "element_type": "BUTTON",
+    "page": "ui_page_49a4c09f",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('已订阅', { exact: true })",
+    "backup_locators": [],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 21,
+      "name": "已订阅",
+      "page": "百融百工",
+      "page_url": "https://saibotan-pre.100credit.cn/agentStore",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "已订阅",
+      "action": "click",
+      "description": "span ELEMENT 已订阅",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('已订阅', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('已订阅', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "element_button_22",
+    "display_name": "最近使用",
+    "description": "最近使用",
+    "element_type": "BUTTON",
+    "page": "ui_page_49a4c09f",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.getByText('最近使用', { exact: true })",
+    "backup_locators": [],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 22,
+      "name": "最近使用",
+      "page": "百融百工",
+      "page_url": "https://saibotan-pre.100credit.cn/agentStore",
+      "tag": "span",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "最近使用",
+      "action": "click",
+      "description": "span ELEMENT 最近使用",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.getByText('最近使用', { exact: true })"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.getByText('最近使用', { exact: true })",
+          "score": 100,
+          "source": "automation_ui_elements"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  },
+  {
+    "name": "svg_button",
+    "display_name": "svg",
+    "description": "svg",
+    "element_type": "BUTTON",
+    "page": "ui_page_49a4c09f",
+    "component_name": "main",
+    "locator_strategy": "playwright",
+    "locator_value": "page.locator('div#app > div > div > div > div > div > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div > div > svg')",
+    "backup_locators": [],
+    "action_type": "click",
+    "is_unique": false,
+    "match_count": null,
+    "source": {
+      "index": 23,
+      "name": "svg",
+      "page": "百融百工",
+      "page_url": "https://saibotan-pre.100credit.cn/agentStore",
+      "tag": "svg",
+      "type": "",
+      "role": "",
+      "element_type": "BUTTON",
+      "text": "svg",
+      "action": "click",
+      "description": "svg ELEMENT svg",
+      "recommendedLocator": {
+        "strategy": "playwright",
+        "value": "page.locator('div#app > div > div > div > div > div > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div > div > svg')"
+      },
+      "locatorCandidates": [
+        {
+          "strategy": "playwright",
+          "value": "page.locator('div#app > div > div > div > div > div > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div > div > svg')",
+          "score": 100,
+          "source": "automation_ui_elements"
+        }
+      ],
+      "validation": {
+        "isUnique": true,
+        "isVisible": true,
+        "isActionCompatible": true
+      }
+    }
+  }
+]

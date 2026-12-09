@@ -1,0 +1,6 @@
+- [x] 后端 pipelines.py: NodeType Literal 追加 "start"
+- [x] 后端 run_repository.py: 创建运行阶段时过滤 start 节点
+- [x] 前端 WorkflowDAG.jsx: START_NODE_DEF 常量 + SVG 箭头标记 + start 节点特殊渲染
+- [x] 前端 PipelineEditPage.jsx: 新流水线预置 start 节点 + 删除守卫
+- [x] 前端 PropertyPanel.jsx: start 节点只读信息面板
+- [x] 前端 index.css: .dag-node-start 样式

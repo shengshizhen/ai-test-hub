@@ -1,0 +1,4 @@
+interface:
+  display_name: "HAR Interface Parser"
+  short_description: "Parse HAR files into ordered interface JSON and Markdown."
+  default_prompt: "Use $har-interface-parser to parse this HAR file and export ordered interface details as JSON and Markdown."

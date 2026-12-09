@@ -1,0 +1,63 @@
+{
+  "page_object": {
+    "page_key": "login_page",
+    "page_name": "Login page页面",
+    "class_name": "LoginPagePage",
+    "url_pattern": "file:///D:/code/python/ai-test-hub/temp/ui-real-debug-1785289820/login.html",
+    "description": "Login page",
+    "name": "Login page页面",
+    "template_code": "from app.modules.automation.framework import UIElement\n\n\nclass LoginPagePage:\n    \"\"\"PageObject for Login page页面.\"\"\"\n\n    def __init__(self, runtime):\n        self.runtime = runtime\n        self.submit_login_button = UIElement.from_mapping({'name': 'submit login', 'key': 'submit_login_button', 'description': 'submit login', 'element_type': 'BUTTON', 'page': 'login_page', 'force_action': False, 'locators': [{'strategy': 'css', 'value': '#login', 'is_primary': True}], 'metadata': {'component_name': 'login_form', 'action_type': 'click'}})\n\n    def locator(self, element):\n        return self.runtime.locator_for(element)\n\n    def submit_login_button_locator(self):\n        return self.locator(self.submit_login_button)\n"
+  },
+  "elements": [
+    {
+      "name": "submit_login_button",
+      "display_name": "submit login",
+      "description": "submit login",
+      "element_type": "BUTTON",
+      "page": "login_page",
+      "component_name": "login_form",
+      "locator_strategy": "css",
+      "locator_value": "#login",
+      "backup_locators": [],
+      "action_type": "click",
+      "is_unique": false,
+      "match_count": null,
+      "source": {
+        "index": 1,
+        "name": "Login button",
+        "page": "Login page",
+        "page_url": "file:///D:/code/python/ai-test-hub/temp/ui-real-debug-1785289820/login.html",
+        "tag": "",
+        "text": "submit login",
+        "action": "click",
+        "description": "submit login",
+        "recommendedLocator": {
+          "strategy": "css",
+          "value": "#login"
+        },
+        "locatorCandidates": [
+          {
+            "strategy": "css",
+            "value": "#login",
+            "score": 100,
+            "source": "automation_ui_elements"
+          }
+        ],
+        "validation": {
+          "isUnique": true,
+          "isVisible": true,
+          "isActionCompatible": true
+        }
+      }
+    }
+  ],
+  "page_object_elements": [
+    {
+      "element_name": "submit_login_button",
+      "method_name": "submit_login_button",
+      "is_property": true,
+      "order": 1
+    }
+  ],
+  "public_methods": []
+}

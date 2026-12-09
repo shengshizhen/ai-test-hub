@@ -1,0 +1,7 @@
+interface:
+  display_name: "Web Page Element Extractor"
+  short_description: "Extract visible DOM elements from any web page via the in-app browser"
+  default_prompt: "Use $web-page-extractor to extract all visible DOM elements from a given URL and return the structured result."
+
+policy:
+  allow_implicit_invocation: true

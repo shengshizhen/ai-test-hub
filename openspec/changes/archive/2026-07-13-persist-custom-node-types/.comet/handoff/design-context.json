@@ -1,0 +1,14 @@
+{
+  "change": "persist-custom-node-types",
+  "phase": "design",
+  "mode": "compact",
+  "canonical_spec": "openspec",
+  "generated_by": "comet-handoff.sh",
+  "context_hash": "a5987b5136dde1481427e63fbf97ac43af3ab04624529436a230b563db3dfebd",
+  "files": [
+    { "path": "openspec/changes/persist-custom-node-types/proposal.md", "sha256": "c0377c79a9eae7e117fd7439da8bfdc51bf544fab9b8530e85e82cadf249b3f7" },
+    { "path": "openspec/changes/persist-custom-node-types/design.md", "sha256": "42f5ec5d9144a2994bcd64a49cb9a0c3f93c1f3c5a714ae6bd11421cb3c21be1" },
+    { "path": "openspec/changes/persist-custom-node-types/tasks.md", "sha256": "88c1cce3ca4d8bf5546be5935f82dee42c920a43a9ae84fecbfafa9c0078ca05" },
+    { "path": "openspec/changes/persist-custom-node-types/specs/pipeline-navigation/spec.md", "sha256": "938b38c0cc55237356123491a92932eb2ec5d79cebd07938cc0e65b64afeef1a" }
+  ]
+}

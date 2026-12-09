@@ -1,0 +1,18 @@
+{
+  "change": "frontend-redesign",
+  "phase": "design",
+  "mode": "compact",
+  "canonical_spec": "openspec",
+  "generated_by": "comet-handoff.sh",
+  "context_hash": "41697183eba02876ce1ec383af275f875003764a419a0857a8c927f04e7c9e62",
+  "files": [
+    { "path": "openspec/changes/frontend-redesign/proposal.md", "sha256": "e6d5ca3a2c1a469af6883aaabe0d2e282adb6c7715efaeb930b6430d3b0263a2" },
+    { "path": "openspec/changes/frontend-redesign/design.md", "sha256": "91669ef3a0d11106da4d5aa3e29c58ab02d137fae632b9b9b430326684533635" },
+    { "path": "openspec/changes/frontend-redesign/tasks.md", "sha256": "44e71b3109b163d8d9d300075d4c068f9d1d28256e0a353570ee8a0498b04e8d" },
+    { "path": "openspec/changes/frontend-redesign/specs/frontend-layout/spec.md", "sha256": "79f3ea204472f2c7a5079927daec48e9dae3c3f57fca84efaac72164b6035cb4" },
+    { "path": "openspec/changes/frontend-redesign/specs/frontend-theme/spec.md", "sha256": "afda2cb788493cefec35014619ee364fc95f3e1a2783a31153dcb847a6c342ba" },
+    { "path": "openspec/changes/frontend-redesign/specs/pipeline-canvas/spec.md", "sha256": "0530f0c573a9ea01babe393ca1bc3f35583831a496fe353d27b24bb25a147d71" },
+    { "path": "openspec/changes/frontend-redesign/specs/pipeline-execution-view/spec.md", "sha256": "f253b55fa162d5a9f85b3220b989c0f69d497b94f6c684a610269dabb81926a2" },
+    { "path": "openspec/changes/frontend-redesign/specs/pipeline-navigation/spec.md", "sha256": "9f71b2d65a91346be39b92c1e45f5a0a41224607f87f22e348e2508682b7c3c0" }
+  ]
+}

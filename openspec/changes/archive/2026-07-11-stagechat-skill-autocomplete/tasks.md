@@ -1,0 +1,3 @@
+- [x] 诊断根因：`stage.skill_used` 在后端未设置，`graph.nodes[*].data.skill` 只有显式绑定才有，`api.listSkills()` 是唯一来源
+- [x] 移除 `allSkills.length > 0` 守卫，输入 / 后就触发 dropdown
+- [x] 无可用技能时显示「暂无可用技能」占位提示

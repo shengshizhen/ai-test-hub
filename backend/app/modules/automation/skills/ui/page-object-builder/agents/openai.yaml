@@ -1,0 +1,4 @@
+interface:
+  display_name: "Page Object Builder"
+  short_description: "Build PageObject files from extracted UI elements"
+  default_prompt: "将 web-page-extractor 的元素解析结果封装成 PageObject 页面元素和公共方法"

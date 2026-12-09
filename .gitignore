@@ -1,0 +1,95 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+build/
+.next/
+.vite/
+*.tsbuildinfo
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+
+# Caches / indexes
+.codegraph/
+.superpowers/
+.tmp/
+
+# Runtime data (SQLite DB + uploaded user files); keep shipped skill definitions
+data/
+ats.db
+
+# Workspace — track all files except the scratch dirs below
+/workspace/*
+!/workspace/**/
+# 裸目录需要显式放行：`!/workspace/**/` 匹配不到 workspace/skills 这级本身，
+# 缺了下面这行，workspace/skills/ 仍会被上面的 /workspace/* 排除掉。
+!/workspace/skills/
+/workspace/automation/
+/workspace/temp/
+
+# UI automation run outputs — screenshots, videos, run reports, temp files.
+# `**/` prefix: these live under backend/app/modules/automation/ui_automation/.
+# Keep tracked fixtures (projects/*/cases, page_objects, element-imports manifests).
+**/ui_automation/artifacts/
+**/ui_automation/script_runs/
+**/ui_automation/reports/
+**/ui_automation/page-sources/
+**/ui_automation/projects/*/runs/
+**/ui_automation/tmp*.json
+**/ui_automation/project-*/test-plan-reports/
+
+# Scratch dirs used while iterating (repro scripts, planner previews)
+**/backend/temp/
+**/temp/pytest-*/
+
+# Accidental nested copy of the backend tree (backend/backend/)
+/backend/backend/
+
+# Debug/task scratch files
+debug.log
+.codex-dirty-status.txt
+.codex-temp-*/
+**/ui_automation/projects/**/runs/
+
+# Generated test-plan run reports (same nature as ui_automation/projects/*/runs/)
+**/test-plan-reports/
+**/automation/ui_automation/project-*/
+
+# Local scratch leftovers
+**/.tmp_list_ui.py
+backend/app.db
+**/self_healing/attempt_*
+**/self_healing/backups/
+**/test_plans/_debug_preview*
+**/test_plans/_rerun/
+**/test_plans/_captcha_fix_verify/
+
+# Encrypted browser session state (login credentials) — never commit
+**/auth/*_storage_state.enc
+
+# Local one-off diagnostic / run scratch files (backend/_diag_*, _run_*, _uvicorn.log ...)
+backend/_*.py
+backend/_*.json
+backend/_*.log
+backend/_*.txt
+frontend/_*.log

@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "1.0.0",
+  "runner": "ui-test-script-runner",
+  "script": "workspace\\ui_automation\\projects\\project_1\\cases\\case_1\\generated_scripts\\test_real_login_smoke.py",
+  "scripts": [
+    "workspace\\ui_automation\\projects\\project_1\\cases\\case_1\\generated_scripts\\test_real_login_smoke.py"
+  ],
+  "plan": "workspace\\ui_automation\\projects\\project_1\\cases\\case_1\\test_plans\\real_login_smoke\\test_plan.json",
+  "status": "failed",
+  "pytest": {
+    "returncode": 1,
+    "command": [
+      "D:\\code\\python\\ai-test-hub\\backend\\venv\\Scripts\\python.exe",
+      "-m",
+      "pytest",
+      "workspace\\ui_automation\\projects\\project_1\\cases\\case_1\\generated_scripts\\test_real_login_smoke.py",
+      "-q",
+      "-s",
+      "--tb=short"
+    ],
+    "duration_ms": 1055,
+    "stdout_tail": "F\n================================== FAILURES ===================================\n____________________________ test_real_login_smoke ____________________________\n..\\..\\backend\\app\\modules\\automation\\framework\\runtime.py:34: in __enter__\n    from playwright.sync_api import sync_playwright\nE   ModuleNotFoundError: No module named 'playwright'\n\nThe above exception was the direct cause of the following exception:\nworkspace\\ui_automation\\projects\\project_1\\cases\\case_1\\generated_scripts\\test_real_login_smoke.py:75: in test_real_login_smoke\n    with AutomationRuntime(environment, case_name='Real login smoke') as runtime:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n..\\..\\backend\\app\\modules\\automation\\framework\\runtime.py:36: in __enter__\n    raise RuntimeError(\"Playwright is not installed; install playwright before running UI automation scripts\") from exc\nE   RuntimeError: Playwright is not installed; install playwright before running UI automation scripts\n============================== warnings summary ===============================\nworkspace\\ui_automation\\projects\\project_1\\cases\\case_1\\generated_scripts\\test_real_login_smoke.py:71\n  D:\\code\\python\\ai-test-hub\\temp\\ui-real-run\\workspace\\ui_automation\\projects\\project_1\\cases\\case_1\\generated_scripts\\test_real_login_smoke.py:71: PytestUnknownMarkWarning: Unknown pytest.mark.ui - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html\n    @pytest.mark.ui\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED workspace/ui_automation/projects/project_1/cases/case_1/generated_scripts/test_real_login_smoke.py::test_real_login_smoke\n1 failed, 1 warning in 0.39s\n",
+    "stderr_tail": ""
+  },
+  "executions": [
+    {
+      "script": "workspace\\ui_automation\\projects\\project_1\\cases\\case_1\\generated_scripts\\test_real_login_smoke.py",
+      "status": "failed",
+      "pytest": {
+        "returncode": 1,
+        "command": [
+          "D:\\code\\python\\ai-test-hub\\backend\\venv\\Scripts\\python.exe",
+          "-m",
+          "pytest",
+          "workspace\\ui_automation\\projects\\project_1\\cases\\case_1\\generated_scripts\\test_real_login_smoke.py",
+          "-q",
+          "-s",
+          "--tb=short"
+        ],
+        "duration_ms": 1055,
+        "stdout_tail": "F\n================================== FAILURES ===================================\n____________________________ test_real_login_smoke ____________________________\n..\\..\\backend\\app\\modules\\automation\\framework\\runtime.py:34: in __enter__\n    from playwright.sync_api import sync_playwright\nE   ModuleNotFoundError: No module named 'playwright'\n\nThe above exception was the direct cause of the following exception:\nworkspace\\ui_automation\\projects\\project_1\\cases\\case_1\\generated_scripts\\test_real_login_smoke.py:75: in test_real_login_smoke\n    with AutomationRuntime(environment, case_name='Real login smoke') as runtime:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n..\\..\\backend\\app\\modules\\automation\\framework\\runtime.py:36: in __enter__\n    raise RuntimeError(\"Playwright is not installed; install playwright before running UI automation scripts\") from exc\nE   RuntimeError: Playwright is not installed; install playwright before running UI automation scripts\n============================== warnings summary ===============================\nworkspace\\ui_automation\\projects\\project_1\\cases\\case_1\\generated_scripts\\test_real_login_smoke.py:71\n  D:\\code\\python\\ai-test-hub\\temp\\ui-real-run\\workspace\\ui_automation\\projects\\project_1\\cases\\case_1\\generated_scripts\\test_real_login_smoke.py:71: PytestUnknownMarkWarning: Unknown pytest.mark.ui - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html\n    @pytest.mark.ui\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED workspace/ui_automation/projects/project_1/cases/case_1/generated_scripts/test_real_login_smoke.py::test_real_login_smoke\n1 failed, 1 warning in 0.39s\n",
+        "stderr_tail": ""
+      },
+      "reports": [],
+      "artifacts": {
+        "screenshots": [],
+        "videos": [],
+        "traces": []
+      }
+    }
+  ],
+  "environment_overrides": {
+    "artifact_root": "D:\\code\\python\\ai-test-hub\\temp\\ui-real-run\\workspace\\ui_automation\\projects\\project_1\\runs\\run_1\\cases\\case_1\\artifacts",
+    "report_root": "D:\\code\\python\\ai-test-hub\\temp\\ui-real-run\\workspace\\ui_automation\\projects\\project_1\\runs\\run_1\\cases\\case_1\\runtime_reports",
+    "enable_video": true,
+    "enable_trace": true,
+    "screenshot_on_step": true,
+    "screenshot_on_failure": true,
+    "base_url": "https://example.test/login"
+  },
+  "reports": [],
+  "artifacts": {
+    "screenshots": [],
+    "videos": [],
+    "traces": []
+  },
+  "post_assertion": {
+    "enabled": true,
+    "status": "skipped",
+    "assertion": "Home page is visible",
+    "reason": "no runtime report found",
+    "evidence": []
+  },
+  "database": {
+    "enabled": false,
+    "target": "",
+    "record_id": null,
+    "status": "skipped",
+    "error": ""
+  },
+  "output_file": "workspace\\ui_automation\\script_runs\\test_real_login_smoke\\20260728_214315\\run_result.json"
+}

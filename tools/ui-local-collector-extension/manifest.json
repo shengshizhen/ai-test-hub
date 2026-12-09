@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "AI Test Hub UI 本地采集器",
+  "version": "0.1.1",
+  "description": "采集当前 Chrome/Edge 已登录标签页的 DOM 和截图，并上传至 AI Test Hub。",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "alarms"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "background": {
+    "service_worker": "service-worker.js"
+  },
+  "action": {
+    "default_title": "AI Test Hub UI 采集器",
+    "default_popup": "popup.html"
+  }
+}

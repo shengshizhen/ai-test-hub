@@ -1,0 +1,704 @@
+/* 接口中心（API Center）前端样式
+ * 与 AI 测试中心整体风格保持一致：浅色背景 + 紫色主色，复用 index.css 的全局变量。
+ * 不再使用独立的暗色霓虹主题，避免"在项目中嵌套一个项目"的割裂感。
+ */
+
+/* ============ 布局：内容区内的水平子导航（融入全局 Sidebar） ============ */
+.ac-pagewrap {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  height: 100%;
+}
+
+.ac-subnav {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 6px 16px;
+  border-bottom: 1px solid var(--border);
+  background: var(--panel);
+  overflow-x: auto;
+  flex: 0 0 auto;
+}
+
+.ac-subnav a {
+  display: inline-flex;
+  align-items: center;
+  height: 34px;
+  padding: 0 14px;
+  border-radius: 8px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+  text-decoration: none;
+  border: 1px solid transparent;
+}
+
+.ac-subnav a:hover {
+  background: var(--bg);
+  color: var(--text);
+}
+
+.ac-subnav a.active {
+  background: var(--primary-light);
+  color: var(--primary);
+  border-color: color-mix(in srgb, var(--primary) 25%, transparent);
+}
+
+.ac-subnav .ac-projsel {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: 0 0 auto;
+}
+
+.ac-subnav .ac-projsel label {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.ac-subnav .ac-projsel select {
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #fff;
+  font-size: 13px;
+  color: var(--text);
+}
+
+.ac-content {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 20px 24px;
+}
+
+/* ============ 卡片 ============ */
+.ac-card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  box-shadow: var(--shadow);
+}
+
+.ac-card-h {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.ac-card-h .bar {
+  width: 4px;
+  height: 16px;
+  border-radius: 3px;
+  background: var(--primary);
+}
+
+.ac-card-h h3 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.ac-title {
+  margin: 0 0 14px;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+/* ============ 工具栏 / 分区 ============ */
+.ac-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.ac-section {
+  margin-top: 20px;
+}
+
+.ac-line {
+  height: 1px;
+  background: var(--border);
+  margin: 14px 0;
+  border: 0;
+}
+
+/* ============ 页内标题栏 / 副标题 / 占位（页面级，非独立侧栏） ============ */
+.ac-topbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.ac-sub {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.ac-spacer {
+  flex: 1;
+}
+
+/* ============ 列表 / 表格 ============ */
+.ac-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.ac-table th,
+.ac-table td {
+  border-bottom: 1px solid var(--border);
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.ac-table th {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: var(--muted);
+  font-weight: 600;
+  background: #fafbfc;
+}
+
+.ac-table tbody tr:hover {
+  background: #f9fafb;
+}
+
+.ac-table td .ac-mono,
+.ac-table td code {
+  color: var(--text);
+}
+
+.ac-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--panel);
+  margin-bottom: 8px;
+}
+
+.ac-row:hover {
+  border-color: var(--primary);
+}
+
+/* ============ 键值对 ============ */
+.ac-kv {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 6px 12px;
+  font-size: 13px;
+}
+
+.ac-kv dt {
+  color: var(--muted);
+}
+
+.ac-kv dd {
+  margin: 0;
+  color: var(--text);
+  word-break: break-word;
+}
+
+/* ============ 统计卡 ============ */
+.ac-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 12px;
+}
+
+.ac-stat {
+  position: relative;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.ac-stat .num {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.ac-stat .lbl {
+  margin-top: 4px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.ac-stat .icn {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  color: var(--primary-light);
+  opacity: 0.8;
+}
+
+/* ============ 状态徽章（与项目 .badge 一致） ============ */
+.ac-status {
+  display: inline-block;
+  padding: 1px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--pending-bg);
+  color: var(--pending);
+}
+
+.ac-status-draft { background: var(--pending-bg); color: var(--pending); }
+.ac-status-reviewed { background: var(--info-bg); color: var(--info); }
+.ac-status-active { background: var(--ok-bg); color: var(--ok); }
+.ac-status-deprecated { background: var(--archived-bg, #f1f5f9); color: var(--archived, #64748b); }
+.ac-status-pass { background: var(--ok-bg); color: var(--ok); }
+.ac-status-fail { background: var(--error-bg); color: var(--error); }
+.ac-status-failed { background: var(--error-bg); color: var(--error); }
+.ac-status-error { background: var(--error-bg); color: var(--error); }
+.ac-status-running { background: var(--info-bg); color: var(--info); }
+.ac-status-pending { background: var(--pending-bg); color: var(--pending); }
+.ac-status-warn { background: var(--warning-bg); color: var(--warning); }
+.ac-status-blocked { background: var(--archived-bg, #f1f5f9); color: var(--archived, #64748b); }
+
+/* ============ 方法标签（HTTP 动词） ============ */
+.ac-method {
+  display: inline-block;
+  min-width: 48px;
+  text-align: center;
+  padding: 1px 8px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  font-family: var(--font-mono);
+  letter-spacing: 0.3px;
+  background: var(--pending-bg);
+  color: var(--pending);
+}
+
+.ac-method-get { background: var(--ok-bg); color: var(--ok); }
+.ac-method-post { background: var(--info-bg); color: var(--info); }
+.ac-method-put { background: var(--warning-bg); color: var(--warning); }
+.ac-method-delete { background: var(--error-bg); color: var(--error); }
+.ac-method-patch { background: var(--primary-light); color: var(--primary); }
+
+/* ============ 标签 / 药丸 / 芯片 ============ */
+.ac-pill,
+.ac-tag {
+  display: inline-block;
+  padding: 1px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  background: var(--bg);
+  color: var(--muted);
+  border: 1px solid var(--border);
+}
+
+.ac-chip {
+  padding: 4px 11px;
+  border-radius: 999px;
+  font-size:12px;
+  border: 1px solid var(--border);
+  cursor: pointer;
+  color: var(--muted);
+  background: var(--panel);
+  user-select: none;
+}
+
+.ac-chip.on {
+  color: #fff;
+  background: var(--primary);
+  border-color: var(--primary);
+  font-weight: 600;
+}
+
+/* ============ 按钮 ============ */
+.ac-btn {
+  padding: 7px 14px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: var(--text);
+  font-size: 13px;
+  cursor: pointer;
+  transition: background-color 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.ac-btn:hover { background: var(--bg); }
+.ac-btn.primary { background: var(--primary); border-color: var(--primary); color: #fff; }
+.ac-btn.primary:hover { background: var(--primary-hover); }
+.ac-btn.danger { color: var(--danger); border-color: color-mix(in srgb, var(--danger) 35%, var(--border)); }
+.ac-btn.danger:hover { background: var(--danger-bg); }
+.ac-btn.sm { padding: 4px 10px; font-size: 12px; }
+.ac-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* 表格操作列按钮：无边框、纯文字链接风格（与表格行融为一体） */
+.ac-linkbtn {
+  border: 0;
+  background: transparent;
+  padding: 4px 9px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  color: var(--primary);
+  white-space: nowrap;
+  transition: background-color 0.15s, color 0.15s;
+}
+.ac-linkbtn:hover { background: var(--primary-light); }
+.ac-linkbtn.ghost { color: var(--muted); }
+.ac-linkbtn.ghost:hover { background: var(--bg); color: var(--text); }
+.ac-linkbtn.danger { color: var(--danger); }
+.ac-linkbtn.danger:hover { background: var(--danger-bg); }
+
+/* ============ 表单控件 ============ */
+.ac-input,
+.ac-select,
+.ac-textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: #fff;
+  color: var(--text);
+  font-size: 13px;
+  font-family: inherit;
+}
+
+.ac-input:focus,
+.ac-select:focus,
+.ac-textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.12);
+}
+
+.ac-textarea {
+  min-height: 88px;
+  resize: vertical;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.ac-search {
+  width: 240px;
+}
+
+.ac-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 12px;
+}
+
+.ac-field > label {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.ac-tip {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* ============ 杂项工具类 ============ */
+.ac-flex { display: flex; align-items: center; gap: 8px; }
+.ac-stack { display: flex; flex-direction: column; gap: 8px; }
+.ac-inline { display: inline-flex; align-items: center; gap: 6px; }
+.ac-muted { color: var(--muted); }
+.ac-blue { color: var(--info); }
+.ac-cyan { color: var(--primary); }
+.ac-border { border: 1px solid var(--border); border-radius: var(--radius); }
+.ac-check { color: var(--ok); font-weight: 700; }
+
+.ac-progress {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--bg);
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.ac-progress > i {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary), var(--info));
+}
+
+/* ============ 空状态 ============ */
+.ac-empty {
+  display: grid;
+  place-items: center;
+  gap: 8px;
+  min-height: 180px;
+  color: var(--muted);
+  text-align: center;
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+  background: var(--panel);
+}
+
+/* ============ JSON 视图 ============ */
+.ac-json {
+  margin: 0;
+  padding: 14px;
+  background: #fafbfc;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.55;
+  color: var(--text);
+  overflow: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* ============ 抽屉 / 弹窗（覆盖层） ============ */
+.ac-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.4);
+  display: flex;
+  align-items: stretch;
+  justify-content: flex-end;
+  z-index: 60;
+}
+
+.ac-drawer {
+  width: min(560px, 94vw);
+  height: 100%;
+  background: var(--panel);
+  box-shadow: -8px 0 28px rgba(15, 23, 42, 0.12);
+  display: flex;
+  flex-direction: column;
+  animation: ac-slide-in 0.18s ease;
+}
+
+@keyframes ac-slide-in {
+  from { transform: translateX(20px); opacity: 0.6; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+.ac-drawer-h,
+.ac-modal-h {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--border);
+}
+
+.ac-drawer-h h2,
+.ac-modal-h h2 {
+  margin: 0;
+  font-size: 16px;
+  flex: 1;
+}
+
+.ac-close {
+  border: 0;
+  background: transparent;
+  font-size: 22px;
+  line-height: 1;
+  color: var(--muted);
+  cursor: pointer;
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+
+.ac-close:hover { background: var(--bg); color: var(--text); }
+
+.ac-modal {
+  width: min(640px, 92vw);
+  max-height: 84vh;
+  background: var(--panel);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.ac-drawer > :not(.ac-drawer-h),
+.ac-modal > :not(.ac-modal-h) {
+  padding: 16px 18px;
+  overflow: auto;
+}
+
+/* ============ 执行记录：步骤列表（非抽屉，清晰可读） ============ */
+.ac-summary {
+  gap: 12px;
+}
+.ac-summary .ac-stat {
+  flex: 1;
+  min-width: 90px;
+  padding: 12px;
+  text-align: center;
+}
+.ac-steplist {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.ac-stepblock {
+  border: 1px solid var(--border);
+  border-left-width: 3px;
+  border-radius: var(--radius);
+  padding: 10px 12px;
+  background: var(--panel);
+}
+.ac-stepblock.passed { border-left-color: var(--ok); }
+.ac-stepblock.failed { border-left-color: var(--error); background: var(--error-bg); }
+.ac-stepblock.error { border-left-color: var(--error); background: var(--error-bg); }
+.ac-stepblock.skipped { border-left-color: var(--border); opacity: 0.7; }
+.ac-stepblock.running { border-left-color: var(--info); }
+.ac-stepblock.pending { border-left-color: var(--border); }
+.ac-stepblock-h {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  flex-wrap: wrap;
+}
+.ac-step-seq { font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
+.ac-step-name { font-weight: 500; }
+.ac-stepblock-body {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.ac-assertlist {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.ac-assert {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: var(--bg);
+}
+.ac-assert.pass { color: var(--ok); }
+.ac-assert.fail { color: var(--error); background: var(--error-bg); }
+.ac-assert .mk { font-weight: 700; }
+.ac-assert .op { color: var(--primary); }
+.ac-assert .vals { color: var(--muted); word-break: break-all; }
+
+.ac-meta-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  font-size: 13px;
+  color: var(--text);
+  align-items: center;
+}
+
+/* ============ 步骤折叠（对齐设计稿：默认折叠，点击展开） ============ */
+.ac-stepblock-h {
+  user-select: none;
+}
+
+.ac-step-chev {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+  display: inline-grid;
+  place-items: center;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* ============ 场景信息卡（对齐设计稿 .ac-scenario-card） ============ */
+.ac-scenario-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--panel);
+  box-shadow: var(--shadow);
+  margin-bottom: 14px;
+}
+
+.ac-scenario-card .sc-ico {
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  background: var(--primary-light);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 16px;
+  flex: 0 0 36px;
+}
+
+.ac-scenario-card .sc-main { flex: 1; min-width: 0; }
+
+.ac-scenario-card .sc-name {
+  font-size: 15px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.ac-scenario-card .sc-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+
+.ac-tag {
+  padding: 1px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.ac-tag-ok { background: var(--ok-bg); color: var(--ok); }
+.ac-tag-e2e { background: var(--info-bg); color: var(--info); }
+.ac-tag-muted { background: var(--bg); color: var(--muted); border: 1px solid var(--border); }
+
+.ac-scenario-card .sc-cost {
+  text-align: right;
+  font-size: 12px;
+  color: var(--muted);
+  flex: 0 0 auto;
+  line-height: 1.7;
+}
+
+.ac-scenario-card .sc-cost b { color: var(--text); font-family: var(--font-mono); }
+
+/* ============ JSON 暗色高亮（对齐设计稿 .ac-json.dark） ============ */
+.ac-json.dark { background: #0f172a; color: #e2e8f0; border-color: #1e293b; }
+.ac-json .jkey { color: var(--info); }
+.ac-json .jstr { color: var(--ok); }
+.ac-json .jnum { color: var(--warn); }
+.ac-json .jbool { color: var(--primary); }
+.ac-json.dark .jkey { color: #7dd3fc; }
+.ac-json.dark .jstr { color: #86efac; }
+.ac-json.dark .jnum { color: #fcd34d; }
+.ac-json.dark .jbool { color: #c4b5fd; }

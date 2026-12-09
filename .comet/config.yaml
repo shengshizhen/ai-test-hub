@@ -1,0 +1,9 @@
+# context_compression: off | beta
+context_compression: off
+# review_mode: off | standard | thorough
+review_mode: off
+# auto_transition: true | false
+auto_transition: true
+# build/verify 命令定义在每个 change 的 .comet.yaml（build_command/verify_command），
+# comet-state set 写入。仓库根不再放，避免双处不一致。
+

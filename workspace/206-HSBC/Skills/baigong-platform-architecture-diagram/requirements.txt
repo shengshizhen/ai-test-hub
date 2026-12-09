@@ -1,0 +1,16 @@
+# baigong-platform-architecture-diagram - 依赖清单
+# 
+# 主脚本 scripts/generate_baigong_diagram.py 仅依赖 Python 标准库（zlib 内置）。
+# 但可选 PNG 渲染需要以下二选一外部工具：
+#
+# 方案 A：mermaid-cli (推荐，本地渲染)
+#   npm install -g @mermaid-js/mermaid-cli
+#   要求：Node.js 16+
+#
+# 方案 B：Kroki HTTP 服务（无本地依赖，需联网）
+#   自动 fallback 到 https://kroki.io
+#
+# Python 无第三方依赖。
+
+# 可选：如需在本地用 puppeteer 渲染（罕见）
+# pyppeteer>=1.0.2

@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI Test Case Planner"
+  short_description: "Plan natural language UI cases into PageObject method steps"
+  default_prompt: "Use $ui-test-case-planner to convert a natural language UI test case into a Playwright-ready PageObject test plan."

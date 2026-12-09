@@ -1,0 +1,13 @@
+{
+  "change": "skill-bulk-import",
+  "phase": "design",
+  "mode": "compact",
+  "canonical_spec": "openspec",
+  "generated_by": "comet-handoff.sh",
+  "context_hash": "69724b7354e179c45e7ed99fcbdc3a525e6307fe2cd8082cb8a6a95b4876ae1c",
+  "files": [
+    { "path": "openspec/changes/skill-bulk-import/proposal.md", "sha256": "c7235c9b0afa50745cb5a8238b9c06ec33a230ae6b6dd7c5e37130c93e9d3d86" },
+    { "path": "openspec/changes/skill-bulk-import/design.md", "sha256": "13a30e94942328481a709a89c54b216c0490855c5730522e6e230097dc51a168" },
+    { "path": "openspec/changes/skill-bulk-import/tasks.md", "sha256": "2b5b53ca5b628e8fde89c2b7e15cd4b8fa5c0ad6554c568c20bf1688c6a3b0d3" }
+  ]
+}

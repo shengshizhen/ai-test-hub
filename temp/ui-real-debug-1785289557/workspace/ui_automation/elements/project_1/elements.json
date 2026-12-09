@@ -1,0 +1,15 @@
+[
+  {
+    "id": 1,
+    "project_id": 1,
+    "import_id": null,
+    "name": "Login button",
+    "page_name": "Login page",
+    "page_url": "file:///D:/code/python/ai-test-hub/temp/ui-real-debug-1785289557/login.html",
+    "selector": "#login",
+    "selector_type": "css",
+    "description": "submit login",
+    "source_kind": "manual",
+    "artifact_path": ""
+  }
+]
